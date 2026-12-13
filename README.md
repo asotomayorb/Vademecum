@@ -49,6 +49,25 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 - [CPIC – CYP2C19 and clopidogrel, 2022 update](https://pmc.ncbi.nlm.nih.gov/articles/PMC9287492/)
 - [FDA – Plavix prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/020839s078lbl.pdf)
 
+## Clasificación de la interfaz actual (base para próximas ediciones)
+
+La pantalla móvil observada se divide en estas áreas, en orden vertical:
+
+1. **Barra superior / identidad:** isotipo, nombre Vademécum, descriptor “Clínico avanzado”, referencia Chile–LATAM y control de tema.
+2. **Hero / presentación:** etiqueta “Consulta farmacológica”, titular, bajada descriptiva y contador de fármacos.
+3. **Panel de búsqueda y filtros:** campo de búsqueda, filtro por categoría sistémica, filtro por función farmacológica y toggle de alerta farmacogenética.
+4. **Encabezado de biblioteca:** título “Fármacos” y contador de resultados.
+5. **Listado de resultados:** tarjetas seleccionables con nombre, vías, etiquetas de categoría y distintivo de alerta PGx.
+6. **Cabecera de ficha:** etiqueta “Ficha farmacológica”, nombre del fármaco y chips de categorías, funciones y vías.
+7. **Alerta contextual de ficha:** aviso PGx cuando corresponde (actualmente se muestra en la tarjeta y en el detalle de clopidogrel).
+8. **Contenido introductorio de ficha:** título Markdown, descripción/clase y advertencias generales.
+9. **Interrogatorio obligatorio:** bloque destacado con preguntas clínicas previas.
+10. **Módulos clínicos desplegables:** cinco acordeones: (a) posología y cálculo, (b) poblaciones especiales/estado reproductivo, (c) eliminación y comorbilidades, (d) biomarcadores/monitorización, (e) interacciones/aspectos operativos.
+11. **Fuentes y advertencia de uso:** referencias y nota de verificación clínica/regulatoria al pie de cada ficha.
+12. **Pie global:** código/versión visual, leyenda de apoyo profesional y enlace a fuentes regulatorias.
+
+**Orden recomendado para futuras iteraciones:** trabajar por sección y conservar identificadores/funcionalidad de las demás; separar ajustes de estructura, estilo visual y comportamiento. En móvil, el listado aparece antes del detalle de ficha; en escritorio, ambos se presentan en columnas.
+
 ## Bitácora
 
 - Instrucción: iniciar el Vademécum Clínico Avanzado en un repositorio independiente, con arquitectura estática y fichas de paracetamol y clopidogrel.
