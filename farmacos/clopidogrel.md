@@ -29,6 +29,8 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 
 **SCA/PCI:** dosis de carga (habitualmente 300 o 600 mg según escenario), seguida de 75 mg/día; definir estrategia y duración según protocolo cardiológico y riesgo hemorrágico.
 
+**Ajustes:** no existe una pauta de ajuste validada por función renal. En insuficiencia renal o hepatopatía moderada, la experiencia es limitada: mantener solo si la indicación lo justifica y vigilar sangrado/respuesta; no aumentar dosis empíricamente. La insuficiencia hepática grave es contraindicación en la información de producto EMA consultada.
+
 **Pediatría:** uso no establecido de forma rutinaria en menores de 18 años; no extrapolar dosis adultas.
 
 </details>
