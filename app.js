@@ -21,7 +21,7 @@ function filtered(){
   (!state.fn||d.funciones.includes(state.fn))
  );
 }
-function categoryClass(tag){const map={"#Cardiovascular":"cat-cardiovascular","#SistemaNervioso":"cat-neuro","#Antiinfeccioso":"cat-infectious","#Gastrointestinal":"cat-gi","#Respiratorio":"cat-respiratory","#EndocrinoMetabólico":"cat-endocrine","#Hematología":"cat-heme","#Musculoesquelético":"cat-musculo","#OncologíaInmunología":"cat-onco","#Genitourinario":"cat-uro","#OftalmologíaOtorrino":"cat-ent-eye","#Dermatología":"cat-derm","#Hidroelectrolítico":"cat-electrolyte","#ToxicologíaAntídotos":"cat-tox"};return map[tag]||"cat-other";}
+function categoryClass(tag){const map={"#Cardiovascular":"cat-cardiovascular","#SistemaNervioso":"cat-neuro","#DolorFiebre":"cat-pain","#Antiinfeccioso":"cat-infectious","#DigestivoMetabolismo":"cat-gi","#Respiratorio":"cat-respiratory","#EndocrinoMetabólico":"cat-endocrine","#Hematología":"cat-heme","#Musculoesquelético":"cat-musculo","#OncologíaInmunología":"cat-onco","#Genitourinario":"cat-uro","#ÓrganosSentidos":"cat-ent-eye","#Dermatología":"cat-derm","#Antiparasitarios":"cat-parasite","#Otros":"cat-other"};return map[tag]||"cat-other";}
 function render(){
  const items=filtered();$("#resultCount").textContent="("+items.length+")";$("#drugList").replaceChildren();
  if(!items.length){$("#drugList").innerHTML='<div class="no-results">No hay coincidencias.</div>';$("#drugDetail").innerHTML='<div class="empty"><h3>Sin resultados</h3></div>';return;}
