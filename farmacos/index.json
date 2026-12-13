@@ -19,7 +19,8 @@
       "acetaminofeno",
       "dolor",
       "fiebre"
-    ]
+    ],
+    "alertas": []
   },
   {
     "nombre": "Clopidogrel",
@@ -41,6 +42,9 @@
       "antiagregante",
       "stent",
       "plaquetas"
+    ],
+    "alertas": [
+      "Variantes CYP2C19 de pérdida de función pueden reducir la activación y el efecto antiagregante. En SCA o PCI, revisar el fenotipo si está disponible y valorar alternativa P2Y12 con el equipo tratante según CPIC y contraindicaciones."
     ]
   }
 ]
