@@ -36,14 +36,14 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <details>
 <summary>3. Poblaciones especiales</summary>
 
-- <span class="status status-gray">●</span> Embarazo
-- <span class="status status-gray">●</span> Lactancia
+- <span class="status status-red">●</span> **Hemorragia patológica activa**
+- <span class="status status-red">●</span> **Hipersensibilidad a clopidogrel**
 - <span class="status status-yellow">●</span> **Adulto mayor/frágil:** valorar riesgo hemorrágico, caídas y polifarmacia.
 - <span class="status status-yellow">●</span> **Insuficiencia renal:** experiencia limitada; valorar sangrado y respuesta.
 - <span class="status status-yellow">●</span> **Insuficiencia hepática grave/coagulopatía:** valorar hemostasia y riesgo hemorrágico.
-- <span class="status status-gray">●</span> Menores de 18 años
-- <span class="status status-red">●</span> Hemorragia patológica activa
-- <span class="status status-red">●</span> Hipersensibilidad a clopidogrel
+- <span class="status status-gray">●</span> **Embarazo**
+- <span class="status status-gray">●</span> **Lactancia**
+- <span class="status status-gray">●</span> **Menores de 18 años**
 <div class="status-legend"><span><i class="status status-green"></i>Seguro</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i>Sin evidencia</span></div>
 
 </details>
