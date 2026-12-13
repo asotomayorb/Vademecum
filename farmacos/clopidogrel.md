@@ -74,4 +74,4 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 
 </details>
 
-<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional clopidogrel 75 mg; CPIC 2022 CYP2C19–clopidogrel; EMA, ficha técnica de clopidogrel (contraindicaciones y precauciones); DailyMed/FDA, información de embarazo, lactancia, uso pediátrico y riesgo hemorrágico; guía ACC/AHA 2025 de síndrome coronario agudo.</div>
+<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional clopidogrel 75 mg; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9287492/" target="_blank" rel="noreferrer">CPIC 2022, CYP2C19–clopidogrel</a>; <a href="https://www.ema.europa.eu/es/documents/product-information/clopidogrel-viatris-epar-product-information_es.pdf" target="_blank" rel="noreferrer">EMA, ficha técnica de clopidogrel</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=602d4863-a62e-24d8-e063-6394a90a359e" target="_blank" rel="noreferrer">DailyMed/FDA, embarazo, lactancia y uso pediátrico</a>; guía ACC/AHA 2025 de síndrome coronario agudo.</div>
