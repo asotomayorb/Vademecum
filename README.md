@@ -151,3 +151,7 @@ Referencia estructural: [OMS – ATC/DDD classification](https://www.who.int/too
 - Poblaciones especiales: cada condición incorpora una justificación clínica concisa en caja de color; la leyenda se presenta en un recuadro independiente. Las explicaciones son orientación resumida y requieren validación clínica antes del uso asistencial.
 - Categorías: se adopta el vocabulario de 14 grupos anatómicos ATC de la OMS y una etiqueta transversal adicional `#DolorFiebre`; el filtro muestra todas las categorías y deshabilita las que aún no tienen fichas. Paracetamol pasa de `#SistemaNervioso` a `#DolorFiebre`.
 - Estado: [PENDIENTE: falta prueba humana en navegador, revisión clínica independiente de las nuevas justificaciones y validación de todas las fichas contra información ISP vigente.]
+- Instrucción actual: fijar checkpoint y volver a presentar el esquema de página dividido por secciones.
+- Checkpoint creado desde `main`: `checkpoint/10-3-rationales-category-taxonomy-2026-12-13` (versión actual con justificaciones clínicas y taxonomía ATC completa).
+- Archivos modificados en esta instrucción: ninguno; se conserva la implementación existente.
+- Estado: [PENDIENTE: falta prueba humana en navegador y revisión clínica independiente].
