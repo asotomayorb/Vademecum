@@ -21,6 +21,7 @@ function filtered(){
   (!state.fn||d.funciones.includes(state.fn))
  );
 }
+function categoryClass(tag){const map={"#Cardiovascular":"cat-cardiovascular","#SistemaNervioso":"cat-neuro","#Antiinfeccioso":"cat-infectious","#Gastrointestinal":"cat-gi","#Respiratorio":"cat-respiratory","#EndocrinoMetabólico":"cat-endocrine","#Hematología":"cat-heme","#Musculoesquelético":"cat-musculo","#OncologíaInmunología":"cat-onco","#Genitourinario":"cat-uro","#OftalmologíaOtorrino":"cat-ent-eye","#Dermatología":"cat-derm","#Hidroelectrolítico":"cat-electrolyte","#ToxicologíaAntídotos":"cat-tox"};return map[tag]||"cat-other";}
 function render(){
  const items=filtered();$("#resultCount").textContent="("+items.length+")";$("#drugList").replaceChildren();
  if(!items.length){$("#drugList").innerHTML='<div class="no-results">No hay coincidencias.</div>';$("#drugDetail").innerHTML='<div class="empty"><h3>Sin resultados</h3></div>';return;}
@@ -28,7 +29,7 @@ function render(){
   const b=document.createElement("button");b.className="drug-card"+(state.active===d.slug?" active":"");
   b.innerHTML='<span class="drug-card-main"><strong></strong><small class="route"></small></span><span class="tags"></span>';
   b.querySelector("strong").textContent=d.nombre;b.querySelector(".route").textContent=d.vias.join(" · ");
-  (d.categorias||[]).slice(0,1).forEach(t=>{const s=document.createElement("span");s.className="tag";s.textContent=t.replace(/^#/,"");b.querySelector(".tags").append(s);});
+  (d.categorias||[]).slice(0,1).forEach(t=>{const s=document.createElement("span");s.className="tag category-tag "+categoryClass(t);s.textContent=t.replace(/^#/,"");b.querySelector(".tags").append(s);});
   b.onclick=()=>select(d.slug);$("#drugList").append(b);
  });
 }
@@ -49,7 +50,7 @@ async function select(slug){
   head.querySelector("h2").textContent=p.meta.nombre||d.nombre;
   head.querySelector(".detail-route").textContent=(p.meta.vias||d.vias||[]).join(" · ");
   [...(p.meta.categorias||[]),...(p.meta.funciones||[])].forEach(t=>{
-   const s=document.createElement("span");s.className="tag";s.textContent=t.replace(/^#/,"");head.querySelector(".tags").append(s);
+   const s=document.createElement("span");s.className="tag "+(t.startsWith("#")?"category-tag "+categoryClass(t):"");s.textContent=t.replace(/^#/,"");head.querySelector(".tags").append(s);
   });
   const content=document.createElement("div");content.className="drug-content";
   content.innerHTML=window.marked?marked.parse(p.body):"<pre></pre>";
