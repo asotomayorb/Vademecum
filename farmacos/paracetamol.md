@@ -27,7 +27,12 @@ alertas: []
 
 **Pediatría (VO):** 10–15 mg/kg/dosis cada 4–6 h. Máximo: 60–75 mg/kg/día (según edad, formulación y protocolo; respetar máximo absoluto local).
 
-**IV/rectal:** dosificación específica según formulación, peso y ficha técnica. Sumar todas las vías en el total diario.
+**Ajustes:**
+
+- **Insuficiencia renal grave (ClCr ≤30 ml/min):** reducir la dosis total y espaciar las administraciones; en formulaciones IV, el intervalo mínimo recomendado es 6 h. En formulaciones orales, seguir la pauta renal de la ficha técnica específica (algunas establecen 500 mg cada 6 h con FG 10–50 ml/min y cada 8 h con FG <10 ml/min).
+- **Peso <50 kg, malnutrición, deshidratación o alcoholismo crónico:** calcular por peso y reducir el máximo diario; algunas fichas establecen ≤60 mg/kg/día, con máximo de 2 g/día. Individualizar según producto y riesgo hepático.
+- **Insuficiencia hepática:** reducir dosis o prolongar intervalo; algunas fichas limitan a 2 g/día. Evitar extrapolar un máximo único entre formulaciones; verificar ficha técnica vigente.
+- **IV/rectal:** dosificación específica según formulación y peso. Sumar todas las vías y productos combinados en el total diario.
 
 </details>
 
