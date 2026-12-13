@@ -68,10 +68,11 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 ## Convenciones visuales y clínicas actuales
 
 - Las etiquetas de categorías sistémicas usan una paleta diferenciada por categoría, consistente en tarjetas y cabecera de ficha.
-- El bloque «Alerta» solo se crea cuando la ficha contiene una alerta no vacía; paracetamol no lo muestra.
+- El bloque «Alerta» solo se crea cuando la ficha contiene una alerta no vacía. El parser YAML convierte `[]` en un arreglo vacío real, por lo que paracetamol no muestra el bloque.
 - Generalidades integra clase, eliminación, advertencias y comorbilidades en párrafos breves, sin subtítulo redundante.
 - Posología prioriza dosis, intervalo y máximo; se eliminaron ejemplos de cálculo pediátrico de las fichas iniciales.
-- En poblaciones especiales, las condiciones sin detalle clínico se muestran solo con círculo y población; las precauciones conservan una frase de conducta.
+- En poblaciones especiales, las condiciones sin detalle clínico se muestran solo con círculo y población; las precauciones conservan una frase de conducta. El orden sigue la leyenda: verde, amarillo, rojo y gris; todos los nombres de población van en negrita.
+- Los acordeones de cada ficha son excluyentes: abrir uno cierra el anterior. Los párrafos dentro de los módulos tienen una sangría horizontal ligera respecto de los bordes de su contenedor.
 - Monitorización incluye únicamente situaciones que requieren control o actuación clínica; no se listan controles rutinarios innecesarios.
 - Interacciones se limita a medicamentos.
 
@@ -84,15 +85,15 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 
 - `checkpoint/initial-ui-2026-12-13`: estado anterior al primer rediseño de secciones.
 - `checkpoint/ui-before-clinical-refinement-2026-12-13`: estado de `main` antes de la segunda refinación clínica y visual.
-- `checkpoint/pre-category-colors-clinical-concision-2026-12-13`: estado de `main` antes de la paleta cromática por categoría y la simplificación clínica de esta iteración.
-- Las tres ramas conservan sus respectivos estados de respaldo; `main` contiene los cambios posteriores.
+- `checkpoint/pre-category-colors-clinical-concision-2026-12-13`: estado anterior a la paleta cromática por categoría y simplificación clínica.
+- `checkpoint/before-alert-accordion-layout-2026-12-13`: estado de `main` antes de corregir alertas vacías, acordeones y presentación de poblaciones especiales.
+- Las ramas conservan sus respectivos estados de respaldo; `main` contiene los cambios posteriores.
 
 ## Bitácora
 
 - Instrucción: iniciar el Vademécum Clínico Avanzado en un repositorio independiente, con arquitectura estática y fichas de paracetamol y clopidogrel.
 - Archivos creados: `index.html`, `styles.css`, `app.js`, `farmacos/index.json`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`.
-- Validación técnica de la iteración actual: sintaxis JavaScript correcta; paleta de 14 categorías presente; alerta no se crea si el arreglo está vacío; cinco módulos por ficha; ejemplo pediátrico retirado; Generalidades sin subtítulo redundante; monitorización sin controles rutinarios innecesarios en paracetamol.
+- Validación técnica de esta iteración: sintaxis JavaScript correcta; arreglos YAML vacíos se interpretan como vacíos; paracetamol no genera alerta; acordeones excluyentes; párrafos con padding horizontal; nombres de población en negrita y ordenados por color.
 - Archivos modificados: `app.js`, `styles.css`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`, `README.md`.
-- Criterios aplicados: colores por categoría; alertas condicionales; texto clínico conciso; posología simplificada; poblaciones sin detalle con círculo solamente; monitorización centrada en situaciones accionables; interacciones farmacológicas.
 - Pendiente: prueba humana visual/funcional y revisión clínica independiente de dosis, máximos, semáforos, alertas y monografías frente a fichas ISP vigentes.
 - Estado: [PENDIENTE: falta prueba humana y validación clínica independiente antes de uso asistencial].
