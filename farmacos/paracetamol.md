@@ -28,10 +28,10 @@ alertas: []
 **Pediatría (VO):** 10–15 mg/kg/dosis cada 4–6 h. Máximo: 60–75 mg/kg/día, según edad y protocolo.
 
 **Ajustes:**
-- **ClCr 10–50 ml/min:** 500 mg cada 6 h.
-- **ClCr <10 ml/min:** 500 mg cada 8 h.
-- **Peso <50 kg, malnutrición o alcoholismo crónico:** máximo 60 mg/kg/día, sin superar 2 g/día.
-- **Insuficiencia hepática:** máximo 2 g/día; evitar en insuficiencia grave.
+- **ClCr 10–50 ml/min:** 500 mg cada 6 h, según ficha técnica oral específica.
+- **ClCr <10 ml/min:** 500 mg cada 8 h, según ficha técnica oral específica.
+- **Peso <50 kg, malnutrición o alcoholismo crónico:** algunas fichas limitan a 60 mg/kg/día (máximo 2 g/día).
+- **Insuficiencia hepática:** algunas fichas limitan a 2 g/día; evitar en insuficiencia grave según producto.
 - **IV/rectal:** usar pauta específica según formulación y peso.
 
 *Los ajustes dependen de la formulación y ficha técnica vigente. Sumar todas las vías al máximo diario.*
