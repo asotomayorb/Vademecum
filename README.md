@@ -90,11 +90,20 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 - `checkpoint/before-paracetamol-populations-padding-2026-12-13`: estado de `main` antes del ajuste de padding y recuperación de poblaciones seguras en paracetamol.
 - Las ramas conservan sus respectivos estados de respaldo; `main` contiene los cambios posteriores.
 
+
+## Revisión de categorías y funciones (13-12-2026)
+
+Inventario del catálogo actual (2 fichas):
+
+- **Categorías registradas:** `#SistemaNervioso` (paracetamol), `#Cardiovascular` (clopidogrel), `#Hematología` (clopidogrel).
+- **Funciones registradas:** `#Analgésico` y `#Antipirético` (paracetamol); `#AntiagregantePlaquetario` (clopidogrel).
+
+Criterio propuesto: mantener **categoría** como área clínica/sistema terapéutico y **función** como efecto farmacológico/uso. `#SistemaNervioso` para paracetamol es defendible por su acción predominantemente central, pero resulta poco intuitivo para búsqueda clínica; se recomienda reemplazarla por una categoría transversal como `#DolorFiebre` o `#DolorCuidadosPaliativos` (elegir una sola denominación y aplicarla consistentemente). Las funciones actuales son claras y no requieren cambio. Cardiovascular y Hematología para clopidogrel son pertinentes; se puede conservar ambas porque su uso antitrombótico conecta ambas áreas. No se crean ni renombrar etiquetas en esta iteración para evitar cambiar filtros sin aprobación.
+
 ## Bitácora
 
-- Instrucción: iniciar el Vademécum Clínico Avanzado en un repositorio independiente, con arquitectura estática y fichas de paracetamol y clopidogrel.
-- Archivos creados: `index.html`, `styles.css`, `app.js`, `farmacos/index.json`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`.
-- Validación técnica de esta iteración: padding horizontal de párrafos aumentado de 5 a 10 px; poblaciones de paracetamol reordenadas verde → amarillo → rojo → gris; recuperadas embarazo y lactancia como poblaciones verdes; nombres en negrita.
-- Archivos modificados: `styles.css`, `farmacos/paracetamol.md`, `README.md`.
-- Pendiente: prueba humana visual/funcional y revisión clínica independiente de la clasificación de embarazo/lactancia, dosis, máximos y monografía frente a ficha ISP vigente.
-- Estado: [PENDIENTE: falta prueba humana y validación clínica independiente antes de uso asistencial].
+- Instrucción: fijar checkpoint y añadir ajustes posológicos por función renal u otros factores; inventariar categorías y funciones y evaluar coherencia.
+- Checkpoint creado desde `main`: `checkpoint/before-dosing-adjustments-taxonomy-2026-12-13`.
+- Archivos modificados: `farmacos/paracetamol.md` (ajustes por insuficiencia renal grave, bajo peso/malnutrición/deshidratación/alcoholismo y hepatopatía); `farmacos/clopidogrel.md` (aclaración de ausencia de pauta de ajuste renal validada y precauciones en hepatopatía); `README.md` (inventario y propuesta taxonómica).
+- Fuentes de referencia para los ajustes: fichas técnicas de paracetamol consultadas en emc/HPRA y ficha de producto clopidogrel de EMA. Las recomendaciones dependen de formulación y ficha vigente; requieren cotejo con ISP Chile.
+- Estado: [PENDIENTE: falta prueba humana y validación clínica independiente; pendiente aprobación del cambio de categoría de paracetamol].
