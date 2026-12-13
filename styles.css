@@ -28,8 +28,10 @@
 .drug-content summary{cursor:pointer;list-style:none;padding:13px 15px;font:700 12px Manrope}.drug-content summary:after{content:"＋";float:right;color:var(--accent)}
 .drug-content details[open] summary:after{content:"−"}.drug-content details>div{padding:0 15px 14px}.drug-content details h2:first-child{margin-top:5px}
 .drug-content table{border-collapse:collapse;width:100%;font-size:11px}.drug-content td,.drug-content th{padding:7px;border-bottom:1px solid var(--line);text-align:left}
-.status{display:inline-block;min-width:66px;text-align:center;border-radius:5px;padding:2px 6px;margin-right:5px;font-size:9px;font-weight:700;letter-spacing:.4px}
-.status-green{background:#e2f3e8;color:#247343}.status-yellow{background:#fff1cc;color:#8b650b}.status-red{background:#fde3e3;color:#a72d2d}.status-gray{background:#e9edf2;color:#586474}
+.status{display:inline-grid;place-items:center;width:11px;height:11px;min-width:11px;border-radius:50%;padding:0;margin-right:6px;font-size:0;vertical-align:middle}
+.status-green{background:#299653}.status-yellow{background:#e4b331}.status-red{background:#d94a4a}.status-gray{background:#9aa3ad}
+.status-legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:10px;color:var(--muted);margin-top:12px}
+.status-legend span{white-space:nowrap}
 .source-note{font-size:10px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin-top:20px}.no-results{padding:18px;border:1px dashed var(--line);border-radius:8px;color:var(--muted);font-size:12px}
 footer{display:flex;justify-content:space-between;gap:14px;padding:30px 0;margin-top:28px;border-top:1px solid var(--line);font-size:10px;color:var(--muted)}footer a{color:var(--accent);text-decoration:none}
 @media(max-width:760px){.hero{padding:30px 0 20px}.filters{display:grid;grid-template-columns:1fr}.section-head{margin-top:28px}.section-head>.muted{display:none}.content-grid{grid-template-columns:1fr}.drug-list{grid-template-columns:repeat(2,1fr)}.drug-detail{padding:18px}footer{flex-wrap:wrap}}
