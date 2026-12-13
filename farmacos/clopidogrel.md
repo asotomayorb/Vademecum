@@ -45,6 +45,7 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <p><span class="status status-yellow">●</span> <strong>Adulto mayor/frágil</strong></p>
 <p><span class="status status-yellow">●</span> <strong>Insuficiencia renal: experiencia limitada; vigilar sangrado</strong></p>
 <p><span class="status status-yellow">●</span> <strong>Hepatopatía</strong></p>
+<p><span class="status status-red">●</span> <strong>Insuficiencia hepática grave (contraindicada según ficha técnica EMA consultada)</strong></p>
 <p><span class="status status-red">●</span> <strong>Hemorragia patológica activa</strong></p>
 <p><span class="status status-red">●</span> <strong>Hipersensibilidad a clopidogrel</strong></p>
 <p><span class="status status-gray">●</span> <strong>Embarazo</strong></p>
