@@ -18,6 +18,23 @@
 .drug-card.active,.drug-card:hover{border-color:var(--accent);background:var(--accent-soft)}.drug-card-main{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .drug-card strong{font:700 14px Manrope}.drug-card .route{font-size:10px;color:var(--muted);text-align:right}.tags{display:flex;gap:5px;margin-top:8px;flex-wrap:wrap}
 .tag{font-size:9px;padding:3px 7px;border-radius:5px;background:var(--soft);color:var(--muted)}
+.category-tag{font-weight:700;border:1px solid transparent}
+.cat-cardiovascular{background:#fce8e7;color:#a83f39;border-color:#f2cfcc}
+.cat-neuro{background:#eee9ff;color:#6550a4;border-color:#ddd3fa}
+.cat-infectious{background:#e3f4e8;color:#267448;border-color:#cce8d4}
+.cat-gi{background:#fff0dc;color:#96611d;border-color:#f4dfbd}
+.cat-respiratory{background:#e1f2fa;color:#28718f;border-color:#cbe7f3}
+.cat-endocrine{background:#fff4ce;color:#876a13;border-color:#f0e3a9}
+.cat-heme{background:#f8e5ef;color:#963e69;border-color:#efcddd}
+.cat-musculo{background:#e8f0df;color:#58763c;border-color:#d7e5c6}
+.cat-onco{background:#f2e5f3;color:#824b89;border-color:#e6d1e8}
+.cat-uro{background:#e2ebfa;color:#41699f;border-color:#d0def3}
+.cat-ent-eye{background:#e4f3f0;color:#34796e;border-color:#cce8e2}
+.cat-derm{background:#fbe9df;color:#a65c35;border-color:#f3d5c3}
+.cat-electrolyte{background:#e4eef2;color:#4d707e;border-color:#d0e0e7}
+.cat-tox{background:#f4e7e3;color:#98533f;border-color:#e9d2ca}
+.cat-other{background:#edf0f4;color:#596575;border-color:#dfe4ea}
+[data-theme=dark] .category-tag{filter:saturate(.8) brightness(.82);border-color:#ffffff18}
 .drug-detail{min-height:420px;padding:26px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
 .empty{min-height:350px;display:grid;align-content:center;justify-items:center;text-align:center}.empty h3{font:700 18px Manrope;margin:0}.empty p{color:var(--muted);font-size:12px}
 .detail-head{padding-bottom:18px;border-bottom:1px solid var(--line)}.detail-title-row{display:flex;align-items:baseline;justify-content:space-between;gap:14px}.detail-title-row h2{font:800 29px Manrope;margin:0}.detail-route{font-size:11px;color:var(--muted);text-align:right;white-space:normal}
