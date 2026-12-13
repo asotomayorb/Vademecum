@@ -48,6 +48,7 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 - [FDA – Acetaminophen safety](https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen)
 - [CPIC – CYP2C19 and clopidogrel, 2022 update](https://pmc.ncbi.nlm.nih.gov/articles/PMC9287492/)
 - [FDA – Plavix prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/020839s078lbl.pdf)
+- [ACC/AHA – 2025 Guideline for the Management of Acute Coronary Syndromes](https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009)
 
 ## Estructura vigente de la interfaz
 
@@ -60,7 +61,7 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 7. **Alerta contextual:** mensaje breve, solo cuando aplica. El detalle y la conducta se desarrollan en Generalidades.
 8. **Módulos clínicos:** cinco acordeones: “1. Generalidades”, “2. Posología”, “3. Poblaciones especiales”, “4. Monitorización” y “5. Interacciones”.
 9. **Generalidades:** clase, advertencias, eliminación/comorbilidades y los antecedentes clínicos que condicionan la conducta; sin interrogatorio separado.
-10. **Poblaciones especiales:** un círculo de color por condición (verde seguro, amarillo precaución, rojo contraindicado, gris sin evidencia), con leyenda compacta al final. Omitir condiciones seguras si no modifican la conducta.
+10. **Poblaciones especiales:** un círculo de color por condición (verde seguro, amarillo precaución, rojo contraindicado, gris sin evidencia), seguido directamente del texto, sin viñetas. Leyenda compacta al final.
 11. **Monitorización:** solo reacciones adversas y controles con relevancia clínica; evitar controles rutinarios innecesarios.
 12. **Interacciones:** solo medicamentos; los factores no farmacológicos se documentan en el apartado clínico correspondiente.
 13. **Fuentes y pie global:** referencias, advertencia de uso profesional, versión y enlace regulatorio.
@@ -70,11 +71,12 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 - Las etiquetas de categorías sistémicas usan una paleta diferenciada por categoría, consistente en tarjetas y cabecera de ficha.
 - El bloque «Alerta» solo se crea cuando la ficha contiene una alerta no vacía. El parser YAML convierte `[]` en un arreglo vacío real, por lo que paracetamol no muestra el bloque.
 - Generalidades integra clase, eliminación, advertencias y comorbilidades en párrafos breves, sin subtítulo redundante.
-- Posología prioriza dosis, intervalo y máximo; se eliminaron ejemplos de cálculo pediátrico de las fichas iniciales.
-- En poblaciones especiales, las condiciones sin detalle clínico se muestran solo con círculo y población; las precauciones conservan una frase de conducta. El orden sigue la leyenda: verde, amarillo, rojo y gris; todos los nombres de población van en negrita.
+- Posología presenta dosis, intervalo, máximo y condiciones concretas para cada alternativa de pauta; no repite explicaciones propias de poblaciones especiales.
+- En poblaciones especiales, cada condición se presenta con su círculo de estado y texto, sin viñeta. El orden sigue la leyenda: verde, amarillo, rojo y gris; los nombres van en negrita.
 - Los acordeones de cada ficha son excluyentes: abrir uno cierra el anterior. Los párrafos dentro de los módulos tienen padding horizontal de 10 px respecto de los bordes de su contenedor.
 - Monitorización incluye únicamente situaciones que requieren control o actuación clínica; no se listan controles rutinarios innecesarios.
 - Interacciones se limita a medicamentos.
+- Las fuentes al pie de cada ficha muestran referencias bibliográficas sin el texto genérico adicional de verificación y validación.
 
 ## Criterios de datos farmacocinéticos
 
@@ -90,6 +92,7 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 - `checkpoint/before-paracetamol-populations-padding-2026-12-13`: estado de `main` antes del ajuste de padding y recuperación de poblaciones seguras en paracetamol.
 - `checkpoint/before-dosing-adjustments-taxonomy-2026-12-13`: estado anterior a los ajustes posológicos y revisión taxonómica.
 - `checkpoint/before-text-concision-2026-12-13`: estado de `main` antes de simplificar las fichas clínicas.
+- `checkpoint/before-posology-populations-format-2026-12-13`: estado de `main` antes de aclarar alternativas posológicas y retirar viñetas en poblaciones especiales.
 - Las ramas conservan sus respectivos estados de respaldo; `main` contiene los cambios posteriores.
 
 ## Revisión de categorías y funciones (13-12-2026)
@@ -103,11 +106,14 @@ Criterio propuesto: mantener **categoría** como área clínica/sistema terapéu
 
 ## Bitácora
 
-- Instrucción anterior: fijar checkpoint y añadir ajustes posológicos por función renal u otros factores; inventariar categorías y funciones y evaluar coherencia.
-- Archivos modificados: `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
-- Checkpoint previo: `checkpoint/before-dosing-adjustments-taxonomy-2026-12-13`.
-- Fuentes de referencia para los ajustes: fichas técnicas de paracetamol consultadas en emc/HPRA y ficha de producto clopidogrel de EMA. Las recomendaciones dependen de formulación y ficha vigente; requieren cotejo con ISP Chile.
-- Instrucción actual: fijar checkpoint y simplificar los textos clínicos, conservando la información necesaria para la conducta.
+- Instrucción anterior: fijar checkpoint y simplificar los textos clínicos, conservando la información necesaria para la conducta.
 - Checkpoint creado desde `main`: `checkpoint/before-text-concision-2026-12-13`.
-- Archivos modificados: `farmacos/paracetamol.md` y `farmacos/clopidogrel.md`. Se acortaron Generalidades, Posología, Poblaciones especiales, Monitorización e Interacciones; los ajustes se expresan en pautas breves.
-- Estado: [PENDIENTE: falta prueba humana en navegador y validación clínica independiente; confirmar que los ajustes posológicos concuerdan con las fichas técnicas específicas disponibles en Chile.]
+- Archivos modificados: `farmacos/paracetamol.md` y `farmacos/clopidogrel.md`; se acortaron Generalidades, Posología, Poblaciones especiales, Monitorización e Interacciones.
+- Estado anterior: [PENDIENTE: falta prueba humana en navegador y validación clínica independiente; confirmar que los ajustes posológicos concuerdan con las fichas técnicas específicas disponibles en Chile.]
+- Instrucción actual: fijar checkpoint, retirar texto genérico al pie de las fichas, aclarar alternativas de dosis en Posología, eliminar duplicaciones entre secciones y presentar Poblaciones especiales sin viñetas.
+- Checkpoint creado desde `main`: `checkpoint/before-posology-populations-format-2026-12-13`.
+- Archivos modificados: `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
+- Paracetamol: ajustes de dosis resumidos; se retiró la repetición de insuficiencia renal en Poblaciones especiales.
+- Clopidogrel: se especificaron dosis de carga de 300 mg para manejo médico de SCA y fibrinólisis en pacientes ≤75 años, 600 mg para PCI y ausencia de carga en STEMI con fibrinólisis en mayores de 75 años; mantenimiento 75 mg/día.
+- Ambas fichas: poblaciones especiales ahora muestran solo círculos de estado y texto, sin viñetas; se retiró la frase genérica final del bloque de fuentes.
+- Estado: [PENDIENTE: falta prueba humana en navegador y validación clínica independiente; confirmar las pautas con protocolos locales y fichas ISP vigentes.]
