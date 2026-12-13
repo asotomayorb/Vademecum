@@ -50,7 +50,7 @@ Confirmar indicación, carga, mantenimiento, duración y necesidad de doble anti
 - <span class="status status-gray">●</span> **Menores de 18 años:** eficacia y seguridad no establecidas para uso rutinario.
 - <span class="status status-red">●</span> **Hemorragia patológica activa:** contraindicado.
 - <span class="status status-red">●</span> **Hipersensibilidad a clopidogrel o componentes:** contraindicado.
-- **Leyenda:** 🟢 seguro · 🟡 precaución · 🔴 contraindicado · ⚪ sin evidencia.
+<div class="status-legend"><span><i class="status status-green"></i>Seguro</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i>Sin evidencia</span></div>
 
 </details>
 
