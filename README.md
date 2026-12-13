@@ -65,6 +65,16 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 12. **Interacciones:** solo medicamentos; los factores no farmacológicos se documentan en el apartado clínico correspondiente.
 13. **Fuentes y pie global:** referencias, advertencia de uso profesional, versión y enlace regulatorio.
 
+## Convenciones visuales y clínicas actuales
+
+- Las etiquetas de categorías sistémicas usan una paleta diferenciada por categoría, consistente en tarjetas y cabecera de ficha.
+- El bloque «Alerta» solo se crea cuando la ficha contiene una alerta no vacía; paracetamol no lo muestra.
+- Generalidades integra clase, eliminación, advertencias y comorbilidades en párrafos breves, sin subtítulo redundante.
+- Posología prioriza dosis, intervalo y máximo; se eliminaron ejemplos de cálculo pediátrico de las fichas iniciales.
+- En poblaciones especiales, las condiciones sin detalle clínico se muestran solo con círculo y población; las precauciones conservan una frase de conducta.
+- Monitorización incluye únicamente situaciones que requieren control o actuación clínica; no se listan controles rutinarios innecesarios.
+- Interacciones se limita a medicamentos.
+
 ## Criterios de datos farmacocinéticos
 
 - Paracetamol: metabolismo hepático predominante; más del 90% de la dosis se excreta en orina dentro de 24 horas, principalmente como metabolitos; menos del 5% como fármaco sin modificar. No se atribuye un porcentaje a deposiciones. Referencias de ficha FDA: [acetaminophen](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/204957s000lbl.pdf) y [DailyMed](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88c29438-3648-4b09-bd43-70ad7a35bcb5).
@@ -73,15 +83,16 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 ## Checkpoints fijados
 
 - `checkpoint/initial-ui-2026-12-13`: estado anterior al primer rediseño de secciones.
-- `checkpoint/ui-before-clinical-refinement-2026-12-13`: estado de `main` justo antes de la refinación clínica y visual solicitada el 13-12-2026.
-- Ambas ramas conservan sus respectivos estados de respaldo; `main` contiene los cambios posteriores.
+- `checkpoint/ui-before-clinical-refinement-2026-12-13`: estado de `main` antes de la segunda refinación clínica y visual.
+- `checkpoint/pre-category-colors-clinical-concision-2026-12-13`: estado de `main` antes de la paleta cromática por categoría y la simplificación clínica de esta iteración.
+- Las tres ramas conservan sus respectivos estados de respaldo; `main` contiene los cambios posteriores.
 
 ## Bitácora
 
 - Instrucción: iniciar el Vademécum Clínico Avanzado en un repositorio independiente, con arquitectura estática y fichas de paracetamol y clopidogrel.
 - Archivos creados: `index.html`, `styles.css`, `app.js`, `farmacos/index.json`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`.
-- Validación técnica de esta iteración: sintaxis JavaScript correcta, JSON parseable, cinco módulos por ficha, etiquetas de filtros abreviadas, rótulo Biblioteca retirado, alerta contextual breve y semáforos renderizados como círculos.
-- Archivos modificados en esta iteración: `index.html`, `app.js`, `styles.css`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`, `farmacos/index.json`.
-- Ajustes clínicos: interrogatorio separado eliminado e integrado en Generalidades; comorbilidades trasladadas a poblaciones especiales cuando condicionan conducta; monitorización e interacciones depuradas. Se añadieron porcentajes de excreción con fuente y contexto explícitos.
-- Pendiente: prueba humana de búsqueda/filtros/lectura móvil y revisión clínica independiente de dosis, semáforos, alertas y monografías frente a fichas ISP vigentes.
+- Validación técnica de la iteración actual: sintaxis JavaScript correcta; paleta de 14 categorías presente; alerta no se crea si el arreglo está vacío; cinco módulos por ficha; ejemplo pediátrico retirado; Generalidades sin subtítulo redundante; monitorización sin controles rutinarios innecesarios en paracetamol.
+- Archivos modificados: `app.js`, `styles.css`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`, `README.md`.
+- Criterios aplicados: colores por categoría; alertas condicionales; texto clínico conciso; posología simplificada; poblaciones sin detalle con círculo solamente; monitorización centrada en situaciones accionables; interacciones farmacológicas.
+- Pendiente: prueba humana visual/funcional y revisión clínica independiente de dosis, máximos, semáforos, alertas y monografías frente a fichas ISP vigentes.
 - Estado: [PENDIENTE: falta prueba humana y validación clínica independiente antes de uso asistencial].
