@@ -42,14 +42,14 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <details>
 <summary>3. Poblaciones especiales</summary>
 
-<div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Adulto mayor/frágil</strong></p><p class="population-reason">La edad avanzada, fragilidad y comorbilidad pueden aumentar la probabilidad de sangrado; vigilar signos clínicos y tratamientos concomitantes.</p></div>
+<div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Adulto mayor/frágil</strong></p><p class="population-reason">No requiere ajuste de dosis por edad; en pacientes frágiles individualizar el riesgo hemorrágico según comorbilidad, antecedentes y tratamientos concomitantes.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Insuficiencia renal</strong></p><p class="population-reason">La experiencia clínica es limitada y puede coexistir disfunción plaquetaria urémica; vigilar sangrado y hemograma si está indicado.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Hepatopatía</strong></p><p class="population-reason">Puede coexistir alteración de la hemostasia; valorar riesgo hemorrágico y función hepática antes y durante el tratamiento.</p></div>
 <div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Insuficiencia hepática grave</strong></p><p class="population-reason">La ficha técnica consultada la considera contraindicación; confirmar la ficha vigente del producto utilizado.</p></div>
 <div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hemorragia patológica activa</strong></p><p class="population-reason">La inhibición plaquetaria puede agravar o prolongar el sangrado; constituye contraindicación.</p></div>
 <div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hipersensibilidad a clopidogrel</strong></p><p class="population-reason">Riesgo de reacción de hipersensibilidad; no administrar si existe antecedente confirmado.</p></div>
-<div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Embarazo</strong></p><p class="population-reason">Datos clínicos limitados; utilizar solo si la evaluación individual concluye que el beneficio esperado justifica la exposición.</p></div>
-<div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Lactancia</strong></p><p class="population-reason">No está bien establecido el paso a leche ni el efecto en el lactante; decidir según necesidad materna y alternativas.</p></div>
+<div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Embarazo</strong></p><p class="population-reason">Los datos humanos publicados no muestran una señal clara de daño fetal; ponderar beneficio materno y riesgo hemorrágico, especialmente cerca del parto.</p></div>
+<div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Lactancia</strong></p><p class="population-reason">No hay datos suficientes sobre presencia en leche humana; considerar necesidad materna, beneficios de lactancia y posible riesgo para el lactante.</p></div>
 <div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Menores de 18 años</strong></p><p class="population-reason">Seguridad y eficacia no establecidas para uso rutinario en población pediátrica.</p></div>
 <div class="status-legend status-legend-box"><span><i class="status status-green"></i>Seguro</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i>Sin evidencia suficiente</span></div>
 
@@ -74,4 +74,4 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 
 </details>
 
-<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional clopidogrel 75 mg; CPIC 2022 CYP2C19–clopidogrel; FDA Plavix prescribing information; guía ACC/AHA 2025 de síndrome coronario agudo.</div>
+<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional clopidogrel 75 mg; CPIC 2022 CYP2C19–clopidogrel; EMA, ficha técnica de clopidogrel (contraindicaciones y precauciones); DailyMed/FDA, información de embarazo, lactancia, uso pediátrico y riesgo hemorrágico; guía ACC/AHA 2025 de síndrome coronario agudo.</div>
