@@ -25,28 +25,31 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <details>
 <summary>2. Posología</summary>
 
-**Adultos:** 75 mg VO cada 24 h.
+**Adultos (mantenimiento):** 75 mg VO cada 24 h.
 
-**SCA/PCI:** carga habitual de 300 o 600 mg, seguida de 75 mg/día; definir según escenario y protocolo cardiológico.
+**Cardiopatía isquémica estable, infarto o ACV previo, enfermedad arterial periférica:** 75 mg/día, sin dosis de carga.
 
-**Ajustes:**
-- **Insuficiencia renal:** no requiere ajuste establecido; experiencia clínica limitada.
-- **Insuficiencia hepática grave:** contraindicado.
-- **Pediatría:** dosis no establecida para uso rutinario en menores de 18 años.
+**Síndrome coronario agudo (SCA):**
+- **Manejo médico sin fibrinólisis ni PCI:** carga de 300 mg; luego 75 mg/día.
+- **PCI (angioplastia):** carga de 600 mg; luego 75 mg/día.
+- **STEMI con fibrinólisis, edad ≤75 años:** carga de 300 mg; luego 75 mg/día.
+- **STEMI con fibrinólisis, edad >75 años:** iniciar con 75 mg/día, sin carga.
+
+**Ajuste renal:** no requiere ajuste de dosis establecido.
 
 </details>
 
 <details>
 <summary>3. Poblaciones especiales</summary>
 
-- <span class="status status-yellow">●</span> **Adulto mayor/frágil:** valorar riesgo hemorrágico.
-- <span class="status status-yellow">●</span> **Insuficiencia renal:** experiencia limitada; vigilar sangrado.
-- <span class="status status-yellow">●</span> **Hepatopatía:** valorar función hepática y riesgo hemorrágico.
-- <span class="status status-red">●</span> **Hemorragia patológica activa**
-- <span class="status status-red">●</span> **Hipersensibilidad a clopidogrel**
-- <span class="status status-gray">●</span> **Embarazo**
-- <span class="status status-gray">●</span> **Lactancia**
-- <span class="status status-gray">●</span> **Menores de 18 años**
+<p><span class="status status-yellow">●</span> <strong>Adulto mayor/frágil</strong></p>
+<p><span class="status status-yellow">●</span> <strong>Insuficiencia renal: experiencia limitada; vigilar sangrado</strong></p>
+<p><span class="status status-yellow">●</span> <strong>Hepatopatía</strong></p>
+<p><span class="status status-red">●</span> <strong>Hemorragia patológica activa</strong></p>
+<p><span class="status status-red">●</span> <strong>Hipersensibilidad a clopidogrel</strong></p>
+<p><span class="status status-gray">●</span> <strong>Embarazo</strong></p>
+<p><span class="status status-gray">●</span> <strong>Lactancia</strong></p>
+<p><span class="status status-gray">●</span> <strong>Menores de 18 años</strong></p>
 <div class="status-legend"><span><i class="status status-green"></i>Seguro</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i>Sin evidencia</span></div>
 
 </details>
@@ -70,4 +73,4 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 
 </details>
 
-<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional clopidogrel 75 mg; CPIC 2022 CYP2C19–clopidogrel; FDA Plavix prescribing information. Verificar ficha vigente y protocolo institucional. Material de apoyo sujeto a validación clínica.</div>
+<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional clopidogrel 75 mg; CPIC 2022 CYP2C19–clopidogrel; FDA Plavix prescribing information; guía ACC/AHA 2025 de síndrome coronario agudo.</div>
