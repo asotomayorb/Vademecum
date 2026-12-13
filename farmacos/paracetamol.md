@@ -10,29 +10,31 @@ alertas: []
 <details>
 <summary>1. Generalidades</summary>
 
-**Clase:** analgésico no opioide y antipirético de acción predominantemente central.
+**Clase:** analgésico no opioide y antipirético de acción central.
 
-**Eliminación:** metabolismo hepático predominante (glucuronidación y sulfatación); >90% de la dosis se excreta por orina en 24 h, principalmente como metabolitos; <5% como fármaco sin modificar.
+**Eliminación:** metabolismo hepático; >90% se elimina por orina como metabolitos y <5% sin modificar.
 
-**Advertencia:** la sobredosis puede causar hepatotoxicidad grave. Considerar todas las fuentes y vías; el riesgo aumenta con malnutrición, bajo peso, consumo crónico elevado de alcohol y hepatopatía.
+**Advertencia:** la sobredosis puede causar hepatotoxicidad grave. Considerar el aporte de todas las formulaciones y vías.
 
-**Comorbilidad renal:** en insuficiencia renal grave puede requerirse ampliar el intervalo entre dosis según ficha técnica.
+**Precaución:** mayor riesgo de toxicidad con malnutrición, bajo peso, consumo crónico elevado de alcohol o hepatopatía.
 
 </details>
 
 <details>
 <summary>2. Posología</summary>
 
-**Adultos (VO):** 500–1.000 mg cada 4–6 h. Máximo habitual: 3 g/día; hasta 4 g/día solo si la ficha técnica y el contexto clínico lo permiten. Reducir en pacientes con factores de riesgo.
+**Adultos (VO):** 500–1.000 mg cada 4–6 h. Máximo habitual: 3 g/día.
 
-**Pediatría (VO):** 10–15 mg/kg/dosis cada 4–6 h. Máximo: 60–75 mg/kg/día (según edad, formulación y protocolo; respetar máximo absoluto local).
+**Pediatría (VO):** 10–15 mg/kg/dosis cada 4–6 h. Máximo: 60–75 mg/kg/día, según edad y protocolo.
 
 **Ajustes:**
+- **ClCr 10–50 ml/min:** 500 mg cada 6 h.
+- **ClCr <10 ml/min:** 500 mg cada 8 h.
+- **Peso <50 kg, malnutrición o alcoholismo crónico:** máximo 60 mg/kg/día, sin superar 2 g/día.
+- **Insuficiencia hepática:** máximo 2 g/día; evitar en insuficiencia grave.
+- **IV/rectal:** usar pauta específica según formulación y peso.
 
-- **Insuficiencia renal grave (ClCr ≤30 ml/min):** reducir la dosis total y espaciar las administraciones; en formulaciones IV, el intervalo mínimo recomendado es 6 h. En formulaciones orales, seguir la pauta renal de la ficha técnica específica (algunas establecen 500 mg cada 6 h con FG 10–50 ml/min y cada 8 h con FG <10 ml/min).
-- **Peso <50 kg, malnutrición, deshidratación o alcoholismo crónico:** calcular por peso y reducir el máximo diario; algunas fichas establecen ≤60 mg/kg/día, con máximo de 2 g/día. Individualizar según producto y riesgo hepático.
-- **Insuficiencia hepática:** reducir dosis o prolongar intervalo; algunas fichas limitan a 2 g/día. Evitar extrapolar un máximo único entre formulaciones; verificar ficha técnica vigente.
-- **IV/rectal:** dosificación específica según formulación y peso. Sumar todas las vías y productos combinados en el total diario.
+*Los ajustes dependen de la formulación y ficha técnica vigente. Sumar todas las vías al máximo diario.*
 
 </details>
 
@@ -41,10 +43,10 @@ alertas: []
 
 - <span class="status status-green">●</span> **Embarazo**
 - <span class="status status-green">●</span> **Lactancia**
-- <span class="status status-yellow">●</span> **Bajo peso (<50 kg), malnutrición o consumo crónico elevado de alcohol:** reducir máximo diario según riesgo; evitar ayuno prolongado.
-- <span class="status status-yellow">●</span> **Adulto mayor frágil:** ajustar al peso, estado nutricional y función hepatorrenal.
-- <span class="status status-yellow">●</span> **Neonatos y lactantes pequeños:** pauta e intervalos específicos por edad.
-- <span class="status status-yellow">●</span> **Insuficiencia renal grave:** ampliar intervalo según ficha técnica.
+- <span class="status status-yellow">●</span> **Bajo peso, malnutrición o alcoholismo crónico:** reducir máximo diario.
+- <span class="status status-yellow">●</span> **Adulto mayor frágil:** ajustar según peso y función hepatorrenal.
+- <span class="status status-yellow">●</span> **Neonatos y lactantes:** pauta específica por edad.
+- <span class="status status-yellow">●</span> **Insuficiencia renal grave:** ampliar intervalo según función renal.
 - <span class="status status-red">●</span> **Insuficiencia hepática grave**
 <div class="status-legend"><span><i class="status status-green"></i>Seguro</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i>Sin evidencia</span></div>
 
@@ -53,18 +55,18 @@ alertas: []
 <details>
 <summary>4. Monitorización</summary>
 
-- **Sobredosis/sospecha de toxicidad:** concentración plasmática según tiempo de ingesta, AST/ALT, INR y creatinina; aplicar protocolo toxicológico.
-- **Uso prolongado con hepatopatía o factores de riesgo:** controlar función hepática según contexto clínico.
+- **Sobredosis:** concentración plasmática, AST/ALT, INR y creatinina; seguir protocolo toxicológico.
+- **Uso prolongado con hepatopatía o factores de riesgo:** función hepática según contexto.
 
 </details>
 
 <details>
 <summary>5. Interacciones</summary>
 
-- **Warfarina:** uso regular durante varios días puede elevar INR.
-- **Carbamazepina, fenitoína, fenobarbital y rifampicina:** posible aumento del riesgo de hepatotoxicidad.
-- **Otros productos con paracetamol/acetaminofeno:** duplicidad y sobredosis inadvertida.
+- **Warfarina:** el uso regular puede elevar el INR.
+- **Carbamazepina, fenitoína, fenobarbital y rifampicina:** pueden aumentar el riesgo de hepatotoxicidad.
+- **Otros productos con paracetamol:** riesgo de duplicidad y sobredosis.
 
 </details>
 
-<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional Panadol Adultos 500 mg (referencia histórica; verificar vigencia); FDA, acetaminophen safety information. Verificar ficha vigente y protocolo institucional. Material de apoyo sujeto a validación clínica.</div>
+<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional Panadol Adultos 500 mg (referencia histórica); FDA, acetaminophen safety information. Verificar ficha vigente y protocolo institucional. Material de apoyo sujeto a validación clínica.</div>
