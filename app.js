@@ -8,7 +8,7 @@ function parse(raw){
  m[1].split("\n").forEach(line=>{
   const x=line.match(/^([\w-]+):\s*(.*)$/);if(!x)return;
   let v=x[2].trim();
-  if(v.startsWith("[")&&v.endsWith("]"))meta[x[1]]=v.slice(1,-1).split(",").map(a=>a.trim());
+  if(v.startsWith("[")&&v.endsWith("]")){const inner=v.slice(1,-1).trim();meta[x[1]]=inner?inner.split(",").map(a=>a.trim()).filter(Boolean):[];}
   else if(v==="true"||v==="false")meta[x[1]]=v==="true";
   else meta[x[1]]=v.replace(/^["']|["']$/g,"");
  });
@@ -55,6 +55,8 @@ async function select(slug){
   const content=document.createElement("div");content.className="drug-content";
   content.innerHTML=window.marked?marked.parse(p.body):"<pre></pre>";
   if(!window.marked)content.querySelector("pre").textContent=p.body;
+  const accordions=[...content.querySelectorAll("details")];
+  accordions.forEach(current=>current.addEventListener("toggle",()=>{if(current.open)accordions.forEach(other=>{if(other!==current)other.open=false;});}));
   const box=$("#drugDetail");box.replaceChildren(head);
   const alerts=renderAlertas(p.meta.alertas||d.alertas);if(alerts)box.append(alerts);
   box.append(content);
