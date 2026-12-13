@@ -34,11 +34,13 @@ alertas: []
 <details>
 <summary>3. Poblaciones especiales</summary>
 
+- <span class="status status-green">●</span> **Embarazo**
+- <span class="status status-green">●</span> **Lactancia**
 - <span class="status status-yellow">●</span> **Bajo peso (<50 kg), malnutrición o consumo crónico elevado de alcohol:** reducir máximo diario según riesgo; evitar ayuno prolongado.
 - <span class="status status-yellow">●</span> **Adulto mayor frágil:** ajustar al peso, estado nutricional y función hepatorrenal.
 - <span class="status status-yellow">●</span> **Neonatos y lactantes pequeños:** pauta e intervalos específicos por edad.
-- <span class="status status-red">●</span> **Insuficiencia hepática grave**
 - <span class="status status-yellow">●</span> **Insuficiencia renal grave:** ampliar intervalo según ficha técnica.
+- <span class="status status-red">●</span> **Insuficiencia hepática grave**
 <div class="status-legend"><span><i class="status status-green"></i>Seguro</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i>Sin evidencia</span></div>
 
 </details>
