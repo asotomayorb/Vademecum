@@ -66,8 +66,31 @@ async function init(){
  try{
   const r=await fetch("farmacos/index.json");if(!r.ok)throw Error("index.json");
   state.drugs=await r.json();
-  for(const [id,vals] of [["categoryFilter",[...new Set(state.drugs.flatMap(d=>d.categorias))].sort()],["functionFilter",[...new Set(state.drugs.flatMap(d=>d.funciones))].sort()]])
-   vals.forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v.replace(/^#/,"");$("#"+id).append(o);});
+  const categoryTaxonomy=[
+   ["#DigestivoMetabolismo","Digestivo y metabolismo"],
+   ["#Hematología","Hematología"],
+   ["#Cardiovascular","Cardiovascular"],
+   ["#Dermatología","Dermatología"],
+   ["#Genitourinario","Genitourinario y salud sexual"],
+   ["#EndocrinoMetabólico","Endocrino y metabolismo hormonal"],
+   ["#Antiinfeccioso","Antiinfecciosos sistémicos"],
+   ["#OncologíaInmunología","Oncología e inmunología"],
+   ["#Musculoesquelético","Musculoesquelético"],
+   ["#SistemaNervioso","Sistema nervioso"],
+   ["#Antiparasitarios","Antiparasitarios"],
+   ["#Respiratorio","Respiratorio"],
+   ["#ÓrganosSentidos","Órganos de los sentidos"],
+   ["#Otros","Otros / varios"],
+   ["#DolorFiebre","Dolor y fiebre (transversal)"]
+  ];
+  categoryTaxonomy.forEach(([value,label])=>{
+   const o=document.createElement("option");o.value=value;o.textContent=label;
+   o.disabled=!state.drugs.some(d=>d.categorias.includes(value));
+   $("#categoryFilter").append(o);
+  });
+  [...new Set(state.drugs.flatMap(d=>d.funciones))].sort().forEach(v=>{
+   const o=document.createElement("option");o.value=v;o.textContent=v.replace(/^#/,"");$("#functionFilter").append(o);
+  });
   render();if(state.drugs.length)select(state.drugs[0].slug);
  }catch(e){$("#drugList").textContent="No se pudo cargar el catálogo.";console.error(e);}
 }
