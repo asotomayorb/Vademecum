@@ -42,16 +42,16 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <details>
 <summary>3. Poblaciones especiales</summary>
 
-<p><span class="status status-yellow">●</span> <strong>Adulto mayor/frágil</strong></p>
-<p><span class="status status-yellow">●</span> <strong>Insuficiencia renal: experiencia limitada; vigilar sangrado</strong></p>
-<p><span class="status status-yellow">●</span> <strong>Hepatopatía</strong></p>
-<p><span class="status status-red">●</span> <strong>Insuficiencia hepática grave (contraindicada según ficha técnica EMA consultada)</strong></p>
-<p><span class="status status-red">●</span> <strong>Hemorragia patológica activa</strong></p>
-<p><span class="status status-red">●</span> <strong>Hipersensibilidad a clopidogrel</strong></p>
-<p><span class="status status-gray">●</span> <strong>Embarazo</strong></p>
-<p><span class="status status-gray">●</span> <strong>Lactancia</strong></p>
-<p><span class="status status-gray">●</span> <strong>Menores de 18 años</strong></p>
-<div class="status-legend"><span><i class="status status-green"></i>Seguro</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i>Sin evidencia</span></div>
+<div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Adulto mayor/frágil</strong></p><p class="population-reason">La edad avanzada, fragilidad y comorbilidad pueden aumentar la probabilidad de sangrado; vigilar signos clínicos y tratamientos concomitantes.</p></div>
+<div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Insuficiencia renal</strong></p><p class="population-reason">La experiencia clínica es limitada y puede coexistir disfunción plaquetaria urémica; vigilar sangrado y hemograma si está indicado.</p></div>
+<div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Hepatopatía</strong></p><p class="population-reason">Puede coexistir alteración de la hemostasia; valorar riesgo hemorrágico y función hepática antes y durante el tratamiento.</p></div>
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Insuficiencia hepática grave</strong></p><p class="population-reason">La ficha técnica consultada la considera contraindicación; confirmar la ficha vigente del producto utilizado.</p></div>
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hemorragia patológica activa</strong></p><p class="population-reason">La inhibición plaquetaria puede agravar o prolongar el sangrado; constituye contraindicación.</p></div>
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hipersensibilidad a clopidogrel</strong></p><p class="population-reason">Riesgo de reacción de hipersensibilidad; no administrar si existe antecedente confirmado.</p></div>
+<div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Embarazo</strong></p><p class="population-reason">Datos clínicos limitados; utilizar solo si la evaluación individual concluye que el beneficio esperado justifica la exposición.</p></div>
+<div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Lactancia</strong></p><p class="population-reason">No está bien establecido el paso a leche ni el efecto en el lactante; decidir según necesidad materna y alternativas.</p></div>
+<div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Menores de 18 años</strong></p><p class="population-reason">Seguridad y eficacia no establecidas para uso rutinario en población pediátrica.</p></div>
+<div class="status-legend status-legend-box"><span><i class="status status-green"></i>Seguro</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i>Sin evidencia suficiente</span></div>
 
 </details>
 
