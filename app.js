@@ -36,9 +36,7 @@ function renderAlertas(alertas){
  if(!Array.isArray(alertas)||!alertas.length)return null;
  const wrap=document.createElement("aside");wrap.className="clinical-alert";
  const label=document.createElement("strong");label.textContent="Alerta";wrap.append(label);
- const ul=document.createElement("ul");
- alertas.forEach(item=>{const li=document.createElement("li");li.textContent=item;ul.append(li);});
- wrap.append(ul);return wrap;
+ const message=document.createElement("span");message.textContent=alertas[0];wrap.append(message);return wrap;
 }
 async function select(slug){
  state.active=slug;render();const d=state.drugs.find(x=>x.slug===slug);
