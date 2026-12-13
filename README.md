@@ -53,26 +53,35 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 
 1. **Barra superior:** identidad Vademécum, referencia Chile–LATAM y control de tema.
 2. **Título principal:** solo “Medicamentos”.
-3. **Búsqueda y filtros:** buscador, categoría sistémica y función farmacológica; sin filtro farmacogenético.
-4. **Encabezado de biblioteca:** título “Fármacos” y contador de resultados.
-5. **Listado:** nombre del medicamento y vía de administración alineada a la derecha; sin distintivo de alerta en las tarjetas.
+3. **Búsqueda y filtros:** buscador, selectores rotulados “Categoría” y “Función”, ambos con opción inicial “Todas”; sin filtro farmacogenético.
+4. **Encabezado de resultados:** título “Fármacos” y contador; sin rótulo “Biblioteca”.
+5. **Listado:** nombre del medicamento y vía alineada a la derecha; sin alerta en las tarjetas.
 6. **Cabecera de ficha:** nombre y vía a la derecha; sin rótulo “Ficha farmacológica”.
-7. **Alertas contextuales:** bloque “Alerta” solo cuando la ficha declara una advertencia clínicamente relevante. Puede incluir alertas farmacogenéticas u otras advertencias prácticas; no se muestra para paracetamol.
-8. **Contenido clínico:** cinco módulos desplegables. La descripción/clase, órganos de eliminación, comorbilidades e interrogatorio se integran en “1. Generalidades”.
-9. **Módulos clínicos:** “1. Generalidades”, “2. Posología”, “3. Poblaciones especiales”, “4. Monitorización” y “5. Interacciones”. En poblaciones especiales cada condición lleva semáforo: verde (seguro), amarillo (autorizado con reparos), rojo (contraindicado), gris (sin evidencia suficiente). Monitorización se limita a reacciones adversas y controles clínicamente relevantes.
-10. **Fuentes y pie global:** referencias, advertencia de uso profesional, versión y enlace regulatorio.
+7. **Alerta contextual:** mensaje breve, solo cuando aplica. El detalle y la conducta se desarrollan en Generalidades.
+8. **Módulos clínicos:** cinco acordeones: “1. Generalidades”, “2. Posología”, “3. Poblaciones especiales”, “4. Monitorización” y “5. Interacciones”.
+9. **Generalidades:** clase, advertencias, eliminación/comorbilidades y los antecedentes clínicos que condicionan la conducta; sin interrogatorio separado.
+10. **Poblaciones especiales:** un círculo de color por condición (verde seguro, amarillo precaución, rojo contraindicado, gris sin evidencia), con leyenda compacta al final. Omitir condiciones seguras si no modifican la conducta.
+11. **Monitorización:** solo reacciones adversas y controles con relevancia clínica; evitar controles rutinarios innecesarios.
+12. **Interacciones:** solo medicamentos; los factores no farmacológicos se documentan en el apartado clínico correspondiente.
+13. **Fuentes y pie global:** referencias, advertencia de uso profesional, versión y enlace regulatorio.
 
-## Checkpoint fijado
+## Criterios de datos farmacocinéticos
 
-- Rama de respaldo: `checkpoint/initial-ui-2026-12-13`.
-- Punto guardado: estado de la interfaz anterior a la edición solicitada el 13-12-2026.
-- La rama `main` contiene los cambios posteriores; el checkpoint conserva el estado anterior para recuperación.
+- Paracetamol: metabolismo hepático predominante; más del 90% de la dosis se excreta en orina dentro de 24 horas, principalmente como metabolitos; menos del 5% como fármaco sin modificar. No se atribuye un porcentaje a deposiciones. Referencias de ficha FDA: [acetaminophen](https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/204957s000lbl.pdf) y [DailyMed](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88c29438-3648-4b09-bd43-70ad7a35bcb5).
+- Clopidogrel: metabolismo hepático extenso; tras dosis radiomarcada, aproximadamente 50% de la radioactividad se recuperó en orina y 46% en heces durante cinco días. Estos porcentajes corresponden a radioactividad total/metabolitos, no a fármaco activo. [FDA Plavix label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/020839s078lbl.pdf).
+
+## Checkpoints fijados
+
+- `checkpoint/initial-ui-2026-12-13`: estado anterior al primer rediseño de secciones.
+- `checkpoint/ui-before-clinical-refinement-2026-12-13`: estado de `main` justo antes de la refinación clínica y visual solicitada el 13-12-2026.
+- Ambas ramas conservan sus respectivos estados de respaldo; `main` contiene los cambios posteriores.
 
 ## Bitácora
 
 - Instrucción: iniciar el Vademécum Clínico Avanzado en un repositorio independiente, con arquitectura estática y fichas de paracetamol y clopidogrel.
 - Archivos creados: `index.html`, `styles.css`, `app.js`, `farmacos/index.json`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`.
-- Validación técnica de esta iteración: sintaxis JavaScript correcta, JSON parseable, cinco módulos desplegables por ficha, filtro PGx y rótulo de cabecera retirados, alertas genéricas renderizadas desde metadatos; despliegue Render alcanzó estado LIVE.
-- Archivos modificados en esta iteración: `index.html`, `app.js`, `styles.css`, `farmacos/index.json`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`.
-- Pendiente: prueba humana de búsqueda/filtros/lectura móvil y revisión clínica de dosis, semáforos y alertas contra fichas ISP actuales.
+- Validación técnica de esta iteración: sintaxis JavaScript correcta, JSON parseable, cinco módulos por ficha, etiquetas de filtros abreviadas, rótulo Biblioteca retirado, alerta contextual breve y semáforos renderizados como círculos.
+- Archivos modificados en esta iteración: `index.html`, `app.js`, `styles.css`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`, `farmacos/index.json`.
+- Ajustes clínicos: interrogatorio separado eliminado e integrado en Generalidades; comorbilidades trasladadas a poblaciones especiales cuando condicionan conducta; monitorización e interacciones depuradas. Se añadieron porcentajes de excreción con fuente y contexto explícitos.
+- Pendiente: prueba humana de búsqueda/filtros/lectura móvil y revisión clínica independiente de dosis, semáforos, alertas y monografías frente a fichas ISP vigentes.
 - Estado: [PENDIENTE: falta prueba humana y validación clínica independiente antes de uso asistencial].
