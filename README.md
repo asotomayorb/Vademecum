@@ -88,8 +88,9 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 - `checkpoint/pre-category-colors-clinical-concision-2026-12-13`: estado anterior a la paleta cromática por categoría y simplificación clínica.
 - `checkpoint/before-alert-accordion-layout-2026-12-13`: estado anterior a la corrección de alertas vacías y acordeones.
 - `checkpoint/before-paracetamol-populations-padding-2026-12-13`: estado de `main` antes del ajuste de padding y recuperación de poblaciones seguras en paracetamol.
+- `checkpoint/before-dosing-adjustments-taxonomy-2026-12-13`: estado anterior a los ajustes posológicos y revisión taxonómica.
+- `checkpoint/before-text-concision-2026-12-13`: estado de `main` antes de simplificar las fichas clínicas.
 - Las ramas conservan sus respectivos estados de respaldo; `main` contiene los cambios posteriores.
-
 
 ## Revisión de categorías y funciones (13-12-2026)
 
@@ -102,8 +103,11 @@ Criterio propuesto: mantener **categoría** como área clínica/sistema terapéu
 
 ## Bitácora
 
-- Instrucción: fijar checkpoint y añadir ajustes posológicos por función renal u otros factores; inventariar categorías y funciones y evaluar coherencia.
-- Checkpoint creado desde `main`: `checkpoint/before-dosing-adjustments-taxonomy-2026-12-13`.
-- Archivos modificados: `farmacos/paracetamol.md` (ajustes por insuficiencia renal grave, bajo peso/malnutrición/deshidratación/alcoholismo y hepatopatía); `farmacos/clopidogrel.md` (aclaración de ausencia de pauta de ajuste renal validada y precauciones en hepatopatía); `README.md` (inventario y propuesta taxonómica).
+- Instrucción anterior: fijar checkpoint y añadir ajustes posológicos por función renal u otros factores; inventariar categorías y funciones y evaluar coherencia.
+- Archivos modificados: `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
+- Checkpoint previo: `checkpoint/before-dosing-adjustments-taxonomy-2026-12-13`.
 - Fuentes de referencia para los ajustes: fichas técnicas de paracetamol consultadas en emc/HPRA y ficha de producto clopidogrel de EMA. Las recomendaciones dependen de formulación y ficha vigente; requieren cotejo con ISP Chile.
-- Estado: [PENDIENTE: falta prueba humana y validación clínica independiente; pendiente aprobación del cambio de categoría de paracetamol].
+- Instrucción actual: fijar checkpoint y simplificar los textos clínicos, conservando la información necesaria para la conducta.
+- Checkpoint creado desde `main`: `checkpoint/before-text-concision-2026-12-13`.
+- Archivos modificados: `farmacos/paracetamol.md` y `farmacos/clopidogrel.md`. Se acortaron Generalidades, Posología, Poblaciones especiales, Monitorización e Interacciones; los ajustes se expresan en pautas breves.
+- Estado: [PENDIENTE: falta prueba humana en navegador y validación clínica independiente; confirmar que los ajustes posológicos concuerdan con las fichas técnicas específicas disponibles en Chile.]
