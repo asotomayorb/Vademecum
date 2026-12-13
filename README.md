@@ -1,17 +1,17 @@
 # Vademécum Clínico Avanzado
 
-Biblioteca web estática de consulta farmacológica con buscador, filtros por categoría y función, alerta farmacogenética y fichas Markdown.
+Biblioteca web estática de consulta farmacológica con buscador, filtros por categoría y función, alertas clínicas contextuales y fichas Markdown.
 
 ## Estado del proyecto
 
-[PENDIENTE: estructura inicial publicada y validaciones estáticas superadas; falta prueba funcional en navegador, revisión clínica independiente y ampliación del catálogo.]
+[PENDIENTE: cambios de interfaz y estructura publicados; falta prueba humana en navegador y revisión clínica independiente de las fichas.]
 
 ## Arquitectura
 
 - `index.html`: estructura y accesibilidad básica de la interfaz.
 - `styles.css`: diseño responsive y temas claro/oscuro.
-- `app.js`: carga del índice JSON, búsqueda, filtros y renderizado Markdown mediante marked.js CDN.
-- `farmacos/index.json`: índice y metadatos del catálogo.
+- `app.js`: carga del índice JSON, búsqueda, filtros y renderizado Markdown mediante marked.js CDN; alertas clínicas generales por ficha.
+- `farmacos/index.json`: índice y metadatos del catálogo, incluidas alertas clínicas contextuales.
 - `farmacos/paracetamol.md`: ficha inicial de paracetamol.
 - `farmacos/clopidogrel.md`: ficha inicial de clopidogrel con alerta CYP2C19.
 
@@ -49,29 +49,30 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 - [CPIC – CYP2C19 and clopidogrel, 2022 update](https://pmc.ncbi.nlm.nih.gov/articles/PMC9287492/)
 - [FDA – Plavix prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/020839s078lbl.pdf)
 
-## Clasificación de la interfaz actual (base para próximas ediciones)
+## Estructura vigente de la interfaz
 
-La pantalla móvil observada se divide en estas áreas, en orden vertical:
-
-1. **Barra superior / identidad:** isotipo, nombre Vademécum, descriptor “Clínico avanzado”, referencia Chile–LATAM y control de tema.
-2. **Hero / presentación:** etiqueta “Consulta farmacológica”, titular, bajada descriptiva y contador de fármacos.
-3. **Panel de búsqueda y filtros:** campo de búsqueda, filtro por categoría sistémica, filtro por función farmacológica y toggle de alerta farmacogenética.
+1. **Barra superior:** identidad Vademécum, referencia Chile–LATAM y control de tema.
+2. **Título principal:** solo “Medicamentos”.
+3. **Búsqueda y filtros:** buscador, categoría sistémica y función farmacológica; sin filtro farmacogenético.
 4. **Encabezado de biblioteca:** título “Fármacos” y contador de resultados.
-5. **Listado de resultados:** tarjetas seleccionables con nombre, vías, etiquetas de categoría y distintivo de alerta PGx.
-6. **Cabecera de ficha:** etiqueta “Ficha farmacológica”, nombre del fármaco y chips de categorías, funciones y vías.
-7. **Alerta contextual de ficha:** aviso PGx cuando corresponde (actualmente se muestra en la tarjeta y en el detalle de clopidogrel).
-8. **Contenido introductorio de ficha:** título Markdown, descripción/clase y advertencias generales.
-9. **Interrogatorio obligatorio:** bloque destacado con preguntas clínicas previas.
-10. **Módulos clínicos desplegables:** cinco acordeones: (a) posología y cálculo, (b) poblaciones especiales/estado reproductivo, (c) eliminación y comorbilidades, (d) biomarcadores/monitorización, (e) interacciones/aspectos operativos.
-11. **Fuentes y advertencia de uso:** referencias y nota de verificación clínica/regulatoria al pie de cada ficha.
-12. **Pie global:** código/versión visual, leyenda de apoyo profesional y enlace a fuentes regulatorias.
+5. **Listado:** nombre del medicamento y vía de administración alineada a la derecha; sin distintivo de alerta en las tarjetas.
+6. **Cabecera de ficha:** nombre y vía a la derecha; sin rótulo “Ficha farmacológica”.
+7. **Alertas contextuales:** bloque “Alerta” solo cuando la ficha declara una advertencia clínicamente relevante. Puede incluir alertas farmacogenéticas u otras advertencias prácticas; no se muestra para paracetamol.
+8. **Contenido clínico:** cinco módulos desplegables. La descripción/clase, órganos de eliminación, comorbilidades e interrogatorio se integran en “1. Generalidades”.
+9. **Módulos clínicos:** “1. Generalidades”, “2. Posología”, “3. Poblaciones especiales”, “4. Monitorización” y “5. Interacciones”. En poblaciones especiales cada condición lleva semáforo: verde (seguro), amarillo (autorizado con reparos), rojo (contraindicado), gris (sin evidencia suficiente). Monitorización se limita a reacciones adversas y controles clínicamente relevantes.
+10. **Fuentes y pie global:** referencias, advertencia de uso profesional, versión y enlace regulatorio.
 
-**Orden recomendado para futuras iteraciones:** trabajar por sección y conservar identificadores/funcionalidad de las demás; separar ajustes de estructura, estilo visual y comportamiento. En móvil, el listado aparece antes del detalle de ficha; en escritorio, ambos se presentan en columnas.
+## Checkpoint fijado
+
+- Rama de respaldo: `checkpoint/initial-ui-2026-12-13`.
+- Punto guardado: estado de la interfaz anterior a la edición solicitada el 13-12-2026.
+- La rama `main` contiene los cambios posteriores; el checkpoint conserva el estado anterior para recuperación.
 
 ## Bitácora
 
 - Instrucción: iniciar el Vademécum Clínico Avanzado en un repositorio independiente, con arquitectura estática y fichas de paracetamol y clopidogrel.
 - Archivos creados: `index.html`, `styles.css`, `app.js`, `farmacos/index.json`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`.
-- Validación técnica: sintaxis JavaScript comprobada, JSON parseable, cinco bloques desplegables en cada ficha y flags farmacogenéticos verificados; despliegue Render alcanzó estado LIVE.
-- Pendiente: prueba humana de búsqueda/filtros/lectura móvil, validación clínica de dosis e interacciones contra fichas ISP actuales y expansión del vademécum.
-- Estado: [PENDIENTE: requiere prueba funcional en navegador y revisión clínica antes de uso asistencial].
+- Validación técnica de esta iteración: sintaxis JavaScript correcta, JSON parseable, cinco módulos desplegables por ficha, filtro PGx y rótulo de cabecera retirados, alertas genéricas renderizadas desde metadatos; despliegue Render alcanzó estado LIVE.
+- Archivos modificados en esta iteración: `index.html`, `app.js`, `styles.css`, `farmacos/index.json`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`.
+- Pendiente: prueba humana de búsqueda/filtros/lectura móvil y revisión clínica de dosis, semáforos y alertas contra fichas ISP actuales.
+- Estado: [PENDIENTE: falta prueba humana y validación clínica independiente antes de uso asistencial].
