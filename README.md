@@ -49,6 +49,7 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 - [CPIC – CYP2C19 and clopidogrel, 2022 update](https://pmc.ncbi.nlm.nih.gov/articles/PMC9287492/)
 - [FDA – Plavix prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/020839s078lbl.pdf)
 - [ACC/AHA – 2025 Guideline for the Management of Acute Coronary Syndromes](https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009)
+- [OMS – Anatomical Therapeutic Chemical (ATC) Classification](https://www.who.int/tools/atc-ddd-toolkit/atc-classification)
 
 ## Estructura vigente de la interfaz
 
@@ -61,7 +62,7 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 7. **Alerta contextual:** mensaje breve, solo cuando aplica. El detalle y la conducta se desarrollan en Generalidades.
 8. **Módulos clínicos:** cinco acordeones: “1. Generalidades”, “2. Posología”, “3. Poblaciones especiales”, “4. Monitorización” y “5. Interacciones”.
 9. **Generalidades:** clase, advertencias, eliminación/comorbilidades y los antecedentes clínicos que condicionan la conducta; sin interrogatorio separado.
-10. **Poblaciones especiales:** un círculo de color por condición (verde seguro, amarillo precaución, rojo contraindicado, gris sin evidencia), seguido directamente del texto, sin viñetas. Leyenda compacta al final.
+10. **Poblaciones especiales:** cada condición muestra estado, explicación breve del motivo clínico y una caja de leyenda diferenciada visualmente. Verde: uso aceptable según indicación; amarillo: precaución; rojo: contraindicado; gris: evidencia insuficiente/no establecida.
 11. **Monitorización:** solo reacciones adversas y controles con relevancia clínica; evitar controles rutinarios innecesarios.
 12. **Interacciones:** solo medicamentos; los factores no farmacológicos se documentan en el apartado clínico correspondiente.
 13. **Fuentes y pie global:** referencias, advertencia de uso profesional, versión y enlace regulatorio.
@@ -72,7 +73,7 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 - El bloque «Alerta» solo se crea cuando la ficha contiene una alerta no vacía. El parser YAML convierte `[]` en un arreglo vacío real, por lo que paracetamol no muestra el bloque.
 - Generalidades integra clase, eliminación, advertencias y comorbilidades en párrafos breves, sin subtítulo redundante.
 - Posología presenta dosis, intervalo, máximo y condiciones concretas para cada alternativa de pauta; no repite explicaciones propias de poblaciones especiales.
-- En poblaciones especiales, cada condición se presenta con su círculo de estado y texto, sin viñeta. El orden sigue la leyenda: verde, amarillo, rojo y gris; los nombres van en negrita.
+- En poblaciones especiales, cada condición se presenta en una caja breve con círculo de estado, nombre en negrita y justificación clínica. Los fondos distinguen estados (verde, amarillo, rojo y gris); la leyenda queda dentro de una caja independiente con fondo de acento. No usar viñetas.
 - Los acordeones de cada ficha son excluyentes: abrir uno cierra el anterior. Los párrafos dentro de los módulos tienen padding horizontal de 10 px respecto de los bordes de su contenedor.
 - Monitorización incluye únicamente situaciones que requieren control o actuación clínica; no se listan controles rutinarios innecesarios.
 - Interacciones se limita a medicamentos.
@@ -93,16 +94,43 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 - `checkpoint/before-dosing-adjustments-taxonomy-2026-12-13`: estado anterior a los ajustes posológicos y revisión taxonómica.
 - `checkpoint/before-text-concision-2026-12-13`: estado de `main` antes de simplificar las fichas clínicas.
 - `checkpoint/before-posology-populations-format-2026-12-13`: estado de `main` antes de aclarar alternativas posológicas y retirar viñetas en poblaciones especiales.
+- `checkpoint/before-10-3-rationales-category-taxonomy-2026-12-13`: estado de `main` antes de añadir justificaciones a poblaciones especiales y desplegar la taxonomía completa de categorías.
 - Las ramas conservan sus respectivos estados de respaldo; `main` contiene los cambios posteriores.
 
-## Revisión de categorías y funciones (13-12-2026)
+## Taxonomía de categorías y funciones (13-12-2026)
 
-Inventario del catálogo actual (2 fichas):
+La categoría representa el área clínica/sistema orgánico; la función representa el efecto farmacológico o finalidad terapéutica. Se adopta como estructura principal la clasificación anatómica ATC de la OMS (14 grupos de primer nivel), con nombres en español orientados a la navegación clínica:
 
-- **Categorías registradas:** `#SistemaNervioso` (paracetamol), `#Cardiovascular` (clopidogrel), `#Hematología` (clopidogrel).
-- **Funciones registradas:** `#Analgésico` y `#Antipirético` (paracetamol); `#AntiagregantePlaquetario` (clopidogrel).
+| Código ATC | Categoría canónica | Etiqueta |
+|---|---|---|
+| A | Digestivo y metabolismo | `#DigestivoMetabolismo` |
+| B | Hematología | `#Hematología` |
+| C | Cardiovascular | `#Cardiovascular` |
+| D | Dermatología | `#Dermatología` |
+| G | Genitourinario y hormonas sexuales | `#Genitourinario` |
+| H | Endocrino y hormonas sistémicas | `#EndocrinoMetabólico` |
+| J | Antiinfecciosos sistémicos | `#Antiinfeccioso` |
+| L | Oncología e inmunología | `#OncologíaInmunología` |
+| M | Musculoesquelético | `#Musculoesquelético` |
+| N | Sistema nervioso | `#SistemaNervioso` |
+| P | Antiparasitarios | `#Antiparasitarios` |
+| R | Respiratorio | `#Respiratorio` |
+| S | Órganos de los sentidos | `#ÓrganosSentidos` |
+| V | Otros / varios | `#Otros` |
 
-Criterio propuesto: mantener **categoría** como área clínica/sistema terapéutico y **función** como efecto farmacológico/uso. `#SistemaNervioso` para paracetamol es defendible por su acción predominantemente central, pero resulta poco intuitivo para búsqueda clínica; se recomienda reemplazarla por una categoría transversal como `#DolorFiebre` o `#DolorCuidadosPaliativos` (elegir una sola denominación y aplicarla consistentemente). Las funciones actuales son claras y no requieren cambio. Cardiovascular y Hematología para clopidogrel son pertinentes; se puede conservar ambas porque su uso antitrombótico conecta ambas áreas. No se crean ni renombrar etiquetas en esta iteración para evitar cambiar filtros sin aprobación.
+Se añade `#DolorFiebre` como **etiqueta clínica transversal de navegación**, no como grupo ATC adicional. Puede aplicarse a medicamentos usados en dolor o fiebre aunque su clasificación ATC pertenezca a otro grupo. No reemplaza la categoría anatómica cuando esta sea útil; se asigna según el propósito principal de búsqueda del vademécum.
+
+El filtro Categoría muestra las 15 etiquetas del vocabulario controlado. Las categorías aún sin medicamentos aparecen deshabilitadas; se habilitan al incorporar una ficha que las utilice. Así se expone el catálogo posible sin ofrecer filtros vacíos.
+
+Criterios de asignación:
+- Asignar una o más categorías solo cuando exista pertinencia clínica clara; permitir categorías múltiples en fármacos transversales.
+- Mantener categoría separada de función. Ejemplos de funciones: analgésico, antipirético, antiagregante plaquetario, anticoagulante, antihipertensivo, antimicrobiano.
+- No crear categorías por cada diagnóstico, indicación, mecanismo o subclase farmacológica; esos conceptos corresponden a funciones, palabras clave o contenido de la ficha.
+- Preferir las 14 categorías ATC como vocabulario estable; revisar nuevas etiquetas transversales solo cuando aporten una búsqueda clínica real.
+
+**Asignación actual (2 fichas):** paracetamol: `#DolorFiebre`; clopidogrel: `#Cardiovascular`, `#Hematología`. Funciones: paracetamol `#Analgésico`, `#Antipirético`; clopidogrel `#AntiagregantePlaquetario`.
+
+Referencia estructural: [OMS – ATC/DDD classification](https://www.who.int/tools/atc-ddd-toolkit/atc-classification), que agrupa los medicamentos según órgano/sistema y propiedades terapéuticas, farmacológicas y químicas, en cinco niveles.
 
 ## Bitácora
 
@@ -117,3 +145,9 @@ Criterio propuesto: mantener **categoría** como área clínica/sistema terapéu
 - Clopidogrel: se especificaron dosis de carga de 300 mg para manejo médico de SCA y fibrinólisis en pacientes ≤75 años, 600 mg para PCI y ausencia de carga en STEMI con fibrinólisis en mayores de 75 años; mantenimiento 75 mg/día.
 - Ambas fichas: poblaciones especiales ahora muestran solo círculos de estado y texto, sin viñetas; se retiró la frase genérica final del bloque de fuentes.
 - Estado: [PENDIENTE: falta prueba humana en navegador y validación clínica independiente; confirmar las pautas con protocolos locales y fichas ISP vigentes.]
+- Instrucción actual: fijar checkpoint, justificar brevemente las precauciones de Poblaciones especiales con cajas visuales diferenciadas y establecer el listado completo de categorías.
+- Checkpoint creado desde `main`: `checkpoint/before-10-3-rationales-category-taxonomy-2026-12-13`.
+- Archivos modificados: `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`, `farmacos/index.json`, `app.js`, `styles.css` y `README.md`.
+- Poblaciones especiales: cada condición incorpora una justificación clínica concisa en caja de color; la leyenda se presenta en un recuadro independiente. Las explicaciones son orientación resumida y requieren validación clínica antes del uso asistencial.
+- Categorías: se adopta el vocabulario de 14 grupos anatómicos ATC de la OMS y una etiqueta transversal adicional `#DolorFiebre`; el filtro muestra todas las categorías y deshabilita las que aún no tienen fichas. Paracetamol pasa de `#SistemaNervioso` a `#DolorFiebre`.
+- Estado: [PENDIENTE: falta prueba humana en navegador, revisión clínica independiente de las nuevas justificaciones y validación de todas las fichas contra información ISP vigente.]
