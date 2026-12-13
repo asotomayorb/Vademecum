@@ -14,18 +14,10 @@ alertas: []
 
 **Advertencia principal:** la sobredosis puede causar lesión hepática grave, incluso antes de que aparezcan síntomas. Contabilizar todas las fuentes y vías.
 
-### Órganos de eliminación y comorbilidades
-- Metabolismo principalmente hepático por glucuronidación y sulfatación; una fracción forma NAPQI, normalmente neutralizado por glutatión.
-- Sobredosis, menor reserva de glutatión o inducción enzimática pueden precipitar hepatotoxicidad.
-- Los metabolitos se eliminan por vía renal; insuficiencia renal grave puede requerir ampliar intervalos según ficha.
-- Evaluar deshidratación, sepsis, ayuno, bajo peso, consumo de alcohol y enfermedad hepática o renal.
-
-### Interrogatorio obligatorio
-- ¿Qué productos con paracetamol/acetaminofeno tomó en las últimas 24–48 h? Revisar antigripales y combinaciones.
-- ¿Consumo habitual de alcohol, ayuno, malnutrición, bajo peso o fragilidad?
-- ¿Hepatopatía, hepatitis, cirrosis o enfermedad renal?
-- ¿Uso de carbamazepina, fenitoína, fenobarbital, rifampicina o warfarina?
-- En pediatría: peso actual, edad, concentración exacta y dispositivo dosificador.
+### Eliminación y comorbilidades
+- **Metabolismo:** hepático predominante (glucuronidación y sulfatación). **Excreción:** >90% de la dosis se elimina por orina en 24 h, principalmente como metabolitos; <5% como fármaco sin modificar. No asignar porcentaje relevante a deposiciones.
+- La sobredosis o la disminución de glutatión pueden favorecer acumulación de NAPQI y hepatotoxicidad.
+- La insuficiencia renal grave puede prolongar la eliminación de metabolitos y requerir ampliar intervalos según ficha técnica.
 
 </details>
 
@@ -51,34 +43,31 @@ No duplicar dosis ni combinar productos que contengan paracetamol. Sospecha de s
 <details>
 <summary>3. Poblaciones especiales</summary>
 
-- <span class="status status-green">VERDE · Seguro</span> **Embarazo:** puede utilizarse cuando esté clínicamente indicado, a la menor dosis eficaz y por el menor tiempo necesario; revisar ficha local.
-- <span class="status status-green">VERDE · Seguro</span> **Lactancia:** generalmente compatible a dosis terapéuticas; individualizar.
-- <span class="status status-yellow">AMARILLO · Precaución</span> **Neonatos y lactantes pequeños:** requieren intervalos y máximos específicos; no extrapolar pautas de niños mayores.
-- <span class="status status-yellow">AMARILLO · Precaución</span> **Bajo peso (<50 kg), adulto mayor frágil, malnutrición o consumo crónico de alcohol:** reducir el máximo diario según protocolo.
-- <span class="status status-red">ROJO · Contraindicado</span> **Insuficiencia hepática grave:** evitar según ficha técnica del producto.
-- <span class="status status-yellow">AMARILLO · Precaución</span> **Insuficiencia renal grave:** puede requerir ampliar intervalos y vigilancia según ficha.
+- <span class="status status-yellow">●</span> **Bajo peso (<50 kg), malnutrición o consumo crónico elevado de alcohol:** valorar un máximo diario menor y evitar ayuno prolongado; individualizar según protocolo.
+- <span class="status status-yellow">●</span> **Adulto mayor frágil:** valorar peso, nutrición, función hepática/renal y dosis total.
+- <span class="status status-yellow">●</span> **Neonatos y lactantes pequeños:** requieren intervalos y máximos específicos; no extrapolar pautas de niños mayores.
+- <span class="status status-red">●</span> **Insuficiencia hepática grave:** contraindicado/evitar según ficha técnica del producto.
+- <span class="status status-yellow">●</span> **Insuficiencia renal grave:** puede requerir ampliar intervalos según ficha.
+- **Leyenda:** 🟢 seguro · 🟡 precaución · 🔴 contraindicado · ⚪ sin evidencia.
 
 </details>
 
 <details>
 <summary>4. Monitorización</summary>
 
-- **Uso breve a dosis terapéuticas en paciente sano:** no suele requerir controles de laboratorio.
-- **Uso prolongado o factores de riesgo hepático:** considerar ALT/AST y bilirrubina; reevaluar necesidad y dosis.
-- **Sospecha de sobredosis:** concentración plasmática interpretada según tiempo de ingesta (nomograma solo en ingesta aguda única con hora conocida y ventana válida), AST/ALT, INR y creatinina, entre otros exámenes según gravedad.
-- **Reacción adversa relevante:** lesión hepática; suspender y evaluar urgentemente ante sospecha clínica de toxicidad.
-- **Tratamiento de sobredosis:** N-acetilcisteína es el antídoto; aplicar protocolo toxicológico sin demoras innecesarias.
+- **Uso agudo o crónico dentro de dosis recomendadas, sin factores de riesgo:** no requiere monitorización de laboratorio rutinaria.
+- **Sospecha de sobredosis:** concentración plasmática interpretada según tiempo de ingesta (nomograma solo en ingesta aguda única con hora conocida y ventana válida), AST/ALT, INR y creatinina según evaluación toxicológica.
+- **Enfermedad hepática o uso prolongado con factores de riesgo:** considerar función hepática según contexto clínico; no es control rutinario para todo paciente.
 
 </details>
 
 <details>
 <summary>5. Interacciones</summary>
 
-- **Warfarina:** uso regular durante varios días puede elevar INR; monitorizar si se inicia o suspende uso sostenido.
-- **Carbamazepina, fenitoína, fenobarbital y rifampicina:** posible aumento del riesgo de hepatotoxicidad.
-- **Alcohol crónico elevado:** aumenta la preocupación por toxicidad hepática, especialmente con malnutrición.
-- **Antigripales, analgésicos combinados y productos OTC:** comprobar composición para evitar duplicidad de paracetamol.
+- **Warfarina:** el uso regular durante varios días puede elevar INR.
+- **Carbamazepina, fenitoína, fenobarbital y rifampicina:** pueden aumentar el riesgo de hepatotoxicidad.
+- **Otros productos con paracetamol/acetaminofeno:** duplicidad y sobredosis inadvertida.
 
 </details>
 
-<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional Panadol Adultos 500 mg (Reg. F-4231/10; documento histórico, verificar vigencia); FDA, acetaminophen safety information. Consultar ficha actual y protocolo institucional. Esta ficha es material de apoyo y requiere validación clínica antes de uso asistencial.</div>
+<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional Panadol Adultos 500 mg (Reg. F-4231/10; documento histórico, verificar vigencia); FDA, acetaminophen safety information. Los datos de eliminación varían según formulación y población. Consultar ficha actual y protocolo institucional. Esta ficha es material de apoyo y requiere validación clínica antes de uso asistencial.</div>
