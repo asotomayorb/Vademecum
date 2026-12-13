@@ -48,7 +48,7 @@ No duplicar dosis ni combinar productos que contengan paracetamol. Sospecha de s
 - <span class="status status-yellow">●</span> **Neonatos y lactantes pequeños:** requieren intervalos y máximos específicos; no extrapolar pautas de niños mayores.
 - <span class="status status-red">●</span> **Insuficiencia hepática grave:** contraindicado/evitar según ficha técnica del producto.
 - <span class="status status-yellow">●</span> **Insuficiencia renal grave:** puede requerir ampliar intervalos según ficha.
-- **Leyenda:** 🟢 seguro · 🟡 precaución · 🔴 contraindicado · ⚪ sin evidencia.
+<div class="status-legend"><span><i class="status status-green"></i>Seguro</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i>Sin evidencia</span></div>
 
 </details>
 
