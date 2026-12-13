@@ -1,0 +1,46 @@
+[
+  {
+    "nombre": "Paracetamol",
+    "slug": "paracetamol",
+    "categorias": [
+      "#SistemaNervioso"
+    ],
+    "funciones": [
+      "#Analgésico",
+      "#Antipirético"
+    ],
+    "vias": [
+      "Oral",
+      "Intravenosa",
+      "Rectal"
+    ],
+    "genetica": false,
+    "keywords": [
+      "acetaminofeno",
+      "dolor",
+      "fiebre"
+    ]
+  },
+  {
+    "nombre": "Clopidogrel",
+    "slug": "clopidogrel",
+    "categorias": [
+      "#Cardiovascular",
+      "#Hematología"
+    ],
+    "funciones": [
+      "#AntiagregantePlaquetario"
+    ],
+    "vias": [
+      "Oral"
+    ],
+    "genetica": true,
+    "keywords": [
+      "P2Y12",
+      "CYP2C19",
+      "antiagregante",
+      "stent",
+      "plaquetas"
+    ]
+  }
+]
