@@ -51,7 +51,7 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Embarazo</strong></p><p class="population-reason">Los datos humanos publicados no muestran una señal clara de daño fetal; ponderar beneficio materno y riesgo hemorrágico, especialmente cerca del parto.</p></div>
 <div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Lactancia</strong></p><p class="population-reason">No hay datos suficientes sobre presencia en leche humana; considerar necesidad materna, beneficios de lactancia y posible riesgo para el lactante.</p></div>
 <div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Menores de 18 años</strong></p><p class="population-reason">Seguridad y eficacia no establecidas para uso rutinario en población pediátrica.</p></div>
-<div class="status-legend status-legend-box"><span><i class="status status-green"></i>Seguro</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i>Sin evidencia suficiente</span></div>
+<div class="status-legend status-legend-box"><span><i class="status status-green"></i >Uso aceptable</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i >Datos insuficientes</span></div>
 
 </details>
 
