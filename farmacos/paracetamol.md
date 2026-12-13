@@ -45,7 +45,7 @@ alertas: []
 <div class="population-item population-green"><p><span class="status status-green">●</span> <strong>Lactancia</strong></p><p class="population-reason">La exposición del lactante a través de la leche es baja con dosis terapéuticas habituales.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Bajo peso, malnutrición o alcoholismo crónico</strong></p><p class="population-reason">Pueden reducir las reservas de glutatión y aumentar la susceptibilidad a lesión hepática; individualizar y limitar la dosis diaria.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Adulto mayor frágil</strong></p><p class="population-reason">La fragilidad, el bajo peso y la comorbilidad pueden exigir límites de dosis más conservadores.</p></div>
-<div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Neonatos y lactantes</strong></p><p class="population-reason">La dosificación depende estrictamente de edad, peso y formulación; evitar errores de concentración y duplicidad.</p></div>
+<div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Neonatos y lactantes</strong></p><p class="population-reason">La maduración metabólica y la depuración varían con la edad; ajustar estrictamente por edad, peso, intervalo y formulación para evitar errores de concentración.</p></div>
 <div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Insuficiencia hepática grave</strong></p><p class="population-reason">La capacidad de metabolizar el fármaco está comprometida y puede aumentar el riesgo de acumulación y hepatotoxicidad; contraindicación según producto.</p></div>
 <div class="status-legend status-legend-box"><span><i class="status status-green"></i>Seguro</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i>Sin evidencia suficiente</span></div>
 
@@ -68,4 +68,4 @@ alertas: []
 
 </details>
 
-<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional Panadol Adultos 500 mg (referencia histórica); FDA, acetaminophen safety information.</div>
+<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional Panadol Adultos 500 mg (referencia histórica); FDA, acetaminophen safety information; OMS, guía clínica sobre paracetamol en embarazo, lactancia e insuficiencia renal; HSE Irlanda, dosificación en adultos de bajo peso y con factores de hepatotoxicidad.</div>
