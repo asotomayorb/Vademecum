@@ -8,7 +8,7 @@ genetica: true
 alertas: [CYP2C19: posible menor efecto antiagregante.]
 ---
 <details>
-<summary>1. Generalidades</summary>
+<summary>1. Uso clínico y contraindicaciones</summary>
 
 **Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de CYP2C19, y las variantes de pérdida de función pueden reducir su efecto; en SCA/PCI, valorar una alternativa P2Y₁₂ según guía.
 
@@ -23,7 +23,7 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 </details>
 
 <details>
-<summary>2. Posología</summary>
+<summary>2. Dosis y administración</summary>
 
 **Mantenimiento habitual:** 75 mg VO cada 24 h. En prevención secundaria (cardiopatía isquémica estable, infarto o ACV previo, enfermedad arterial periférica), iniciar sin dosis de carga.
 
@@ -40,14 +40,11 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 </details>
 
 <details>
-<summary>3. Poblaciones especiales</summary>
+<summary>3. Ajustes y poblaciones especiales</summary>
 
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Adulto mayor/frágil</strong></p><p class="population-reason">No requiere ajuste de dosis por edad; en pacientes frágiles individualizar el riesgo hemorrágico según comorbilidad, antecedentes y tratamientos concomitantes.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Insuficiencia renal</strong></p><p class="population-reason">La experiencia clínica es limitada y puede coexistir disfunción plaquetaria urémica, lo que aumenta la vulnerabilidad al sangrado.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Hepatopatía</strong></p><p class="population-reason">Puede coexistir alteración de la hemostasia, aumentando el riesgo de sangrado.</p></div>
-<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Insuficiencia hepática grave</strong></p><p class="population-reason">La ficha técnica consultada la considera contraindicación; confirmar la ficha vigente del producto utilizado.</p></div>
-<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hemorragia patológica activa</strong></p><p class="population-reason">La inhibición plaquetaria puede agravar o prolongar el sangrado; constituye contraindicación.</p></div>
-<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hipersensibilidad a clopidogrel</strong></p><p class="population-reason">Riesgo de reacción de hipersensibilidad; no administrar si existe antecedente confirmado.</p></div>
 <div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Embarazo</strong></p><p class="population-reason">Los datos humanos publicados no muestran una señal clara de daño fetal; ponderar beneficio materno y riesgo hemorrágico, especialmente cerca del parto.</p></div>
 <div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Lactancia</strong></p><p class="population-reason">No hay datos suficientes sobre presencia en leche humana; considerar necesidad materna, beneficios de lactancia y posible riesgo para el lactante.</p></div>
 <div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Menores de 18 años</strong></p><p class="population-reason">Seguridad y eficacia no establecidas para uso rutinario en población pediátrica.</p></div>
@@ -56,7 +53,7 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 </details>
 
 <details>
-<summary>4. Monitorización</summary>
+<summary>4. Seguridad y monitorización</summary>
 
 **Reacciones adversas comunes descritas en el folleto ISP consultado:** dispepsia, dolor abdominal y diarrea. Infrecuentes: cefalea, mareos, náuseas, rash y prurito.
 
@@ -79,7 +76,7 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 </details>
 
 <details>
-<summary>6. Sobredosis</summary>
+<summary>6. Sobredosis y toxicidad</summary>
 
 Puede prolongar el tiempo de sangría y causar complicaciones hemorrágicas. No existe antídoto específico. Evaluar de urgencia la magnitud y localización del sangrado, hemograma/plaquetas y estabilidad hemodinámica; el manejo es de soporte y dirigido a la hemorragia. En sangrado grave o necesidad de reversión rápida, la transfusión de plaquetas puede considerarse por el equipo especialista; no es una medida automática para toda exposición.
 
