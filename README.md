@@ -86,6 +86,8 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 
 ## Checkpoints fijados
 
+- `checkpoint/before-search-reset-function-parent-2026-12-14`: estado de `main` antes de añadir el botón de limpieza de búsqueda y la selección automática de categoría al pulsar una función.
+
 - `checkpoint/initial-ui-2026-12-13`: estado anterior al primer rediseño de secciones.
 - `checkpoint/ui-before-clinical-refinement-2026-12-13`: estado de `main` antes de la segunda refinación clínica y visual.
 - `checkpoint/pre-category-colors-clinical-concision-2026-12-13`: estado anterior a la paleta cromática por categoría y simplificación clínica.
@@ -238,3 +240,13 @@ Criterios:
 - Validación: cambio localizado en el renderizado del selector; pendiente prueba visual y de interacción en navegador.
 - Render: no requiere cambios de variables de entorno, dependencias ni comandos de build/start.
 - Estado: [PENDIENTE: prueba humana del selector y revisión de la correspondencia categoría-función al ampliar el catálogo].
+
+- Instrucción actual: fijar checkpoint, añadir un botón para limpiar la búsqueda y hacer que seleccionar una etiqueta de función active también su categoría superior.
+- Checkpoint creado desde el estado de `main` previo a los cambios: `checkpoint/before-search-reset-function-parent-2026-12-14`.
+- Archivos modificados: `app.js`, `index.html`, `styles.css` y `README.md`.
+- Búsqueda: botón «×» integrado al campo; limpia el texto y actualiza los resultados sin alterar los filtros de categoría y función.
+- Jerarquía de etiquetas: al seleccionar una función desde una tarjeta o ficha, se selecciona automáticamente una categoría asociada al medicamento (se conserva la categoría actual si ya pertenece a esa ficha; si no, se elige la primera categoría de la ficha). El selector muestra simultáneamente categoría y función, y la etiqueta de categoría correspondiente queda marcada en el medicamento.
+- Corrección adicional: se ajustó la comprobación de la función seleccionada para consultar las opciones reales del selector, evitando una referencia inexistente.
+- Validación: cambios de código publicados; pendiente prueba visual y funcional en navegador, especialmente en medicamentos con más de una categoría.
+- Render: no requiere cambios de variables de entorno, dependencias ni comandos de build/start.
+- Estado: [PENDIENTE: prueba humana del botón de limpieza y de la selección jerárquica en fichas con una y varias categorías].
