@@ -8,7 +8,7 @@ genetica: false
 alertas: []
 ---
 <details>
-<summary>1. Generalidades</summary>
+<summary>1. Uso clínico y contraindicaciones</summary>
 
 **Clase:** analgésico no opioide y antipirético de acción central.
 
@@ -23,7 +23,7 @@ alertas: []
 </details>
 
 <details>
-<summary>2. Posología</summary>
+<summary>2. Dosis y administración</summary>
 
 **Adultos (VO):** 500–1.000 mg cada 4–6 h. Máximo habitual: 3 g/día.
 
@@ -41,20 +41,19 @@ alertas: []
 </details>
 
 <details>
-<summary>3. Poblaciones especiales</summary>
+<summary>3. Ajustes y poblaciones especiales</summary>
 
 <div class="population-item population-green"><p><span class="status status-green">●</span> <strong>Embarazo</strong></p><p class="population-reason">Puede utilizarse cuando está clínicamente indicado; preferir la menor dosis eficaz durante el menor tiempo necesario.</p></div>
 <div class="population-item population-green"><p><span class="status status-green">●</span> <strong>Lactancia</strong></p><p class="population-reason">La exposición del lactante a través de la leche es baja con dosis terapéuticas habituales.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Bajo peso, malnutrición o alcoholismo crónico</strong></p><p class="population-reason">Pueden reducir las reservas de glutatión y aumentar la susceptibilidad a lesión hepática.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Adulto mayor frágil</strong></p><p class="population-reason">La fragilidad y la comorbilidad pueden aumentar la susceptibilidad a eventos adversos.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Neonatos y lactantes</strong></p><p class="population-reason">La maduración metabólica y la depuración varían con la edad; ajustar estrictamente por edad, peso, intervalo y formulación para evitar errores de concentración.</p></div>
-<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Insuficiencia hepática grave</strong></p><p class="population-reason">La capacidad de metabolizar el fármaco está comprometida y puede aumentar el riesgo de acumulación y hepatotoxicidad; contraindicación según producto.</p></div>
 <div class="status-legend status-legend-box"><span><i class="status status-green"></i >Uso aceptable</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i >Datos insuficientes</span></div>
 
 </details>
 
 <details>
-<summary>4. Monitorización</summary>
+<summary>4. Seguridad y monitorización</summary>
 
 **Reacciones adversas:** el folleto ISP consultado describe como raras las reacciones alérgicas (erupción, prurito, descamación, edema facial o dificultad respiratoria). La lesión hepática grave es el riesgo principal de la sobredosis; puede aparecer de forma retardada.
 
@@ -72,7 +71,7 @@ alertas: []
 </details>
 
 <details>
-<summary>6. Sobredosis</summary>
+<summary>6. Sobredosis y toxicidad</summary>
 
 La sobredosis puede causar lesión hepática grave, inicialmente con pocos síntomas; no esperar a que aparezcan manifestaciones. Derivar de inmediato a urgencias/centro toxicológico ante ingesta superior a la indicada, dosis acumuladas inciertas o sospecha de sobredosis.
 
