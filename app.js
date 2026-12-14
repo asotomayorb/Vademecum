@@ -31,7 +31,7 @@ function render(){
   b.innerHTML='<span class="drug-card-main"><strong></strong><small class="route"></small></span><span class="tags taxonomy-tags"></span>';
   b.querySelector("strong").textContent=d.nombre;b.querySelector(".route").textContent=d.vias.join(" · ");
   (d.categorias||[]).forEach(t=>b.querySelector(".taxonomy-tags").append(makeTag(t,"category")));
-  (d.funciones||[]).forEach(t=>b.querySelector(".taxonomy-tags").append(makeTag(t,"function")));
+  (d.funciones||[]).forEach(t=>b.querySelector(".taxonomy-tags").append(makeTag(t,"function",d)));
   b.addEventListener("click",()=>select(d.slug));
   b.addEventListener("keydown",e=>{if(e.target===b&&(e.key==="Enter"||e.key===" ")){e.preventDefault();select(d.slug);}});
   $("#drugList").append(b);
@@ -68,14 +68,14 @@ const functionTaxonomy=[
  ["#Antiepiléptico","Antiepiléptico","N"],["#Antidepresivo","Antidepresivo","N"],["#Ansiolítico","Ansiolítico","N"],["#Antipsicótico","Antipsicótico","N"],["#Anestésico","Anestésico","N"],
  ["#Broncodilatador","Broncodilatador","R"],["#Antialérgico","Antialérgico","R"],["#Corticosteroide","Corticosteroide","H"],["#RelajanteMuscular","Relajante muscular","M"],["#Antiglaucomatoso","Antiglaucomatoso","S"],["#Antitusivo","Antitusivo","R"],["#Descongestionante","Descongestionante","R"],["#Antídoto","Antídoto","V"]
 ];
-function makeTag(tag,type){
+function makeTag(tag,type,drug=null){
  const s=document.createElement("button");s.type="button";
  s.className="tag filter-tag "+(type==="category"?"category-tag "+categoryClass(tag):"function-tag");
  s.dataset.tag=tag;s.dataset.filterType=type;
  s.textContent=tag.replace(/^#/,"");
  s.title="Filtrar por "+(type==="category"?"categoría":"función")+": "+s.textContent;
  s.setAttribute("aria-label",s.title);
- s.addEventListener("click",e=>{e.preventDefault();e.stopPropagation();applyTagFilter(tag,type);});
+ s.addEventListener("click",e=>{e.preventDefault();e.stopPropagation();applyTagFilter(tag,type,drug);});
  return s;
 }
 function syncTagStates(){
@@ -84,11 +84,22 @@ function syncTagStates(){
   el.setAttribute("aria-pressed",String(active));el.classList.toggle("selected",active);
  });
 }
-function applyTagFilter(tag,type){
+function applyTagFilter(tag,type,drug=null){
  if(type==="category"){
   state.category=state.category===tag?"":tag;$("#categoryFilter").value=state.category;
   refreshFunctionFilter();
- }else{state.fn=state.fn===tag?"":tag;$("#functionFilter").value=state.fn;}
+ }else{
+  // La función siempre lleva consigo una categoría superior. Si el fármaco
+  // tiene varias, conservar la ya seleccionada cuando sea compatible;
+  // de lo contrario elegir la primera categoría asociada a esa ficha.
+  const parentCategories=(drug?.categorias||[]);
+  const parent=parentCategories.includes(state.category)?state.category:parentCategories[0];
+  if(parent){
+   state.category=parent;$("#categoryFilter").value=parent;
+   refreshFunctionFilter();
+  }
+  state.fn=state.fn===tag?"":tag;$("#functionFilter").value=state.fn;
+ }
  render();syncTagStates();
 }
 function refreshFunctionFilter(){
@@ -114,7 +125,7 @@ function refreshFunctionFilter(){
   option.disabled=!state.drugs.some(d=>d.categorias.includes(state.category)&&d.funciones.includes(value));
   select.append(option);
  });
- if(previous&&[...group.querySelectorAll("option")].some(o=>o.value===previous&&!o.disabled)){state.fn=previous;select.value=previous;}
+ if(previous&&[...select.options].some(o=>o.value===previous&&!o.disabled)){state.fn=previous;select.value=previous;}
  else{state.fn="";select.value="";}
 }
 function renderAlertas(alertas){
@@ -134,7 +145,7 @@ async function select(slug){
   head.querySelector("h2").textContent=p.meta.nombre||d.nombre;
   head.querySelector(".detail-route").textContent=(p.meta.vias||d.vias||[]).join(" · ");
   (p.meta.categorias||d.categorias||[]).forEach(t=>head.querySelector(".taxonomy-tags").append(makeTag(t,"category")));
-  (p.meta.funciones||d.funciones||[]).forEach(t=>head.querySelector(".taxonomy-tags").append(makeTag(t,"function")));
+  (p.meta.funciones||d.funciones||[]).forEach(t=>head.querySelector(".taxonomy-tags").append(makeTag(t,"function",d)));
   syncTagStates();
   const content=document.createElement("div");content.className="drug-content";
   content.innerHTML=window.marked?marked.parse(p.body):"<pre></pre>";
@@ -160,6 +171,9 @@ async function init(){
  }catch(e){$("#drugList").textContent="No se pudo cargar el catálogo.";console.error(e);}
 }
 $("#searchInput").oninput=e=>{state.query=e.target.value;render();};
+$("#searchReset").onclick=()=>{
+ state.query="";$("#searchInput").value="";render();$("#searchInput").focus();
+};
 $("#categoryFilter").onchange=e=>{state.category=e.target.value;refreshFunctionFilter();render();};
 $("#functionFilter").onchange=e=>{state.fn=e.target.value;render();};
 $("#themeToggle").onclick=()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==="dark"?"light":"dark";localStorage.setItem("vademecum-theme",document.documentElement.dataset.theme);};
