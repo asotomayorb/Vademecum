@@ -161,3 +161,12 @@ Referencia estructural: [OMS – ATC/DDD classification](https://www.who.int/too
 - Resultados: cada tarjeta muestra todas las categorías asignadas al medicamento, con el mismo texto y la misma clase cromática que en el detalle; las funciones farmacológicas siguen mostrándose solo en la ficha.
 - Validación: cambio localizado en el renderizado de tarjetas; no requiere cambios de datos, estilos ni configuración de Render. Pendiente comprobar visualmente en navegador.
 - Estado: [PENDIENTE: falta prueba humana en navegador y revisión clínica independiente de las fichas].
+
+- Instrucción actual: fijar checkpoint y revisar cada medicamento para detectar duplicidades o redundancias.
+- Checkpoint creado desde `main` antes de la revisión: `checkpoint/before-medication-redundancy-review-2026-12-13`.
+- Archivos modificados: `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
+- Paracetamol: se retiró de Generalidades la advertencia de factores de riesgo que se repetía en Poblaciones especiales; la justificación de bajo peso/malnutrición/alcoholismo ya no repite la conducta posológica; se simplificó la explicación del adulto mayor frágil.
+- Clopidogrel: se consolidó el mecanismo CYP2C19 y su relevancia clínica en una sola explicación; se eliminó de Generalidades la repetición de contraindicaciones ya desarrolladas en Poblaciones especiales; se definió una sola vez la dosis de mantenimiento de 75 mg/día y las pautas de SCA remiten a ella.
+- Se conservaron las explicaciones clínicas que aportan un propósito distinto en cada módulo: posología (qué dosis usar), poblaciones especiales (por qué requiere precaución/está contraindicado) y monitorización (qué vigilar o cuándo actuar).
+- Validación técnica: JSON del índice válido y comprobaciones de texto confirmaron la retirada de los fragmentos redundantes. No se realizó validación clínica independiente ni prueba visual en navegador.
+- Estado: [PENDIENTE: revisión clínica independiente de dosis/contraindicaciones y prueba humana en navegador].
