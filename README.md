@@ -60,23 +60,23 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 5. **Listado:** nombre del medicamento, vía alineada a la derecha y etiquetas de categoría seguidas inmediatamente por las de función, en una misma línea flexible; todas son controles seleccionables para filtrar.
 6. **Cabecera de ficha:** nombre, vía a la derecha y etiquetas seleccionables de categoría seguidas por funciones en la misma línea flexible; sin rótulo “Ficha farmacológica”.
 7. **Alerta contextual:** mensaje breve, solo cuando aplica. El detalle y la conducta se desarrollan en Generalidades.
-8. **Módulos clínicos:** cinco acordeones: “1. Generalidades”, “2. Posología”, “3. Poblaciones especiales”, “4. Monitorización” y “5. Interacciones”.
-9. **Generalidades:** clase, advertencias, eliminación/comorbilidades y los antecedentes clínicos que condicionan la conducta; sin interrogatorio separado.
-10. **Poblaciones especiales:** cada condición muestra estado, explicación breve del motivo clínico y una caja de leyenda diferenciada visualmente. Verde: uso aceptable según indicación; amarillo: precaución; rojo: contraindicado; gris: evidencia insuficiente/no establecida.
-11. **Monitorización:** solo reacciones adversas y controles con relevancia clínica; evitar controles rutinarios innecesarios.
-12. **Interacciones:** solo medicamentos; los factores no farmacológicos se documentan en el apartado clínico correspondiente.
-13. **Fuentes y pie global:** referencias, advertencia de uso profesional, versión y enlace regulatorio.
+8. **Módulos clínicos:** seis acordeones: “1. Uso clínico y contraindicaciones”, “2. Dosis y administración”, “3. Ajustes y poblaciones especiales”, “4. Seguridad y monitorización”, “5. Interacciones” y “6. Sobredosis y toxicidad”.
+9. **Uso clínico y contraindicaciones:** clase, indicaciones, contraindicaciones y advertencias diferenciadas; farmacocinética solo cuando cambie la conducta clínica.
+10. **Ajustes y poblaciones especiales:** cada condición muestra estado, explicación breve del motivo clínico y una caja de leyenda diferenciada visualmente. Verde: uso aceptable según indicación; amarillo: precaución; rojo: contraindicado; gris: evidencia insuficiente/no establecida.
+11. **Seguridad y monitorización:** reacciones adversas frecuentes y graves, señales de alarma, controles y conducta; evitar controles rutinarios innecesarios.
+12. **Interacciones:** solo medicamentos; destacar relevancia y conducta práctica. Los factores no farmacológicos se documentan en el apartado clínico correspondiente.
+13. **Sobredosis y toxicidad:** evaluación, criterios de derivación y manejo cuando sea pertinente; omitir el módulo si no aporta información específica. Fuentes y pie global: referencias, advertencia de uso profesional, versión y enlace regulatorio.
 
 ## Convenciones visuales y clínicas actuales
 
 - Las etiquetas de categorías sistémicas usan una paleta diferenciada por categoría, consistente en tarjetas y cabecera de ficha. Las etiquetas de categoría y función son seleccionables: activan el filtro correspondiente; al volver a pulsar la etiqueta seleccionada, se limpia ese filtro.
 - El bloque «Alerta» solo se crea cuando la ficha contiene una alerta no vacía. El parser YAML convierte `[]` en un arreglo vacío real, por lo que paracetamol no muestra el bloque.
-- Generalidades integra clase, eliminación, advertencias y comorbilidades en párrafos breves, sin subtítulo redundante.
-- Posología presenta dosis, intervalo, máximo y condiciones concretas para cada alternativa de pauta; no repite explicaciones propias de poblaciones especiales.
+- Uso clínico y contraindicaciones separa indicaciones, contraindicaciones y advertencias. Evitar repetir las contraindicaciones en Poblaciones especiales.
+- Dosis y administración presenta dosis, intervalo, máximo, vía, duración, preparación/velocidad cuando corresponda y condiciones concretas para cada pauta; no usar referencias genéricas como «seguir pauta específica» si la vía está ofrecida.
 - En poblaciones especiales, cada condición se presenta en una caja breve con círculo de estado, nombre en negrita y justificación clínica. Los fondos distinguen estados (verde, amarillo, rojo y gris); la leyenda queda dentro de una caja independiente con fondo de acento. No usar viñetas.
 - Los acordeones de cada ficha son excluyentes: abrir uno cierra el anterior. Los párrafos dentro de los módulos tienen padding horizontal de 10 px respecto de los bordes de su contenedor.
-- Monitorización incluye únicamente situaciones que requieren control o actuación clínica; no se listan controles rutinarios innecesarios.
-- Interacciones se limita a medicamentos.
+- Seguridad y monitorización diferencia efectos frecuentes de eventos graves, indica señales de alarma y conducta; incluye solo controles que cambien decisiones clínicas.
+- Interacciones se limita a medicamentos e indica qué combinación evitar, ajustar o vigilar cuando corresponda.
 - Las fuentes al pie de cada ficha muestran referencias bibliográficas sin el texto genérico adicional de verificación y validación.
 
 ## Criterios de datos farmacocinéticos
@@ -85,6 +85,8 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 - Clopidogrel: metabolismo hepático extenso; tras dosis radiomarcada, aproximadamente 50% de la radioactividad se recuperó en orina y 46% en heces durante cinco días. Estos porcentajes corresponden a radioactividad total/metabolitos, no a fármaco activo. [FDA Plavix label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/020839s078lbl.pdf).
 
 ## Checkpoints fijados
+
+- `checkpoint/before-clinical-record-structure-review-2026-12-14`: estado de `main` antes de renombrar módulos y retirar contraindicaciones duplicadas en las fichas.
 
 - `checkpoint/before-search-reset-function-parent-2026-12-14`: estado de `main` antes de añadir el botón de limpieza de búsqueda y la selección automática de categoría al pulsar una función.
 
@@ -117,8 +119,7 @@ La categoría representa el área clínica/sistema orgánico; la función repres
 | J | Antiinfecciosos sistémicos | `#Antiinfeccioso` |
 | L | Oncología e inmunología | `#OncologíaInmunología` |
 | M | Musculoesquelético | `#Musculoesquelético` |
-| N | Sistema nervioso | `#SistemaNervioso` |
-| P | Antiparasitarios | `#Antiparasitarios` |
+| N | Sistema nervioso | `#SistemaNervioso` || P | Antiparasitarios | `#Antiparasitarios` |
 | R | Respiratorio | `#Respiratorio` |
 | S | Órganos de los sentidos | `#ÓrganosSentidos` |
 | V | Otros / varios | `#Otros` |
@@ -166,6 +167,18 @@ Criterios:
 - Admitir más de una función cuando el medicamento tenga efectos terapéuticos diferenciados y clínicamente relevantes.
 - No duplicar una función con una categoría; por ejemplo, «Hematología» es categoría y «Antiagregante plaquetario» es función.
 - La lista es un vocabulario de navegación ampliable, no un sustituto de la clasificación ATC completa ni una afirmación de que todas las funciones tengan fichas.
+
+## Bitácora
+
+- Instrucción actual: auditar la estructura de las fichas para priorizar utilidad clínica rápida, modificar títulos y retirar redundancias sin introducir pautas clínicas no verificadas.
+- Checkpoint creado desde `main`: `checkpoint/before-clinical-record-structure-review-2026-12-14`.
+- Archivos modificados: `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
+- Estructura: seis módulos renombrados como Uso clínico y contraindicaciones; Dosis y administración; Ajustes y poblaciones especiales; Seguridad y monitorización; Interacciones; Sobredosis y toxicidad.
+- Redundancias: se retiraron de Poblaciones especiales las contraindicaciones ya declaradas en Generalidades (insuficiencia hepática grave en paracetamol; insuficiencia hepática grave, hemorragia activa e hipersensibilidad en clopidogrel).
+- Pendientes clínicos detectados: completar pautas por vía IV/rectal de paracetamol; precisar máximos por peso/edad/formulación y criterios de ajuste; definir duración del clopidogrel por indicación sin universalizarla; reforzar conducta ante CYP2C19 y sangrado. Estos cambios requieren contraste con ficha profesional ISP vigente y guías aplicables antes de modificar dosis o recomendaciones.
+- Validación: cambios estructurales publicados en `main`; no se alteraron dosis ni recomendaciones terapéuticas. Falta validación clínica independiente y prueba humana visual/funcional.
+- Render: Static Site con auto deploy; no requiere cambios de variables de entorno, dependencias ni comandos build/start.
+- Estado: [PENDIENTE: cotejo clínico de los puntos específicos señalados y prueba humana en navegador].
 
 ## Bitácora
 
@@ -258,7 +271,6 @@ Criterios:
 - Resultado: el reset global limpia los tres criterios de búsqueda y reconstruye el selector de funciones; la ficha queda cerrada inicialmente y alterna abierta/cerrada al pulsar la misma tarjeta. Se eliminó la apertura automática del primer medicamento.
 - Render: sin cambios en dependencias, build, start, variables de entorno ni publicación.
 - Estado: [PENDIENTE: prueba humana en navegador del reset global, apertura/cierre de fichas y selección por teclado].
-
 
 - Instrucción actual: fijar checkpoint, mover el botón circular de reset a la derecha de la barra de texto y cerrar la ficha si el medicamento deja de coincidir con la búsqueda o filtros activos.
 - Checkpoint creado desde `main`: `checkpoint/before-reset-inline-detail-filter-2026-12-14`.
