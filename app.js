@@ -36,6 +36,7 @@ function render(){
   b.addEventListener("keydown",e=>{if(e.target===b&&(e.key==="Enter"||e.key===" ")){e.preventDefault();select(d.slug);}});
   $("#drugList").append(b);
  });
+ syncTagStates();
 }
 const categoryTaxonomy=[
  ["#DigestivoMetabolismo","Digestivo y metabolismo"],
