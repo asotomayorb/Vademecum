@@ -12,6 +12,10 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 
 **Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de CYP2C19, y las variantes de pérdida de función pueden reducir su efecto; en SCA/PCI, valorar una alternativa P2Y₁₂ según guía.
 
+**Indicaciones:** prevención de eventos aterotrombóticos en infarto de miocardio o ACV isquémico recientes y enfermedad arterial periférica establecida; también en síndrome coronario agudo, según estrategia de manejo y en combinación con AAS cuando corresponda.
+
+**Contraindicaciones:** sangrado patológico activo (p. ej., úlcera péptica o hemorragia intracraneal) e hipersensibilidad. El folleto ISP consultado agrega insuficiencia hepática grave; confirmar la ficha vigente del producto utilizado.
+
 **Eliminación:** metabolismo hepático; metabolitos por orina y heces.
 
 **Advertencia:** riesgo hemorrágico. No suspender sin indicación médica, especialmente tras SCA o implante de stent.
@@ -28,6 +32,8 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 - **PCI (angioplastia):** carga de 600 mg; luego dosis de mantenimiento habitual.
 - **STEMI con fibrinólisis, edad ≤75 años:** carga de 300 mg; luego dosis de mantenimiento habitual.
 - **STEMI con fibrinólisis, edad >75 años:** iniciar directamente con la dosis de mantenimiento habitual, sin carga.
+
+**Procedimiento quirúrgico:** no suspender por cuenta propia, especialmente tras SCA o implante de stent. Si una intervención electiva con riesgo hemorrágico importante exige interrupción, coordinar previamente con cardiología/equipo tratante; el folleto ISP consultado indica suspender 5–7 días antes. Reiniciar tan pronto como se consiga hemostasia adecuada, según riesgo trombótico y procedimiento.
 
 **Ajuste renal:** no requiere ajuste de dosis establecido.
 
@@ -52,9 +58,13 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <details>
 <summary>4. Monitorización</summary>
 
-- **Sangrado:** vigilar melena, hematemesis, hematuria, epistaxis persistente o hematomas extensos.
-- **Hemograma/plaquetas:** ante sangrado, anemia o sospecha de trombocitopenia/PTT.
-- **Cirugía/procedimiento:** coordinar manejo; no suspender unilateralmente.
+**Reacciones adversas comunes descritas en el folleto ISP consultado:** dispepsia, dolor abdominal y diarrea. Infrecuentes: cefalea, mareos, náuseas, rash y prurito.
+
+**Sangrado:** vigilar melena, hematemesis, hematuria, epistaxis persistente, hematomas extensos o sangrado que no cede; puede ser grave o fatal.
+
+**PTT (muy rara, potencialmente mortal):** sospechar ante trombocitopenia/anemia hemolítica, púrpura, palidez o ictericia, fiebre, síntomas neurológicos o deterioro renal. Requiere evaluación y tratamiento urgente.
+
+**Hemograma/plaquetas:** solicitar ante sangrado, anemia, fiebre/infección inexplicada o sospecha de PTT; no se establece control seriado universal en todo paciente asintomático.
 
 </details>
 
@@ -68,4 +78,11 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 
 </details>
 
-<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional clopidogrel 75 mg; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9287492/" target="_blank" rel="noreferrer">CPIC 2022, CYP2C19–clopidogrel</a>; <a href="https://www.ema.europa.eu/es/documents/product-information/clopidogrel-viatris-epar-product-information_es.pdf" target="_blank" rel="noreferrer">EMA, ficha técnica de clopidogrel</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=602d4863-a62e-24d8-e063-6394a90a359e" target="_blank" rel="noreferrer">DailyMed/FDA, embarazo, lactancia y uso pediátrico</a>; guía ACC/AHA 2025 de síndrome coronario agudo.</div>
+<details>
+<summary>6. Sobredosis</summary>
+
+Puede prolongar el tiempo de sangría y causar complicaciones hemorrágicas. No existe antídoto específico. Evaluar de urgencia la magnitud y localización del sangrado, hemograma/plaquetas y estabilidad hemodinámica; el manejo es de soporte y dirigido a la hemorragia. En sangrado grave o necesidad de reversión rápida, la transfusión de plaquetas puede considerarse por el equipo especialista; no es una medida automática para toda exposición.
+
+</details>
+
+<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional clopidogrel 75 mg; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9287492/" target="_blank" rel="noreferrer">CPIC 2022, CYP2C19–clopidogrel</a>; <a href="https://www.ema.europa.eu/es/documents/product-information/clopidogrel-viatris-epar-product-information_es.pdf" target="_blank" rel="noreferrer">EMA, ficha técnica de clopidogrel</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=602d4863-a62e-24d8-e063-6394a90a359e" target="_blank" rel="noreferrer">DailyMed/FDA, embarazo, lactancia y uso pediátrico</a>; guía ACC/AHA 2025 de síndrome coronario agudo; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2969deac-274b-4042-9c90-9522e62a979d" target="_blank" rel="noreferrer">DailyMed, ficha de clopidogrel actualizada en diciembre de 2026</a>.</div>
