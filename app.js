@@ -173,7 +173,7 @@ async function init(){
   const r=await fetch("farmacos/index.json");if(!r.ok)throw Error("index.json");
   state.drugs=await r.json();
   categoryTaxonomy.forEach(([value,label])=>{
-   const o=document.createElement("option");o.value=value;o.textContent=label;
+   const o=document.createElement("option");o.value=value;o.textContent=label;o.className=categoryClass(value);
    o.disabled=!state.drugs.some(d=>d.categorias.includes(value));
    $("#categoryFilter").append(o);
   });
@@ -183,9 +183,11 @@ async function init(){
 }
 $("#searchInput").oninput=e=>{state.query=e.target.value;render();};
 $("#searchReset").onclick=()=>{
- state.query="";state.category="";state.fn="";
+ state.query="";state.category="";state.fn="";state.active=null;
  $("#searchInput").value="";$("#categoryFilter").value="";refreshFunctionFilter();
- $("#functionFilter").value="";render();$("#searchInput").focus();
+ $("#functionFilter").value="";
+ $("#drugDetail").innerHTML='<div class="empty"><h3>Selecciona un fármaco</h3><p>Su ficha clínica aparecerá aquí.</p></div>';
+ render();$("#searchInput").focus();
 };
 $("#categoryFilter").onchange=e=>{state.category=e.target.value;refreshFunctionFilter();render();};
 $("#functionFilter").onchange=e=>{state.fn=e.target.value;render();};
