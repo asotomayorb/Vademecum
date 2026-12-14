@@ -135,6 +135,11 @@ function renderAlertas(alertas){
  const message=document.createElement("span");message.textContent=alertas[0];wrap.append(message);return wrap;
 }
 async function select(slug){
+ if(state.active===slug){
+  state.active=null;render();
+  $("#drugDetail").innerHTML='<div class="empty"><h3>Selecciona un fármaco</h3><p>Su ficha clínica aparecerá aquí.</p></div>';
+  return;
+ }
  state.active=slug;render();const d=state.drugs.find(x=>x.slug===slug);
  $("#drugDetail").innerHTML='<p class="muted">Cargando ficha…</p>';
  try{
@@ -167,12 +172,14 @@ async function init(){
    $("#categoryFilter").append(o);
   });
   refreshFunctionFilter();
-  render();if(state.drugs.length)select(state.drugs[0].slug);
+  render();
  }catch(e){$("#drugList").textContent="No se pudo cargar el catálogo.";console.error(e);}
 }
 $("#searchInput").oninput=e=>{state.query=e.target.value;render();};
 $("#searchReset").onclick=()=>{
- state.query="";$("#searchInput").value="";render();$("#searchInput").focus();
+ state.query="";state.category="";state.fn="";
+ $("#searchInput").value="";$("#categoryFilter").value="";refreshFunctionFilter();
+ $("#functionFilter").value="";render();$("#searchInput").focus();
 };
 $("#categoryFilter").onchange=e=>{state.category=e.target.value;refreshFunctionFilter();render();};
 $("#functionFilter").onchange=e=>{state.fn=e.target.value;render();};
