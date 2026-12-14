@@ -57,8 +57,8 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 2. **Título principal:** solo “Medicamentos”.
 3. **Búsqueda y filtros:** buscador, selectores rotulados “Categoría” y “Función”, ambos con opción inicial “Todas”; sin filtro farmacogenético.
 4. **Encabezado de resultados:** título “Fármacos” y contador; sin rótulo “Biblioteca”.
-5. **Listado:** nombre del medicamento, vía alineada a la derecha y etiquetas de categoría y función; las etiquetas son controles seleccionables para filtrar.
-6. **Cabecera de ficha:** nombre, vía a la derecha y etiquetas seleccionables de categoría y función; sin rótulo “Ficha farmacológica”.
+5. **Listado:** nombre del medicamento, vía alineada a la derecha y etiquetas de categoría seguidas inmediatamente por las de función, en una misma línea flexible; todas son controles seleccionables para filtrar.
+6. **Cabecera de ficha:** nombre, vía a la derecha y etiquetas seleccionables de categoría seguidas por funciones en la misma línea flexible; sin rótulo “Ficha farmacológica”.
 7. **Alerta contextual:** mensaje breve, solo cuando aplica. El detalle y la conducta se desarrollan en Generalidades.
 8. **Módulos clínicos:** cinco acordeones: “1. Generalidades”, “2. Posología”, “3. Poblaciones especiales”, “4. Monitorización” y “5. Interacciones”.
 9. **Generalidades:** clase, advertencias, eliminación/comorbilidades y los antecedentes clínicos que condicionan la conducta; sin interrogatorio separado.
@@ -154,7 +154,7 @@ La función describe el efecto farmacológico o la finalidad terapéutica princi
 | S · Órganos de los sentidos | `#Antiglaucomatoso` |
 | V · Varios | `#Antídoto` |
 
-Los selectores muestran el vocabulario completo; las funciones todavía no asignadas a ninguna ficha aparecen deshabilitadas y se habilitan al incorporarse al catálogo. La selección de una etiqueta en cualquier tarjeta o cabecera de ficha actualiza el selector «Función» o «Categoría» correspondiente y filtra los resultados. Pulsar de nuevo la etiqueta activa la deselecciona. Las etiquetas de función se muestran con estilo neutral para distinguirlas de las categorías cromáticas.
+El selector «Función» depende de «Categoría»: permanece bloqueado hasta elegir una categoría y entonces muestra únicamente las funciones del grupo ATC de referencia correspondiente. Las funciones aún no asignadas a fichas compatibles aparecen deshabilitadas. Si se cambia o limpia la categoría y la función seleccionada deja de ser compatible, esta se limpia automáticamente. La etiqueta transversal «Dolor y fiebre» se vincula al grupo N para este filtro. La selección de una etiqueta en cualquier tarjeta o cabecera de ficha actualiza el selector correspondiente y filtra los resultados; pulsarla de nuevo la deselecciona. En tarjetas y cabeceras, categorías y funciones comparten una fila: primero las categorías cromáticas y a su derecha las funciones neutrales; solo se envuelven a otra línea si falta espacio.
 
 **Asignación actual:** paracetamol: `#Analgésico`, `#Antipirético`; clopidogrel: `#AntiagregantePlaquetario`.
 
@@ -211,3 +211,13 @@ Criterios:
 - Las tarjetas de resultados se implementan como contenedores accesibles para permitir controles de etiqueta dentro de ellas sin anidar botones.
 - Validación técnica: sintaxis JavaScript compilada sin errores; índice JSON válido; 39 funciones detectadas; ambas fichas mantienen sus etiquetas actuales. Falta prueba visual e interacción humana en navegador.
 - Estado: [PENDIENTE: prueba humana en navegador y revisión clínica independiente de las fichas].
+
+
+- Instrucción actual: fijar checkpoint, mostrar las etiquetas de función a la derecha de las categorías en la misma fila y hacer que el selector de funciones dependa de la categoría seleccionada.
+- Checkpoint creado desde `main` antes de los cambios: `checkpoint/before-category-dependent-functions-2026-12-13`.
+- Archivos modificados: `app.js`, `styles.css` y `README.md`.
+- Interfaz: las etiquetas de categoría aparecen primero y las funciones a continuación, compartiendo una fila flexible en tarjetas y cabecera de ficha.
+- Filtro: «Función» permanece bloqueado sin categoría; al elegir una, muestra solo las funciones asociadas al grupo ATC de referencia. Las funciones sin fichas compatibles quedan deshabilitadas. Al cambiar o limpiar categoría se elimina una función activa que ya no corresponda. «Dolor y fiebre» se vincula al grupo N para esta dependencia.
+- Validación técnica: sintaxis JavaScript compilada correctamente. Pendiente prueba visual y de interacción en navegador; no se realizó prueba humana.
+- Render: no requiere cambios de variables de entorno, dependencias ni comandos de build/start.
+- Estado: [PENDIENTE: prueba humana de disposición y filtros en navegador; revisión clínica independiente de las fichas].
