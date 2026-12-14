@@ -68,6 +68,7 @@ const functionTaxonomy=[
 function makeTag(tag,type){
  const s=document.createElement("button");s.type="button";
  s.className="tag filter-tag "+(type==="category"?"category-tag "+categoryClass(tag):"function-tag");
+ s.dataset.tag=tag;s.dataset.filterType=type;
  s.textContent=tag.replace(/^#/,"");
  s.title="Filtrar por "+(type==="category"?"categoría":"función")+": "+s.textContent;
  s.setAttribute("aria-label",s.title);
