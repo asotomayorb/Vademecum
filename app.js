@@ -36,8 +36,8 @@ function render(){
   b.setAttribute("role","button");b.setAttribute("tabindex","0");
   b.innerHTML='<span class="drug-card-main"><strong></strong><small class="route"></small></span><span class="tags taxonomy-tags"></span>';
   b.querySelector("strong").textContent=d.nombre;b.querySelector(".route").textContent=d.vias.join(" · ");
-  (d.categorias||[]).forEach(t=>b.querySelector(".taxonomy-tags").append(makeTag(t,"category")));
-  (d.funciones||[]).forEach(t=>b.querySelector(".taxonomy-tags").append(makeTag(t,"function",d)));
+  orderedTags(d.categorias,"category").forEach(t=>b.querySelector(".taxonomy-tags").append(makeTag(t,"category")));
+  orderedTags(d.funciones,"function").forEach(t=>b.querySelector(".taxonomy-tags").append(makeTag(t,"function",d)));
   b.addEventListener("click",()=>select(d.slug));
   b.addEventListener("keydown",e=>{if(e.target===b&&(e.key==="Enter"||e.key===" ")){e.preventDefault();select(d.slug);}});
   $("#drugList").append(b);
@@ -74,6 +74,29 @@ const functionTaxonomy=[
  ["#Antiepiléptico","Antiepiléptico","N"],["#Antidepresivo","Antidepresivo","N"],["#Ansiolítico","Ansiolítico","N"],["#Antipsicótico","Antipsicótico","N"],["#Anestésico","Anestésico","N"],
  ["#Broncodilatador","Broncodilatador","R"],["#Antialérgico","Antialérgico","R"],["#Corticosteroide","Corticosteroide","H"],["#RelajanteMuscular","Relajante muscular","M"],["#Antiglaucomatoso","Antiglaucomatoso","S"],["#Antitusivo","Antitusivo","R"],["#Descongestionante","Descongestionante","R"],["#Antídoto","Antídoto","V"]
 ];
+const tagUsage={category:new Map(),function:new Map()};
+const tagPriority={
+ category:["#Cardiovascular","#Hematología","#DolorFiebre","#SistemaNervioso","#Antiinfeccioso","#DigestivoMetabolismo","#EndocrinoMetabólico","#Respiratorio","#Musculoesquelético","#OncologíaInmunología","#Genitourinario","#Dermatología","#ÓrganosSentidos","#Antiparasitarios","#Otros"],
+ function:["#Analgésico","#AntiagregantePlaquetario","#Antipirético","#Anticoagulante","#Antihipertensivo","#Antiinflamatorio","#Antibiótico","#Antidiabético","#Anticoagulante","#Antiepiléptico","#Antidepressivo"]
+};
+function compareTags(a,b,type){
+ const usage=tagUsage[type],priority=tagPriority[type];
+ const frequency=(usage.get(b)||0)-(usage.get(a)||0);
+ if(frequency)return frequency;
+ const rankA=priority.indexOf(a)<0?999:priority.indexOf(a);
+ const rankB=priority.indexOf(b)<0?999:priority.indexOf(b);
+ return rankA-rankB||a.localeCompare(b,"es");
+}
+function orderTaxonomiesByCatalog(){
+ tagUsage.category.clear();tagUsage.function.clear();
+ state.drugs.forEach(d=>{
+  [...new Set(d.categorias||[])].forEach(t=>tagUsage.category.set(t,(tagUsage.category.get(t)||0)+1));
+  [...new Set(d.funciones||[])].forEach(t=>tagUsage.function.set(t,(tagUsage.function.get(t)||0)+1));
+ });
+ categoryTaxonomy.sort((a,b)=>compareTags(a[0],b[0],"category"));
+ functionTaxonomy.sort((a,b)=>compareTags(a[0],b[0],"function"));
+}
+function orderedTags(tags,type){return [...(tags||[])].sort((a,b)=>compareTags(a,b,type));}
 function makeTag(tag,type,drug=null){
  const s=document.createElement("button");s.type="button";
  s.className="tag filter-tag "+(type==="category"?"category-tag "+categoryClass(tag):"function-tag");
@@ -156,8 +179,8 @@ async function select(slug){
   head.innerHTML='<div class="detail-title-row"><h2></h2><span class="detail-route"></span></div><div class="tags taxonomy-tags"></div>';
   head.querySelector("h2").textContent=p.meta.nombre||d.nombre;
   head.querySelector(".detail-route").textContent=(p.meta.vias||d.vias||[]).join(" · ");
-  (p.meta.categorias||d.categorias||[]).forEach(t=>head.querySelector(".taxonomy-tags").append(makeTag(t,"category")));
-  (p.meta.funciones||d.funciones||[]).forEach(t=>head.querySelector(".taxonomy-tags").append(makeTag(t,"function",d)));
+  orderedTags(p.meta.categorias||d.categorias,"category").forEach(t=>head.querySelector(".taxonomy-tags").append(makeTag(t,"category")));
+  orderedTags(p.meta.funciones||d.funciones,"function").forEach(t=>head.querySelector(".taxonomy-tags").append(makeTag(t,"function",d)));
   syncTagStates();
   const content=document.createElement("div");content.className="drug-content";
   content.innerHTML=window.marked?marked.parse(p.body):"<pre></pre>";
@@ -173,6 +196,7 @@ async function init(){
  try{
   const r=await fetch("farmacos/index.json");if(!r.ok)throw Error("index.json");
   state.drugs=await r.json();
+  orderTaxonomiesByCatalog();
   categoryTaxonomy.forEach(([value,label])=>{
    const o=document.createElement("option");o.value=value;o.textContent=label;o.className=categoryClass(value);
    o.disabled=!state.drugs.some(d=>d.categorias.includes(value));
