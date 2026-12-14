@@ -26,7 +26,7 @@ function render(){
  const items=filtered();$("#resultCount").textContent="("+items.length+")";$("#drugList").replaceChildren();
  if(!items.length){$("#drugList").innerHTML='<div class="no-results">No hay coincidencias.</div>';$("#drugDetail").innerHTML='<div class="empty"><h3>Sin resultados</h3></div>';return;}
  items.forEach(d=>{
-  const b=document.createElement("button");b.className="drug-card"+(state.active===d.slug?" active":"");
+  const b=document.createElement("div");b.className="drug-card"+(state.active===d.slug?" active":"");
   b.setAttribute("role","button");b.setAttribute("tabindex","0");
   b.innerHTML='<span class="drug-card-main"><strong></strong><small class="route"></small></span><span class="tags categories"></span><span class="tags functions"></span>';
   b.querySelector("strong").textContent=d.nombre;b.querySelector(".route").textContent=d.vias.join(" · ");
@@ -73,10 +73,16 @@ function makeTag(tag,type){
  s.addEventListener("click",e=>{e.preventDefault();e.stopPropagation();applyTagFilter(tag,type);});
  return s;
 }
+function syncTagStates(){
+ document.querySelectorAll(".filter-tag").forEach(el=>{
+  const active=el.dataset.filterType==="category"?state.category===el.dataset.tag:state.fn===el.dataset.tag;
+  el.setAttribute("aria-pressed",String(active));el.classList.toggle("selected",active);
+ });
+}
 function applyTagFilter(tag,type){
  if(type==="category"){state.category=state.category===tag?"":tag;$("#categoryFilter").value=state.category;}
  else{state.fn=state.fn===tag?"":tag;$("#functionFilter").value=state.fn;}
- render();
+ render();syncTagStates();
 }
 function renderAlertas(alertas){
  if(!Array.isArray(alertas)||!alertas.length)return null;
