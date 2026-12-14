@@ -54,6 +54,7 @@ const categoryTaxonomy=[
  ["#Otros","Otros / varios"],
  ["#DolorFiebre","Dolor y fiebre (transversal)"]
 ];
+const atcGroupLabels={A:"Digestivo y metabolismo",B:"Sangre y órganos hematopoyéticos",C:"Sistema cardiovascular",D:"Dermatológicos",G:"Genitourinario y hormonas sexuales",H:"Preparados hormonales sistémicos",J:"Antiinfecciosos sistémicos",L:"Antineoplásicos e inmunomoduladores",M:"Sistema musculoesquelético",N:"Sistema nervioso",P:"Antiparasitarios",R:"Sistema respiratorio",S:"Órganos de los sentidos",V:"Varios"};
 const functionTaxonomy=[
  ["#Analgésico","Analgésico","N"],["#Antipirético","Antipirético","N"],["#Antiinflamatorio","Antiinflamatorio","M"],["#Antirreumático","Antirreumático","M"],["#Antigotoso","Antigotoso","M"],
  ["#AntiagregantePlaquetario","Antiagregante plaquetario","B"],["#Anticoagulante","Anticoagulante","B"],["#Hemostático","Hemostático","B"],
@@ -121,10 +122,15 @@ async function init(){
    o.disabled=!state.drugs.some(d=>d.categorias.includes(value));
    $("#categoryFilter").append(o);
   });
-  functionTaxonomy.forEach(([value,label])=>{
+  const functionGroups={};
+  functionTaxonomy.forEach(([value,label,group])=>{
+   if(!functionGroups[group]){
+    const g=document.createElement("optgroup");g.label=group+" · "+(atcGroupLabels[group]||"Otros");
+    functionGroups[group]=g;$("#functionFilter").append(g);
+   }
    const o=document.createElement("option");o.value=value;o.textContent=label;
    o.disabled=!state.drugs.some(d=>d.funciones.includes(value));
-   $("#functionFilter").append(o);
+   functionGroups[group].append(o);
   });
   render();if(state.drugs.length)select(state.drugs[0].slug);
  }catch(e){$("#drugList").textContent="No se pudo cargar el catálogo.";console.error(e);}
