@@ -96,3 +96,24 @@ footer{display:flex;justify-content:space-between;gap:14px;padding:30px 0;margin
 .taxonomy-tags{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
 .taxonomy-tags .tag{white-space:nowrap}
 #functionFilter:disabled{opacity:.58;cursor:not-allowed}
+
+
+/* Opciones nativas de filtros: popup desplazable y colores de categoría */
+.filters select{max-width:100%;cursor:pointer}
+.filters select option{padding:7px 10px;background:var(--surface);color:var(--ink)}
+.filters select option:disabled{color:var(--muted)}
+.filters select option.cat-cardiovascular{background:#fce8e7;color:#a83f39}
+.filters select option.cat-neuro{background:#eee9ff;color:#6550a4}
+.filters select option.cat-infectious{background:#e3f4e8;color:#267448}
+.filters select option.cat-gi{background:#fff0dc;color:#96611d}
+.filters select option.cat-respiratory{background:#e1f2fa;color:#28718f}
+.filters select option.cat-endocrine{background:#fff4ce;color:#876a13}
+.filters select option.cat-heme{background:#f8e5ef;color:#963e69}
+.filters select option.cat-musculo{background:#e8f0df;color:#58763c}
+.filters select option.cat-onco{background:#f2e5f3;color:#824b89}
+.filters select option.cat-uro{background:#e2ebfa;color:#41699f}
+.filters select option.cat-ent-eye{background:#e4f3f0;color:#34796e}
+.filters select option.cat-derm{background:#fbe9df;color:#a65c35}
+.filters select option.cat-parasite{background:#e5f0e9;color:#39704d}
+.filters select option.cat-pain{background:#e9eefc;color:#405c9c}
+.filters select option.cat-other{background:#edf0f4;color:#596575}
