@@ -155,3 +155,9 @@ Referencia estructural: [OMS – ATC/DDD classification](https://www.who.int/too
 - Checkpoint creado desde `main`: `checkpoint/10-3-rationales-category-taxonomy-2026-12-13` (versión actual con justificaciones clínicas y taxonomía ATC completa).
 - Archivos modificados en esta instrucción: ninguno; se conserva la implementación existente.
 - Estado: [PENDIENTE: falta prueba humana en navegador y revisión clínica independiente].
+
+- Instrucción actual: hacer que los medicamentos del listado de resultados izquierdo muestren las mismas etiquetas de categoría que la cabecera del detalle.
+- Archivos modificados: `app.js` y `README.md`.
+- Resultados: cada tarjeta muestra todas las categorías asignadas al medicamento, con el mismo texto y la misma clase cromática que en el detalle; las funciones farmacológicas siguen mostrándose solo en la ficha.
+- Validación: cambio localizado en el renderizado de tarjetas; no requiere cambios de datos, estilos ni configuración de Render. Pendiente comprobar visualmente en navegador.
+- Estado: [PENDIENTE: falta prueba humana en navegador y revisión clínica independiente de las fichas].
