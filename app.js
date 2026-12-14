@@ -107,14 +107,13 @@ function refreshFunctionFilter(){
  // Una ficha puede pertenecer a varias categorías ATC; incorporar sus funciones cruzadas.
  const linkedTags=state.drugs.filter(d=>d.categorias.includes(state.category)).flatMap(d=>d.funciones);
  const allowedTags=new Set([...baseFunctions.map(([value])=>value),...linkedTags]);
- const groups={};
- functionTaxonomy.filter(([value])=>allowedTags.has(value)).forEach(([value,label,code])=>{
-  if(!groups[code]){groups[code]=document.createElement("optgroup");groups[code].label=transversalFunctions?"Funciones asociadas a dolor y fiebre":code+" · "+(atcGroupLabels[code]||"Otros");}
+ // Mostrar directamente las funciones subordinadas: la categoría ya está
+ // indicada en el filtro superior y no debe repetirse como encabezado.
+ functionTaxonomy.filter(([value])=>allowedTags.has(value)).forEach(([value,label])=>{
   const option=document.createElement("option");option.value=value;option.textContent=label;
   option.disabled=!state.drugs.some(d=>d.categorias.includes(state.category)&&d.funciones.includes(value));
-  groups[code].append(option);
+  select.append(option);
  });
- Object.values(groups).forEach(group=>select.append(group));
  if(previous&&[...group.querySelectorAll("option")].some(o=>o.value===previous&&!o.disabled)){state.fn=previous;select.value=previous;}
  else{state.fn="";select.value="";}
 }
