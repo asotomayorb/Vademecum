@@ -266,3 +266,13 @@ Criterios:
 - Resultado: el reset queda en la misma fila que el campo de texto y conserva su alcance global (texto, categoría y función). Al actualizar resultados, si el medicamento activo ya no coincide, se limpia la selección y se muestra el estado vacío; no queda abierta una ficha ajena a los resultados.
 - Render: sin cambios en dependencias, build, start, variables de entorno ni publicación.
 - Estado: [PENDIENTE: prueba humana en navegador de la alineación del reset y del cierre de ficha al modificar texto, categoría y función].
+
+
+- Instrucción actual: fijar checkpoint, cerrar también la ficha activa al usar el reset global y presentar Categoría/Función mediante desplegables compactos con desplazamiento, conservando los colores de las categorías.
+- Checkpoint creado desde `main` antes de los cambios: `checkpoint/before-reset-close-native-dropdowns-2026-12-14`.
+- Archivos modificados: `app.js`, `styles.css` y `README.md`.
+- Reset: además de limpiar texto, categoría y función, ahora limpia `state.active` y restablece explícitamente el panel de ficha; no queda abierto el último medicamento.
+- Filtros: se mantienen como controles `select` nativos, que despliegan una ventana compacta desplazable del navegador/sistema. Las opciones de Categoría reciben las clases cromáticas existentes y estilos de fondo/texto correspondientes. La representación exacta de colores y dimensiones del popup depende del navegador y sistema operativo.
+- Validación técnica: sintaxis JavaScript correcta y 6 comprobaciones estáticas satisfactorias. No se realizó prueba visual ni interacción humana en navegador.
+- Render: sin cambios en dependencias, build, start ni variables de entorno.
+- Estado: [PENDIENTE: prueba humana en navegador para confirmar cierre de ficha con reset y apariencia/scroll/colores de ambos desplegables en el dispositivo objetivo].
