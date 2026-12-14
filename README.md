@@ -276,3 +276,10 @@ Criterios:
 - Validación técnica: sintaxis JavaScript correcta y 6 comprobaciones estáticas satisfactorias. No se realizó prueba visual ni interacción humana en navegador.
 - Render: sin cambios en dependencias, build, start ni variables de entorno.
 - Estado: [PENDIENTE: prueba humana en navegador para confirmar cierre de ficha con reset y apariencia/scroll/colores de ambos desplegables en el dispositivo objetivo].
+
+
+- Instrucción actual: fijar checkpoint y explorar visualmente, antes de implementar, un rediseño de los filtros Categoría y Función para sustituir el popup nativo negro/blanco de Android por menús desplegables propios, alineados con la estética de la página.
+- Checkpoint creado desde `main`: `checkpoint/before-custom-filter-dropdown-ui-2026-12-14`.
+- Archivos de aplicación modificados: ninguno; esta etapa se limita a proponer esquemas visuales en la conversación y esperar elección antes de implementar.
+- Estado: [PENDIENTE: definir y aprobar el patrón visual/interactivo del desplegable personalizado para Categoría y Función].
+- Render: sin cambios previstos de dependencias, build, start ni variables de entorno mientras la solución permanezca en HTML/CSS/JavaScript estático.
