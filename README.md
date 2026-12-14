@@ -230,3 +230,11 @@ Criterios:
 - Asociación: las categorías anatómicas ATC conservan sus funciones agrupadas por código de referencia y suman las funciones realmente asignadas a fichas con esa categoría, incluyendo asociaciones cruzadas de fármacos con más de una categoría (clopidogrel: antiagregante en Cardiovascular y Hematología). «Dolor y fiebre» deja de mapearse al grupo N y muestra únicamente analgésico, antipirético y antiinflamatorio; las funciones sin fichas compatibles permanecen deshabilitadas.
 - Estado: [PENDIENTE: prueba humana del selector y revisión de la correspondencia categoría-función al ampliar el catálogo].
 - Render: no requiere cambios de variables de entorno, dependencias ni comandos de build/start.
+
+- Instrucción actual: fijar checkpoint y eliminar el encabezado redundante de categoría dentro del selector «Función».
+- Checkpoint creado desde el estado de `main` previo al cambio: `checkpoint/before-function-category-header-2026-12-14`.
+- Archivos modificados: `app.js` y `README.md`.
+- Selector «Función»: las opciones se muestran directamente, sin `optgroup` ni rótulo del grupo ATC; la categoría elegida ya aporta ese contexto. Se conserva el filtrado por categoría, las asociaciones cruzadas y el bloqueo de funciones no asignadas.
+- Validación: cambio localizado en el renderizado del selector; pendiente prueba visual y de interacción en navegador.
+- Render: no requiere cambios de variables de entorno, dependencias ni comandos de build/start.
+- Estado: [PENDIENTE: prueba humana del selector y revisión de la correspondencia categoría-función al ampliar el catálogo].
