@@ -292,3 +292,12 @@ Criterios:
 - Validación técnica: pendiente de ejecutar tras el cambio; no se ha realizado prueba humana en navegador.
 - Render: no requiere cambios de dependencias, build/start ni variables de entorno.
 - Estado: [PENDIENTE: validar sintaxis e integración y realizar prueba humana en Android para revisar búsqueda, scroll, colores, bloqueo de Función y cierre de menús].
+
+
+- Instrucción actual: corregir el buscador interno de los desplegables y hacer que las opciones de Categoría se presenten como etiquetas cromáticas en celdas.
+- Archivos modificados: `styles.css`, `app.js` y `README.md`.
+- Corrección de búsqueda: se elevó la especificidad del contenedor del buscador para evitar que la regla general de etiquetas lo convierta en una cuadrícula; lupa e input quedan alineados horizontalmente en una sola fila, con campo flexible y estilo coherente con el buscador principal.
+- Categorías: cada opción ahora se muestra como una etiqueta compacta encerrada en su propia celda, reutilizando la paleta de las etiquetas de categoría; se eliminó el punto decorativo anterior. Se conserva selección, búsqueda, opciones deshabilitadas y scroll.
+- Validación técnica: pendiente de ejecutar; no se ha realizado prueba humana en Android.
+- Render: sin cambios de dependencias, build/start ni variables de entorno.
+- Estado: [PENDIENTE: validar sintaxis e integración y comprobar visualmente en Android la alineación del buscador y el aspecto de las celdas de categoría].
