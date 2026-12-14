@@ -283,3 +283,12 @@ Criterios:
 - Archivos de aplicación modificados: ninguno; esta etapa se limita a proponer esquemas visuales en la conversación y esperar elección antes de implementar.
 - Estado: [PENDIENTE: definir y aprobar el patrón visual/interactivo del desplegable personalizado para Categoría y Función].
 - Render: sin cambios previstos de dependencias, build, start ni variables de entorno mientras la solución permanezca en HTML/CSS/JavaScript estático.
+
+
+- Instrucción actual: implementar el diseño C para los filtros Categoría y Función: desplegables propios con búsqueda interna, estética integrada y opciones cromáticas para categorías.
+- Checkpoint de respaldo previo: `checkpoint/before-custom-filter-dropdown-ui-2026-12-14`.
+- Archivos modificados: `index.html`, `styles.css`, `app.js` y `README.md`.
+- Resultado: se sustituyó la presentación nativa visible por menús personalizados anclados bajo cada campo; incluyen búsqueda interna, lista desplazable, estado seleccionado, cierre al pulsar fuera o Escape y sincronización con los selectores internos para conservar la lógica existente. Categoría mantiene sus colores; Función sigue dependiendo de Categoría y conserva sus opciones deshabilitadas.
+- Validación técnica: pendiente de ejecutar tras el cambio; no se ha realizado prueba humana en navegador.
+- Render: no requiere cambios de dependencias, build/start ni variables de entorno.
+- Estado: [PENDIENTE: validar sintaxis e integración y realizar prueba humana en Android para revisar búsqueda, scroll, colores, bloqueo de Función y cierre de menús].
