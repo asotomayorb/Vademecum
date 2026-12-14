@@ -74,25 +74,36 @@ const functionTaxonomy=[
  ["#Antiepiléptico","Antiepiléptico","N"],["#Antidepresivo","Antidepresivo","N"],["#Ansiolítico","Ansiolítico","N"],["#Antipsicótico","Antipsicótico","N"],["#Anestésico","Anestésico","N"],
  ["#Broncodilatador","Broncodilatador","R"],["#Antialérgico","Antialérgico","R"],["#Corticosteroide","Corticosteroide","H"],["#RelajanteMuscular","Relajante muscular","M"],["#Antiglaucomatoso","Antiglaucomatoso","S"],["#Antitusivo","Antitusivo","R"],["#Descongestionante","Descongestionante","R"],["#Antídoto","Antídoto","V"]
 ];
-const tagUsage={category:new Map(),function:new Map()};
-const tagPriority={
- category:["#Cardiovascular","#Hematología","#DolorFiebre","#SistemaNervioso","#Antiinfeccioso","#DigestivoMetabolismo","#EndocrinoMetabólico","#Respiratorio","#Musculoesquelético","#OncologíaInmunología","#Genitourinario","#Dermatología","#ÓrganosSentidos","#Antiparasitarios","#Otros"],
- function:["#Analgésico","#AntiagregantePlaquetario","#Antipirético","#Anticoagulante","#Antihipertensivo","#Antiinflamatorio","#Antibiótico","#Antidiabético","#Anticoagulante","#Antiepiléptico","#Antidepresivo"]
+// Orden clínico cualitativo: prioriza grupos y funciones de uso habitual en Chile.
+// No se calcula desde la cantidad de fichas del catálogo.
+// La jerarquía es orientativa, no una estadística nacional vigente.
+const clinicalUseRank={
+ category:[
+  "#DolorFiebre","#Cardiovascular","#DigestivoMetabolismo","#EndocrinoMetabólico",
+  "#Musculoesquelético","#Genitourinario","#SistemaNervioso","#Hematología",
+  "#Antiinfeccioso","#Respiratorio","#Dermatología","#ÓrganosSentidos",
+  "#OncologíaInmunología","#Antiparasitarios","#Otros"
+ ],
+ function:[
+  "#Analgésico","#Antihipertensivo","#Antidiabético","#Hipolipemiante","#Diurético",
+  "#Antiulceroso","#Antiinflamatorio","#Hormonal","#AntiagregantePlaquetario",
+  "#Antipirético","#Anticoagulante","#Antibiótico","#Broncodilatador",
+  "#Antialérgico","#Antidepresivo","#Antiepiléptico","#Ansiolítico",
+  "#Antiemético","#Laxante","#Antidiarreico","#Corticosteroide",
+  "#Antianginoso","#Antiarrítmico","#Antiviral","#Antifúngico",
+  "#Antirreumático","#Antigotoso","#Antiespasmódico","#Antitusivo",
+  "#Descongestionante","#RelajanteMuscular","#Antipsicótico","#Anestésico",
+  "#Antiparasitario","#Inmunosupresor","#Antineoplásico","#Hemostático",
+  "#Antiglaucomatoso","#Antídoto"
+ ]
 };
 function compareTags(a,b,type){
- const usage=tagUsage[type],priority=tagPriority[type];
- const frequency=(usage.get(b)||0)-(usage.get(a)||0);
- if(frequency)return frequency;
- const rankA=priority.indexOf(a)<0?999:priority.indexOf(a);
- const rankB=priority.indexOf(b)<0?999:priority.indexOf(b);
+ const order=clinicalUseRank[type];
+ const rankA=order.indexOf(a)<0?999:order.indexOf(a);
+ const rankB=order.indexOf(b)<0?999:order.indexOf(b);
  return rankA-rankB||a.localeCompare(b,"es");
 }
 function orderTaxonomiesByCatalog(){
- tagUsage.category.clear();tagUsage.function.clear();
- state.drugs.forEach(d=>{
-  [...new Set(d.categorias||[])].forEach(t=>tagUsage.category.set(t,(tagUsage.category.get(t)||0)+1));
-  [...new Set(d.funciones||[])].forEach(t=>tagUsage.function.set(t,(tagUsage.function.get(t)||0)+1));
- });
  categoryTaxonomy.sort((a,b)=>compareTags(a[0],b[0],"category"));
  functionTaxonomy.sort((a,b)=>compareTags(a[0],b[0],"function"));
 }
