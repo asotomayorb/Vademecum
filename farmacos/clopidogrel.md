@@ -16,24 +16,20 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 
 **Advertencia:** riesgo hemorrágico. No suspender sin indicación médica, especialmente tras SCA o implante de stent.
 
-**Precaución:** valorar sangrado activo, úlcera, trombocitopenia, anemia, hepatopatía, insuficiencia renal y cirugía próxima. Contraindicado en hemorragia patológica activa e hipersensibilidad.
-
-**CYP2C19:** variantes de pérdida de función pueden reducir su efecto. En SCA/PCI, valorar alternativa P2Y₁₂ según guía.
+**CYP2C19:** variantes de pérdida de función pueden reducir la activación y el efecto antiagregante; en SCA/PCI, valorar una alternativa P2Y₁₂ según guía.
 
 </details>
 
 <details>
 <summary>2. Posología</summary>
 
-**Adultos (mantenimiento):** 75 mg VO cada 24 h.
-
-**Cardiopatía isquémica estable, infarto o ACV previo, enfermedad arterial periférica:** 75 mg/día, sin dosis de carga.
+**Prevención secundaria (cardiopatía isquémica estable, infarto o ACV previo, enfermedad arterial periférica):** 75 mg VO cada 24 h, sin dosis de carga.
 
 **Síndrome coronario agudo (SCA):**
-- **Manejo médico sin fibrinólisis ni PCI:** carga de 300 mg; luego 75 mg/día.
-- **PCI (angioplastia):** carga de 600 mg; luego 75 mg/día.
-- **STEMI con fibrinólisis, edad ≤75 años:** carga de 300 mg; luego 75 mg/día.
-- **STEMI con fibrinólisis, edad >75 años:** iniciar con 75 mg/día, sin carga.
+- **Manejo médico sin fibrinólisis ni PCI:** carga de 300 mg; luego dosis de mantenimiento habitual.
+- **PCI (angioplastia):** carga de 600 mg; luego dosis de mantenimiento habitual.
+- **STEMI con fibrinólisis, edad ≤75 años:** carga de 300 mg; luego dosis de mantenimiento habitual.
+- **STEMI con fibrinólisis, edad >75 años:** iniciar directamente con la dosis de mantenimiento habitual, sin carga.
 
 **Ajuste renal:** no requiere ajuste de dosis establecido.
 
@@ -43,8 +39,8 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <summary>3. Poblaciones especiales</summary>
 
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Adulto mayor/frágil</strong></p><p class="population-reason">No requiere ajuste de dosis por edad; en pacientes frágiles individualizar el riesgo hemorrágico según comorbilidad, antecedentes y tratamientos concomitantes.</p></div>
-<div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Insuficiencia renal</strong></p><p class="population-reason">La experiencia clínica es limitada y puede coexistir disfunción plaquetaria urémica; vigilar sangrado y hemograma si está indicado.</p></div>
-<div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Hepatopatía</strong></p><p class="population-reason">Puede coexistir alteración de la hemostasia; valorar riesgo hemorrágico y función hepática antes y durante el tratamiento.</p></div>
+<div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Insuficiencia renal</strong></p><p class="population-reason">La experiencia clínica es limitada y puede coexistir disfunción plaquetaria urémica, lo que aumenta la vulnerabilidad al sangrado.</p></div>
+<div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Hepatopatía</strong></p><p class="population-reason">Puede coexistir alteración de la hemostasia, aumentando el riesgo de sangrado.</p></div>
 <div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Insuficiencia hepática grave</strong></p><p class="population-reason">La ficha técnica consultada la considera contraindicación; confirmar la ficha vigente del producto utilizado.</p></div>
 <div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hemorragia patológica activa</strong></p><p class="population-reason">La inhibición plaquetaria puede agravar o prolongar el sangrado; constituye contraindicación.</p></div>
 <div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hipersensibilidad a clopidogrel</strong></p><p class="population-reason">Riesgo de reacción de hipersensibilidad; no administrar si existe antecedente confirmado.</p></div>
