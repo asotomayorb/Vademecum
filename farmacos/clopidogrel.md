@@ -10,20 +10,18 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <details>
 <summary>1. Generalidades</summary>
 
-**Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de CYP2C19.
+**Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de CYP2C19, y las variantes de pérdida de función pueden reducir su efecto; en SCA/PCI, valorar una alternativa P2Y₁₂ según guía.
 
 **Eliminación:** metabolismo hepático; metabolitos por orina y heces.
 
 **Advertencia:** riesgo hemorrágico. No suspender sin indicación médica, especialmente tras SCA o implante de stent.
-
-**CYP2C19:** variantes de pérdida de función pueden reducir la activación y el efecto antiagregante; en SCA/PCI, valorar una alternativa P2Y₁₂ según guía.
 
 </details>
 
 <details>
 <summary>2. Posología</summary>
 
-**Prevención secundaria (cardiopatía isquémica estable, infarto o ACV previo, enfermedad arterial periférica):** 75 mg VO cada 24 h, sin dosis de carga.
+**Mantenimiento habitual:** 75 mg VO cada 24 h. En prevención secundaria (cardiopatía isquémica estable, infarto o ACV previo, enfermedad arterial periférica), iniciar sin dosis de carga.
 
 **Síndrome coronario agudo (SCA):**
 - **Manejo médico sin fibrinólisis ni PCI:** carga de 300 mg; luego dosis de mantenimiento habitual.
