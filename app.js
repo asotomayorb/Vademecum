@@ -23,7 +23,13 @@ function filtered(){
 }
 function categoryClass(tag){const map={"#Cardiovascular":"cat-cardiovascular","#SistemaNervioso":"cat-neuro","#DolorFiebre":"cat-pain","#Antiinfeccioso":"cat-infectious","#DigestivoMetabolismo":"cat-gi","#Respiratorio":"cat-respiratory","#EndocrinoMetabólico":"cat-endocrine","#Hematología":"cat-heme","#Musculoesquelético":"cat-musculo","#OncologíaInmunología":"cat-onco","#Genitourinario":"cat-uro","#ÓrganosSentidos":"cat-ent-eye","#Dermatología":"cat-derm","#Antiparasitarios":"cat-parasite","#Otros":"cat-other"};return map[tag]||"cat-other";}
 function render(){
- const items=filtered();$("#resultCount").textContent="("+items.length+")";$("#drugList").replaceChildren();
+ const items=filtered();
+ // La ficha solo permanece abierta mientras su medicamento siga en los resultados.
+ if(state.active&&!items.some(d=>d.slug===state.active)){
+  state.active=null;
+  $("#drugDetail").innerHTML='<div class="empty"><h3>Selecciona un fármaco</h3><p>Su ficha clínica aparecerá aquí.</p></div>';
+ }
+ $("#resultCount").textContent="("+items.length+")";$("#drugList").replaceChildren();
  if(!items.length){$("#drugList").innerHTML='<div class="no-results">No hay coincidencias.</div>';$("#drugDetail").innerHTML='<div class="empty"><h3>Sin resultados</h3></div>';return;}
  items.forEach(d=>{
   const b=document.createElement("div");b.className="drug-card"+(state.active===d.slug?" active":"");
