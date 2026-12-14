@@ -19,12 +19,14 @@
 <main class="shell">
 <section class="hero"><h1>Medicamentos</h1></section>
 <section class="search-panel">
+<div class="search-row">
 <div class="searchbox">⌕ <input id="searchInput" type="search" placeholder="Buscar fármaco, vía o palabra clave…" aria-label="Buscar fármaco, vía o palabra clave"><kbd>⌘ K</kbd></div>
+<button id="searchReset" class="search-reset" type="button" aria-label="Restablecer búsqueda y filtros" title="Restablecer búsqueda y filtros">↺</button>
+</div>
 <div class="filters">
 <label>Categoría<select id="categoryFilter"><option value="">Todas</option></select></label>
 <label>Función<select id="functionFilter"><option value="">Todas</option></select></label>
 </div>
-<button id="searchReset" class="search-reset" type="button" aria-label="Restablecer búsqueda y filtros" title="Restablecer búsqueda y filtros">↺</button>
 </section>
 <div class="section-head"><div><h2>Fármacos <small id="resultCount"></small></h2></div><p class="muted">Selecciona una ficha para consultar el detalle</p></div>
 <section class="content-grid"><nav id="drugList" class="drug-list" aria-label="Resultados"></nav><article id="drugDetail" class="drug-detail"><div class="empty"><h3>Selecciona un fármaco</h3><p>Su ficha clínica aparecerá aquí.</p></div></article></section>
