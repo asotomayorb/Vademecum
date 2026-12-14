@@ -16,7 +16,6 @@ alertas: []
 
 **Advertencia:** la sobredosis puede causar hepatotoxicidad grave. Considerar el aporte de todas las formulaciones y vías.
 
-
 </details>
 
 <details>
