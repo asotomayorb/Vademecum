@@ -29,7 +29,7 @@ function render(){
   const b=document.createElement("button");b.className="drug-card"+(state.active===d.slug?" active":"");
   b.innerHTML='<span class="drug-card-main"><strong></strong><small class="route"></small></span><span class="tags"></span>';
   b.querySelector("strong").textContent=d.nombre;b.querySelector(".route").textContent=d.vias.join(" · ");
-  (d.categorias||[]).slice(0,1).forEach(t=>{const s=document.createElement("span");s.className="tag category-tag "+categoryClass(t);s.textContent=t.replace(/^#/,"");b.querySelector(".tags").append(s);});
+  (d.categorias||[]).forEach(t=>{const s=document.createElement("span");s.className="tag category-tag "+categoryClass(t);s.textContent=t.replace(/^#/,"");b.querySelector(".tags").append(s);});
   b.onclick=()=>select(d.slug);$("#drugList").append(b);
  });
 }
