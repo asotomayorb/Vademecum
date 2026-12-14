@@ -258,3 +258,11 @@ Criterios:
 - Resultado: el reset global limpia los tres criterios de búsqueda y reconstruye el selector de funciones; la ficha queda cerrada inicialmente y alterna abierta/cerrada al pulsar la misma tarjeta. Se eliminó la apertura automática del primer medicamento.
 - Render: sin cambios en dependencias, build, start, variables de entorno ni publicación.
 - Estado: [PENDIENTE: prueba humana en navegador del reset global, apertura/cierre de fichas y selección por teclado].
+
+
+- Instrucción actual: fijar checkpoint, mover el botón circular de reset a la derecha de la barra de texto y cerrar la ficha si el medicamento deja de coincidir con la búsqueda o filtros activos.
+- Checkpoint creado desde `main`: `checkpoint/before-reset-inline-detail-filter-2026-12-14`.
+- Archivos modificados: `app.js`, `index.html`, `styles.css` y `README.md`.
+- Resultado: el reset queda en la misma fila que el campo de texto y conserva su alcance global (texto, categoría y función). Al actualizar resultados, si el medicamento activo ya no coincide, se limpia la selección y se muestra el estado vacío; no queda abierta una ficha ajena a los resultados.
+- Render: sin cambios en dependencias, build, start, variables de entorno ni publicación.
+- Estado: [PENDIENTE: prueba humana en navegador de la alineación del reset y del cierre de ficha al modificar texto, categoría y función].
