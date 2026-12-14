@@ -57,8 +57,8 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 2. **Título principal:** solo “Medicamentos”.
 3. **Búsqueda y filtros:** buscador, selectores rotulados “Categoría” y “Función”, ambos con opción inicial “Todas”; sin filtro farmacogenético.
 4. **Encabezado de resultados:** título “Fármacos” y contador; sin rótulo “Biblioteca”.
-5. **Listado:** nombre del medicamento y vía alineada a la derecha; sin alerta en las tarjetas.
-6. **Cabecera de ficha:** nombre y vía a la derecha; sin rótulo “Ficha farmacológica”.
+5. **Listado:** nombre del medicamento, vía alineada a la derecha y etiquetas de categoría y función; las etiquetas son controles seleccionables para filtrar.
+6. **Cabecera de ficha:** nombre, vía a la derecha y etiquetas seleccionables de categoría y función; sin rótulo “Ficha farmacológica”.
 7. **Alerta contextual:** mensaje breve, solo cuando aplica. El detalle y la conducta se desarrollan en Generalidades.
 8. **Módulos clínicos:** cinco acordeones: “1. Generalidades”, “2. Posología”, “3. Poblaciones especiales”, “4. Monitorización” y “5. Interacciones”.
 9. **Generalidades:** clase, advertencias, eliminación/comorbilidades y los antecedentes clínicos que condicionan la conducta; sin interrogatorio separado.
@@ -69,7 +69,7 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 
 ## Convenciones visuales y clínicas actuales
 
-- Las etiquetas de categorías sistémicas usan una paleta diferenciada por categoría, consistente en tarjetas y cabecera de ficha.
+- Las etiquetas de categorías sistémicas usan una paleta diferenciada por categoría, consistente en tarjetas y cabecera de ficha. Las etiquetas de categoría y función son seleccionables: activan el filtro correspondiente; al volver a pulsar la etiqueta seleccionada, se limpia ese filtro.
 - El bloque «Alerta» solo se crea cuando la ficha contiene una alerta no vacía. El parser YAML convierte `[]` en un arreglo vacío real, por lo que paracetamol no muestra el bloque.
 - Generalidades integra clase, eliminación, advertencias y comorbilidades en párrafos breves, sin subtítulo redundante.
 - Posología presenta dosis, intervalo, máximo y condiciones concretas para cada alternativa de pauta; no repite explicaciones propias de poblaciones especiales.
@@ -95,6 +95,8 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 - `checkpoint/before-text-concision-2026-12-13`: estado de `main` antes de simplificar las fichas clínicas.
 - `checkpoint/before-posology-populations-format-2026-12-13`: estado de `main` antes de aclarar alternativas posológicas y retirar viñetas en poblaciones especiales.
 - `checkpoint/before-10-3-rationales-category-taxonomy-2026-12-13`: estado de `main` antes de añadir justificaciones a poblaciones especiales y desplegar la taxonomía completa de categorías.
+- `checkpoint/before-medication-redundancy-review-2026-12-13`: estado anterior a la revisión de redundancias en las fichas.
+- `checkpoint/before-clickable-tags-function-taxonomy-2026-12-13`: estado de `main` antes de hacer seleccionables las etiquetas y ampliar la taxonomía de funciones.
 - Las ramas conservan sus respectivos estados de respaldo; `main` contiene los cambios posteriores.
 
 ## Taxonomía de categorías y funciones (13-12-2026)
@@ -131,6 +133,36 @@ Criterios de asignación:
 **Asignación actual (2 fichas):** paracetamol: `#DolorFiebre`; clopidogrel: `#Cardiovascular`, `#Hematología`. Funciones: paracetamol `#Analgésico`, `#Antipirético`; clopidogrel `#AntiagregantePlaquetario`.
 
 Referencia estructural: [OMS – ATC/DDD classification](https://www.who.int/tools/atc-ddd-toolkit/atc-classification), que agrupa los medicamentos según órgano/sistema y propiedades terapéuticas, farmacológicas y químicas, en cinco niveles.
+
+
+## Taxonomía de funciones terapéuticas
+
+La función describe el efecto farmacológico o la finalidad terapéutica principal; no representa el sistema anatómico (eso corresponde a Categoría). Se utiliza un vocabulario controlado inicial de **39 funciones**, organizado por el grupo anatómico ATC de referencia para mantener una estructura reconocible. La agrupación orienta la navegación y no significa que cada etiqueta sea un código ATC literal ni que el grupo limite sus usos clínicos.
+
+| Grupo ATC de referencia | Funciones disponibles |
+|---|---|
+| A · Digestivo y metabolismo | `#Antidiabético`, `#Antiulceroso`, `#Antiemético`, `#Laxante`, `#Antidiarreico`, `#Antiespasmódico` |
+| B · Sangre y órganos hematopoyéticos | `#AntiagregantePlaquetario`, `#Anticoagulante`, `#Hemostático` |
+| C · Sistema cardiovascular | `#Antihipertensivo`, `#Antianginoso`, `#Antiarrítmico`, `#Hipolipemiante`, `#Diurético` |
+| H · Preparados hormonales sistémicos | `#Hormonal`, `#Corticosteroide` |
+| J · Antiinfecciosos sistémicos | `#Antibiótico`, `#Antiviral`, `#Antifúngico` |
+| L · Antineoplásicos e inmunomoduladores | `#Inmunosupresor`, `#Antineoplásico` |
+| M · Sistema musculoesquelético | `#Antiinflamatorio`, `#Antirreumático`, `#Antigotoso`, `#RelajanteMuscular` |
+| N · Sistema nervioso | `#Analgésico`, `#Antipirético`, `#Antiepiléptico`, `#Antidepresivo`, `#Ansiolítico`, `#Antipsicótico`, `#Anestésico` |
+| P · Antiparasitarios | `#Antiparasitario` |
+| R · Sistema respiratorio | `#Broncodilatador`, `#Antialérgico`, `#Antitusivo`, `#Descongestionante` |
+| S · Órganos de los sentidos | `#Antiglaucomatoso` |
+| V · Varios | `#Antídoto` |
+
+Los selectores muestran el vocabulario completo; las funciones todavía no asignadas a ninguna ficha aparecen deshabilitadas y se habilitan al incorporarse al catálogo. La selección de una etiqueta en cualquier tarjeta o cabecera de ficha actualiza el selector «Función» o «Categoría» correspondiente y filtra los resultados. Pulsar de nuevo la etiqueta activa la deselecciona. Las etiquetas de función se muestran con estilo neutral para distinguirlas de las categorías cromáticas.
+
+**Asignación actual:** paracetamol: `#Analgésico`, `#Antipirético`; clopidogrel: `#AntiagregantePlaquetario`.
+
+Criterios:
+- Asignar funciones según el efecto/uso terapéutico principal y no por cada indicación secundaria.
+- Admitir más de una función cuando el medicamento tenga efectos terapéuticos diferenciados y clínicamente relevantes.
+- No duplicar una función con una categoría; por ejemplo, «Hematología» es categoría y «Antiagregante plaquetario» es función.
+- La lista es un vocabulario de navegación ampliable, no un sustituto de la clasificación ATC completa ni una afirmación de que todas las funciones tengan fichas.
 
 ## Bitácora
 
@@ -170,3 +202,12 @@ Referencia estructural: [OMS – ATC/DDD classification](https://www.who.int/too
 - Se conservaron las explicaciones clínicas que aportan un propósito distinto en cada módulo: posología (qué dosis usar), poblaciones especiales (por qué requiere precaución/está contraindicado) y monitorización (qué vigilar o cuándo actuar).
 - Validación técnica: JSON del índice válido y comprobaciones de texto confirmaron la retirada de los fragmentos redundantes. No se realizó validación clínica independiente ni prueba visual en navegador.
 - Estado: [PENDIENTE: revisión clínica independiente de dosis/contraindicaciones y prueba humana en navegador].
+
+- Instrucción actual: fijar checkpoint, hacer seleccionables las etiquetas de categoría/función para que apliquen el filtro correspondiente y crear un vocabulario completo de funciones inspirado en ATC.
+- Checkpoint creado desde `main`: `checkpoint/before-clickable-tags-function-taxonomy-2026-12-13`.
+- Archivos modificados: `app.js`, `styles.css` y `README.md`.
+- Interacción: las etiquetas de categoría y función en tarjetas y cabecera de ficha son botones accesibles; al seleccionarlas actualizan el selector correspondiente y filtran el catálogo. Volver a pulsar la etiqueta activa limpia ese filtro. Se muestra el estado seleccionado.
+- Listado: 39 funciones terapéuticas en un vocabulario controlado agrupado por los 14 grupos anatómicos ATC de referencia; las funciones sin fichas se muestran deshabilitadas. La lista se documenta en «Taxonomía de funciones terapéuticas».
+- Las tarjetas de resultados se implementan como contenedores accesibles para permitir controles de etiqueta dentro de ellas sin anidar botones.
+- Validación técnica: sintaxis JavaScript compilada sin errores; índice JSON válido; 39 funciones detectadas; ambas fichas mantienen sus etiquetas actuales. Falta prueba visual e interacción humana en navegador.
+- Estado: [PENDIENTE: prueba humana en navegador y revisión clínica independiente de las fichas].
