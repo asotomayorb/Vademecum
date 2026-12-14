@@ -133,6 +133,7 @@ function refreshFunctionFilter(){
  });
  if(previous&&[...select.options].some(o=>o.value===previous&&!o.disabled)){state.fn=previous;select.value=previous;}
  else{state.fn="";select.value="";}
+ syncCustomDropdowns();
 }
 function renderAlertas(alertas){
  if(!Array.isArray(alertas)||!alertas.length)return null;
@@ -178,6 +179,7 @@ async function init(){
    $("#categoryFilter").append(o);
   });
   refreshFunctionFilter();
+  syncCustomDropdowns();
   render();
  }catch(e){$("#drugList").textContent="No se pudo cargar el catálogo.";console.error(e);}
 }
@@ -186,11 +188,55 @@ $("#searchReset").onclick=()=>{
  state.query="";state.category="";state.fn="";state.active=null;
  $("#searchInput").value="";$("#categoryFilter").value="";refreshFunctionFilter();
  $("#functionFilter").value="";
+ syncCustomDropdowns();
  $("#drugDetail").innerHTML='<div class="empty"><h3>Selecciona un fármaco</h3><p>Su ficha clínica aparecerá aquí.</p></div>';
  render();$("#searchInput").focus();
 };
-$("#categoryFilter").onchange=e=>{state.category=e.target.value;refreshFunctionFilter();render();};
-$("#functionFilter").onchange=e=>{state.fn=e.target.value;render();};
+$("#categoryFilter").onchange=e=>{state.category=e.target.value;refreshFunctionFilter();render();syncCustomDropdowns();};
+$("#functionFilter").onchange=e=>{state.fn=e.target.value;render();syncCustomDropdowns();};
+
+function closeCustomDropdowns(except=null){
+ document.querySelectorAll(".custom-select.open").forEach(menu=>{
+  if(menu!==except){menu.classList.remove("open");menu.querySelector(".select-panel").hidden=true;menu.querySelector(".select-trigger").setAttribute("aria-expanded","false");}
+ });
+}
+function syncCustomDropdowns(){
+ document.querySelectorAll(".custom-select").forEach(menu=>{
+  const type=menu.dataset.filter, native=$("#"+(type==="category"?"categoryFilter":"functionFilter"));
+  const trigger=menu.querySelector(".select-trigger"), valueLabel=menu.querySelector(".select-value");
+  const panel=menu.querySelector(".select-panel"), optionsBox=menu.querySelector(".select-options"), search=menu.querySelector(".select-search");
+  const selected=native.options[native.selectedIndex];
+  valueLabel.textContent=selected?.textContent||"Todas";
+  trigger.disabled=native.disabled;
+  trigger.setAttribute("aria-label",(type==="category"?"Categoría: ":"Función: ")+valueLabel.textContent);
+  optionsBox.replaceChildren();
+  [...native.options].forEach(option=>{
+   const button=document.createElement("button");button.type="button";button.className="select-option"+(type==="category"?" category-option "+(option.value?categoryClass(option.value):""):"");
+   button.setAttribute("role","option");button.setAttribute("aria-selected",String(option.value===native.value));button.disabled=option.disabled;
+   if(type==="category"&&option.value){const dot=document.createElement("span");dot.className="option-dot";button.append(dot);}
+   const text=document.createElement("span");text.textContent=option.textContent;button.append(text);
+   if(option.value===native.value){const check=document.createElement("span");check.className="option-check";check.textContent="✓";button.append(check);}
+   button.addEventListener("click",()=>{native.value=option.value;native.dispatchEvent(new Event("change",{bubbles:true}));closeCustomDropdowns();search.value="";});
+   optionsBox.append(button);
+  });
+  if(search.value)filterCustomOptions(menu,search.value);
+ });
+}
+function filterCustomOptions(menu,query){
+ const q=norm(query), buttons=[...menu.querySelectorAll(".select-option")];let visible=0;
+ buttons.forEach(button=>{const match=norm(button.textContent).includes(q);button.hidden=!match;if(match)visible++;});
+ let empty=menu.querySelector(".select-empty");
+ if(!visible){if(!empty){empty=document.createElement("div");empty.className="select-empty";empty.textContent="Sin coincidencias";menu.querySelector(".select-options").append(empty);}}
+ else if(empty)empty.remove();
+}
+document.querySelectorAll(".custom-select").forEach(menu=>{
+ const trigger=menu.querySelector(".select-trigger"),panel=menu.querySelector(".select-panel"),search=menu.querySelector(".select-search");
+ trigger.addEventListener("click",()=>{const opening=!menu.classList.contains("open");closeCustomDropdowns();if(opening){menu.classList.add("open");panel.hidden=false;trigger.setAttribute("aria-expanded","true");search.value="";filterCustomOptions(menu,"");search.focus();}});
+ search.addEventListener("input",()=>filterCustomOptions(menu,search.value));
+ search.addEventListener("keydown",e=>{if(e.key==="Escape"){closeCustomDropdowns();trigger.focus();}if(e.key==="Enter"){const first=[...menu.querySelectorAll(".select-option")].find(b=>!b.disabled&&!b.hidden);if(first)first.click();}});
+});
+document.addEventListener("click",e=>{if(!e.target.closest(".custom-select"))closeCustomDropdowns();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCustomDropdowns();});
 $("#themeToggle").onclick=()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==="dark"?"light":"dark";localStorage.setItem("vademecum-theme",document.documentElement.dataset.theme);};
 const theme=localStorage.getItem("vademecum-theme");if(theme)document.documentElement.dataset.theme=theme;
 document.addEventListener("keydown",e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();$("#searchInput").focus();}});
