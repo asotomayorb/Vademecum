@@ -77,7 +77,7 @@ const functionTaxonomy=[
 const tagUsage={category:new Map(),function:new Map()};
 const tagPriority={
  category:["#Cardiovascular","#Hematología","#DolorFiebre","#SistemaNervioso","#Antiinfeccioso","#DigestivoMetabolismo","#EndocrinoMetabólico","#Respiratorio","#Musculoesquelético","#OncologíaInmunología","#Genitourinario","#Dermatología","#ÓrganosSentidos","#Antiparasitarios","#Otros"],
- function:["#Analgésico","#AntiagregantePlaquetario","#Antipirético","#Anticoagulante","#Antihipertensivo","#Antiinflamatorio","#Antibiótico","#Antidiabético","#Anticoagulante","#Antiepiléptico","#Antidepressivo"]
+ function:["#Analgésico","#AntiagregantePlaquetario","#Antipirético","#Anticoagulante","#Antihipertensivo","#Antiinflamatorio","#Antibiótico","#Antidiabético","#Anticoagulante","#Antiepiléptico","#Antidepresivo"]
 };
 function compareTags(a,b,type){
  const usage=tagUsage[type],priority=tagPriority[type];
