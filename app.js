@@ -211,9 +211,8 @@ function syncCustomDropdowns(){
   trigger.setAttribute("aria-label",(type==="category"?"Categoría: ":"Función: ")+valueLabel.textContent);
   optionsBox.replaceChildren();
   [...native.options].forEach(option=>{
-   const button=document.createElement("button");button.type="button";button.className="select-option"+(type==="category"?" category-option "+(option.value?categoryClass(option.value):""):"");
+   const button=document.createElement("button");button.type="button";button.className="select-option"+(type==="category"?" category-option tag "+(option.value?categoryClass(option.value):""):"");
    button.setAttribute("role","option");button.setAttribute("aria-selected",String(option.value===native.value));button.disabled=option.disabled;
-   if(type==="category"&&option.value){const dot=document.createElement("span");dot.className="option-dot";button.append(dot);}
    const text=document.createElement("span");text.textContent=option.textContent;button.append(text);
    if(option.value===native.value){const check=document.createElement("span");check.className="option-check";check.textContent="✓";button.append(check);}
    button.addEventListener("click",()=>{native.value=option.value;native.dispatchEvent(new Event("change",{bubbles:true}));closeCustomDropdowns();search.value="";});
