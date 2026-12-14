@@ -334,3 +334,14 @@ Criterios:
 - Validación técnica: sintaxis JavaScript validada; el ordenamiento ya no depende del número de fichas. Pendiente comprobar visualmente filtros y etiquetas en navegador.
 - Render: Static Site con auto deploy; sin cambios de dependencias, build/start ni variables de entorno.
 - Estado: [PENDIENTE: validar visualmente el orden de filtros y etiquetas en navegador; actualizar la jerarquía cuando exista una fuente chilena más reciente y comparable de utilización por grupos/funciones; revisión clínica independiente y prueba humana siguen pendientes].
+
+
+- Continuación de la auditoría clínica y corrección del criterio de ordenamiento solicitadas el 14-12-2026.
+- Archivos modificados: `app.js`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
+- Etiquetas: se reemplazó el conteo de apariciones en el catálogo por una jerarquía clínica cualitativa fija. Se usa como referencia contextual la ENS Chile 2016–2017; no se presenta como ranking nacional actual ni como medición estadística completa. Las categorías y funciones no priorizadas quedan al final en orden alfabético.
+- Paracetamol: Generalidades incorpora indicaciones y contraindicaciones (con la limitación de que el folleto ISP consultado corresponde a una presentación específica); Monitorización diferencia reacciones adversas raras y control según riesgo; se añadió módulo 6 «Sobredosis» con derivación urgente, evaluación, límites del nomograma y uso precoz de N-acetilcisteína según protocolo toxicológico.
+- Clopidogrel: Generalidades incorpora indicaciones y contraindicaciones; Posología añade coordinación perioperatoria (el folleto ISP consultado indica interrupción 5–7 días antes cuando corresponda); Monitorización incluye reacciones adversas comunes/infrecuentes, sangrado y señales de PTT; se añadió módulo 6 «Sobredosis» sin proponer un antídoto inexistente.
+- Fuentes añadidas: folletos ISP disponibles para las presentaciones consultadas, DailyMed actualizado para clopidogrel y ficha FDA/BMJ para manejo de intoxicación por paracetamol. Los documentos ISP disponibles son históricos; requieren cotejo con la ficha profesional vigente del producto comercializado en Chile antes de uso asistencial.
+- Validación técnica: sintaxis JavaScript correcta; seis módulos `<details>` por ficha; comprobación estática de presencia de indicaciones/contraindicaciones, reacciones adversas y sobredosis. No se realizó validación clínica independiente ni prueba humana en navegador.
+- Render: Static Site con auto deploy activado; sin cambios de dependencias, comandos build/start ni variables de entorno.
+- Estado: [PENDIENTE: cotejar dosis, indicaciones y contraindicaciones con folletos ISP vigentes de cada producto; validar clínicamente el contenido y realizar prueba humana en navegador].
