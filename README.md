@@ -301,3 +301,12 @@ Criterios:
 - Validación técnica: pendiente de ejecutar; no se ha realizado prueba humana en Android.
 - Render: sin cambios de dependencias, build/start ni variables de entorno.
 - Estado: [PENDIENTE: validar sintaxis e integración y comprobar visualmente en Android la alineación del buscador y el aspecto de las celdas de categoría].
+
+
+- Instrucción actual: fijar checkpoint y eliminar el recuadro verde que aparece al enfocar la búsqueda interna de los selectores.
+- Checkpoint creado desde `main` antes del cambio: `checkpoint/before-search-focus-ring-fix-2026-12-14`.
+- Archivos modificados: `styles.css` y `README.md`.
+- Buscador de Categoría/Función: se elimina únicamente el contorno y la sombra de foco del input interno; se mantienen los indicadores de foco accesible de los botones de selector y de las opciones.
+- Validación: regla CSS específica añadida al final de la hoja; pendiente comprobación visual en Android.
+- Render: sin cambios de dependencias, build/start ni variables de entorno.
+- Estado: [PENDIENTE: comprobar visualmente en Android que desapareció el recuadro verde sin afectar la navegación por teclado].
