@@ -97,6 +97,7 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 - `checkpoint/before-10-3-rationales-category-taxonomy-2026-12-13`: estado de `main` antes de añadir justificaciones a poblaciones especiales y desplegar la taxonomía completa de categorías.
 - `checkpoint/before-medication-redundancy-review-2026-12-13`: estado anterior a la revisión de redundancias en las fichas.
 - `checkpoint/before-clickable-tags-function-taxonomy-2026-12-13`: estado de `main` antes de hacer seleccionables las etiquetas y ampliar la taxonomía de funciones.
+- `checkpoint/before-category-function-reconciliation-2026-12-14`: estado de `main` antes de conciliar las funciones disponibles para categorías anatómicas y la categoría transversal «Dolor y fiebre».
 - Las ramas conservan sus respectivos estados de respaldo; `main` contiene los cambios posteriores.
 
 ## Taxonomía de categorías y funciones (13-12-2026)
@@ -154,7 +155,7 @@ La función describe el efecto farmacológico o la finalidad terapéutica princi
 | S · Órganos de los sentidos | `#Antiglaucomatoso` |
 | V · Varios | `#Antídoto` |
 
-El selector «Función» depende de «Categoría»: permanece bloqueado hasta elegir una categoría y entonces muestra únicamente las funciones del grupo ATC de referencia correspondiente. Las funciones aún no asignadas a fichas compatibles aparecen deshabilitadas. Si se cambia o limpia la categoría y la función seleccionada deja de ser compatible, esta se limpia automáticamente. La etiqueta transversal «Dolor y fiebre» se vincula al grupo N para este filtro. La selección de una etiqueta en cualquier tarjeta o cabecera de ficha actualiza el selector correspondiente y filtra los resultados; pulsarla de nuevo la deselecciona. En tarjetas y cabeceras, categorías y funciones comparten una fila: primero las categorías cromáticas y a su derecha las funciones neutrales; solo se envuelven a otra línea si falta espacio.
+El selector «Función» depende de «Categoría»: permanece bloqueado hasta elegir una categoría. Para las 14 categorías anatómicas ATC muestra las funciones del grupo ATC de referencia correspondiente; para la etiqueta transversal «Dolor y fiebre» muestra solo funciones clínicamente asociadas al dolor/fiebre (analgésico, antipirético y antiinflamatorio), sin confundirla con el grupo N del sistema nervioso. Las funciones aún no asignadas a fichas compatibles aparecen deshabilitadas. Si se cambia o limpia la categoría y la función seleccionada deja de ser compatible, esta se limpia automáticamente. La selección de una etiqueta en cualquier tarjeta o cabecera de ficha actualiza el selector correspondiente y filtra los resultados; pulsarla de nuevo la deselecciona. En tarjetas y cabeceras, categorías y funciones comparten una fila: primero las categorías cromáticas y a su derecha las funciones neutrales; solo se envuelven a otra línea si falta espacio.
 
 **Asignación actual:** paracetamol: `#Analgésico`, `#Antipirético`; clopidogrel: `#AntiagregantePlaquetario`.
 
@@ -221,3 +222,11 @@ Criterios:
 - Validación técnica: sintaxis JavaScript compilada correctamente. Pendiente prueba visual y de interacción en navegador; no se realizó prueba humana.
 - Render: no requiere cambios de variables de entorno, dependencias ni comandos de build/start.
 - Estado: [PENDIENTE: prueba humana de disposición y filtros en navegador; revisión clínica independiente de las fichas].
+
+
+- Instrucción actual: fijar checkpoint y conciliar la asociación entre categorías y funciones, corrigiendo la categoría transversal «Dolor y fiebre» para que no herede todas las funciones del sistema nervioso.
+- Checkpoint creado desde `main` antes del cambio: `checkpoint/before-category-function-reconciliation-2026-12-14`.
+- Archivos modificados: `app.js` y `README.md`.
+- Asociación: las categorías anatómicas ATC conservan sus funciones agrupadas por código de referencia. «Dolor y fiebre» deja de mapearse al grupo N y muestra únicamente analgésico, antipirético y antiinflamatorio; las funciones sin fichas compatibles permanecen deshabilitadas.
+- Estado: [PENDIENTE: prueba humana del selector y revisión de la correspondencia categoría-función al ampliar el catálogo].
+- Render: no requiere cambios de variables de entorno, dependencias ni comandos de build/start.
