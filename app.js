@@ -28,10 +28,10 @@ function render(){
  items.forEach(d=>{
   const b=document.createElement("div");b.className="drug-card"+(state.active===d.slug?" active":"");
   b.setAttribute("role","button");b.setAttribute("tabindex","0");
-  b.innerHTML='<span class="drug-card-main"><strong></strong><small class="route"></small></span><span class="tags categories"></span><span class="tags functions"></span>';
+  b.innerHTML='<span class="drug-card-main"><strong></strong><small class="route"></small></span><span class="tags taxonomy-tags"></span>';
   b.querySelector("strong").textContent=d.nombre;b.querySelector(".route").textContent=d.vias.join(" · ");
-  (d.categorias||[]).forEach(t=>b.querySelector(".categories").append(makeTag(t,"category")));
-  (d.funciones||[]).forEach(t=>b.querySelector(".functions").append(makeTag(t,"function")));
+  (d.categorias||[]).forEach(t=>b.querySelector(".taxonomy-tags").append(makeTag(t,"category")));
+  (d.funciones||[]).forEach(t=>b.querySelector(".taxonomy-tags").append(makeTag(t,"function")));
   b.addEventListener("click",()=>select(d.slug));
   b.addEventListener("keydown",e=>{if(e.target===b&&(e.key==="Enter"||e.key===" ")){e.preventDefault();select(d.slug);}});
   $("#drugList").append(b);
@@ -56,6 +56,7 @@ const categoryTaxonomy=[
  ["#DolorFiebre","Dolor y fiebre (transversal)"]
 ];
 const atcGroupLabels={A:"Digestivo y metabolismo",B:"Sangre y órganos hematopoyéticos",C:"Sistema cardiovascular",D:"Dermatológicos",G:"Genitourinario y hormonas sexuales",H:"Preparados hormonales sistémicos",J:"Antiinfecciosos sistémicos",L:"Antineoplásicos e inmunomoduladores",M:"Sistema musculoesquelético",N:"Sistema nervioso",P:"Antiparasitarios",R:"Sistema respiratorio",S:"Órganos de los sentidos",V:"Varios"};
+const categoryGroupMap={"#DigestivoMetabolismo":"A","#Hematología":"B","#Cardiovascular":"C","#Dermatología":"D","#Genitourinario":"G","#EndocrinoMetabólico":"H","#Antiinfeccioso":"J","#OncologíaInmunología":"L","#Musculoesquelético":"M","#SistemaNervioso":"N","#Antiparasitarios":"P","#Respiratorio":"R","#ÓrganosSentidos":"S","#Otros":"V","#DolorFiebre":"N"};
 const functionTaxonomy=[
  ["#Analgésico","Analgésico","N"],["#Antipirético","Antipirético","N"],["#Antiinflamatorio","Antiinflamatorio","M"],["#Antirreumático","Antirreumático","M"],["#Antigotoso","Antigotoso","M"],
  ["#AntiagregantePlaquetario","Antiagregante plaquetario","B"],["#Anticoagulante","Anticoagulante","B"],["#Hemostático","Hemostático","B"],
@@ -83,9 +84,31 @@ function syncTagStates(){
  });
 }
 function applyTagFilter(tag,type){
- if(type==="category"){state.category=state.category===tag?"":tag;$("#categoryFilter").value=state.category;}
- else{state.fn=state.fn===tag?"":tag;$("#functionFilter").value=state.fn;}
+ if(type==="category"){
+  state.category=state.category===tag?"":tag;$("#categoryFilter").value=state.category;
+  refreshFunctionFilter();
+ }else{state.fn=state.fn===tag?"":tag;$("#functionFilter").value=state.fn;}
  render();syncTagStates();
+}
+function refreshFunctionFilter(){
+ const select=$("#functionFilter");
+ const previous=state.fn;select.replaceChildren();
+ const placeholder=document.createElement("option");placeholder.value="";
+ placeholder.textContent=state.category?"Todas las funciones":"Selecciona una categoría primero";
+ select.append(placeholder);
+ const groupCode=categoryGroupMap[state.category];
+ if(!groupCode){state.fn="";select.disabled=true;return;}
+ select.disabled=false;
+ const group=document.createElement("optgroup");
+ group.label=groupCode+" · "+(atcGroupLabels[groupCode]||"Otros");
+ functionTaxonomy.filter(([, ,code])=>code===groupCode).forEach(([value,label])=>{
+  const option=document.createElement("option");option.value=value;option.textContent=label;
+  option.disabled=!state.drugs.some(d=>d.categorias.includes(state.category)&&d.funciones.includes(value));
+  group.append(option);
+ });
+ select.append(group);
+ if(previous&&[...group.querySelectorAll("option")].some(o=>o.value===previous&&!o.disabled)){state.fn=previous;select.value=previous;}
+ else{state.fn="";select.value="";}
 }
 function renderAlertas(alertas){
  if(!Array.isArray(alertas)||!alertas.length)return null;
@@ -100,11 +123,11 @@ async function select(slug){
   const r=await fetch("farmacos/"+encodeURIComponent(slug)+".md");if(!r.ok)throw Error("HTTP "+r.status);
   const p=parse(await r.text());
   const head=document.createElement("header");head.className="detail-head";
-  head.innerHTML='<div class="detail-title-row"><h2></h2><span class="detail-route"></span></div><div class="tags categories"></div><div class="tags functions"></div>';
+  head.innerHTML='<div class="detail-title-row"><h2></h2><span class="detail-route"></span></div><div class="tags taxonomy-tags"></div>';
   head.querySelector("h2").textContent=p.meta.nombre||d.nombre;
   head.querySelector(".detail-route").textContent=(p.meta.vias||d.vias||[]).join(" · ");
-  (p.meta.categorias||d.categorias||[]).forEach(t=>head.querySelector(".categories").append(makeTag(t,"category")));
-  (p.meta.funciones||d.funciones||[]).forEach(t=>head.querySelector(".functions").append(makeTag(t,"function")));
+  (p.meta.categorias||d.categorias||[]).forEach(t=>head.querySelector(".taxonomy-tags").append(makeTag(t,"category")));
+  (p.meta.funciones||d.funciones||[]).forEach(t=>head.querySelector(".taxonomy-tags").append(makeTag(t,"function")));
   syncTagStates();
   const content=document.createElement("div");content.className="drug-content";
   content.innerHTML=window.marked?marked.parse(p.body):"<pre></pre>";
@@ -125,21 +148,12 @@ async function init(){
    o.disabled=!state.drugs.some(d=>d.categorias.includes(value));
    $("#categoryFilter").append(o);
   });
-  const functionGroups={};
-  functionTaxonomy.forEach(([value,label,group])=>{
-   if(!functionGroups[group]){
-    const g=document.createElement("optgroup");g.label=group+" · "+(atcGroupLabels[group]||"Otros");
-    functionGroups[group]=g;$("#functionFilter").append(g);
-   }
-   const o=document.createElement("option");o.value=value;o.textContent=label;
-   o.disabled=!state.drugs.some(d=>d.funciones.includes(value));
-   functionGroups[group].append(o);
-  });
+  refreshFunctionFilter();
   render();if(state.drugs.length)select(state.drugs[0].slug);
  }catch(e){$("#drugList").textContent="No se pudo cargar el catálogo.";console.error(e);}
 }
 $("#searchInput").oninput=e=>{state.query=e.target.value;render();};
-$("#categoryFilter").onchange=e=>{state.category=e.target.value;render();};
+$("#categoryFilter").onchange=e=>{state.category=e.target.value;refreshFunctionFilter();render();};
 $("#functionFilter").onchange=e=>{state.fn=e.target.value;render();};
 $("#themeToggle").onclick=()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==="dark"?"light":"dark";localStorage.setItem("vademecum-theme",document.documentElement.dataset.theme);};
 const theme=localStorage.getItem("vademecum-theme");if(theme)document.documentElement.dataset.theme=theme;
