@@ -250,3 +250,11 @@ Criterios:
 - Validación: cambios de código publicados; pendiente prueba visual y funcional en navegador, especialmente en medicamentos con más de una categoría.
 - Render: no requiere cambios de variables de entorno, dependencias ni comandos de build/start.
 - Estado: [PENDIENTE: prueba humana del botón de limpieza y de la selección jerárquica en fichas con una y varias categorías].
+
+
+- Instrucción actual: fijar checkpoint, añadir un control circular de reset al final del buscador que limpie texto, categoría y función; hacer que la ficha se abra al seleccionar un medicamento y se cierre al volver a seleccionarlo.
+- Checkpoint creado desde `main`: `checkpoint/before-search-full-reset-toggle-detail-2026-12-14`.
+- Archivos modificados: `app.js`, `index.html`, `styles.css` y `README.md`.
+- Resultado: el reset global limpia los tres criterios de búsqueda y reconstruye el selector de funciones; la ficha queda cerrada inicialmente y alterna abierta/cerrada al pulsar la misma tarjeta. Se eliminó la apertura automática del primer medicamento.
+- Render: sin cambios en dependencias, build, start, variables de entorno ni publicación.
+- Estado: [PENDIENTE: prueba humana en navegador del reset global, apertura/cierre de fichas y selección por teclado].
