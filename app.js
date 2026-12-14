@@ -105,6 +105,7 @@ async function select(slug){
   head.querySelector(".detail-route").textContent=(p.meta.vias||d.vias||[]).join(" · ");
   (p.meta.categorias||d.categorias||[]).forEach(t=>head.querySelector(".categories").append(makeTag(t,"category")));
   (p.meta.funciones||d.funciones||[]).forEach(t=>head.querySelector(".functions").append(makeTag(t,"function")));
+  syncTagStates();
   const content=document.createElement("div");content.className="drug-content";
   content.innerHTML=window.marked?marked.parse(p.body):"<pre></pre>";
   if(!window.marked)content.querySelector("pre").textContent=p.body;
