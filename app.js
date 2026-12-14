@@ -27,11 +27,56 @@ function render(){
  if(!items.length){$("#drugList").innerHTML='<div class="no-results">No hay coincidencias.</div>';$("#drugDetail").innerHTML='<div class="empty"><h3>Sin resultados</h3></div>';return;}
  items.forEach(d=>{
   const b=document.createElement("button");b.className="drug-card"+(state.active===d.slug?" active":"");
-  b.innerHTML='<span class="drug-card-main"><strong></strong><small class="route"></small></span><span class="tags"></span>';
+  b.setAttribute("role","button");b.setAttribute("tabindex","0");
+  b.innerHTML='<span class="drug-card-main"><strong></strong><small class="route"></small></span><span class="tags categories"></span><span class="tags functions"></span>';
   b.querySelector("strong").textContent=d.nombre;b.querySelector(".route").textContent=d.vias.join(" · ");
-  (d.categorias||[]).forEach(t=>{const s=document.createElement("span");s.className="tag category-tag "+categoryClass(t);s.textContent=t.replace(/^#/,"");b.querySelector(".tags").append(s);});
-  b.onclick=()=>select(d.slug);$("#drugList").append(b);
+  (d.categorias||[]).forEach(t=>b.querySelector(".categories").append(makeTag(t,"category")));
+  (d.funciones||[]).forEach(t=>b.querySelector(".functions").append(makeTag(t,"function")));
+  b.addEventListener("click",()=>select(d.slug));
+  b.addEventListener("keydown",e=>{if(e.target===b&&(e.key==="Enter"||e.key===" ")){e.preventDefault();select(d.slug);}});
+  $("#drugList").append(b);
  });
+}
+const categoryTaxonomy=[
+ ["#DigestivoMetabolismo","Digestivo y metabolismo"],
+ ["#Hematología","Hematología"],
+ ["#Cardiovascular","Cardiovascular"],
+ ["#Dermatología","Dermatología"],
+ ["#Genitourinario","Genitourinario y salud sexual"],
+ ["#EndocrinoMetabólico","Endocrino y metabolismo hormonal"],
+ ["#Antiinfeccioso","Antiinfecciosos sistémicos"],
+ ["#OncologíaInmunología","Oncología e inmunología"],
+ ["#Musculoesquelético","Musculoesquelético"],
+ ["#SistemaNervioso","Sistema nervioso"],
+ ["#Antiparasitarios","Antiparasitarios"],
+ ["#Respiratorio","Respiratorio"],
+ ["#ÓrganosSentidos","Órganos de los sentidos"],
+ ["#Otros","Otros / varios"],
+ ["#DolorFiebre","Dolor y fiebre (transversal)"]
+];
+const functionTaxonomy=[
+ ["#Analgésico","Analgésico","N"],["#Antipirético","Antipirético","N"],["#Antiinflamatorio","Antiinflamatorio","M"],["#Antirreumático","Antirreumático","M"],["#Antigotoso","Antigotoso","M"],
+ ["#AntiagregantePlaquetario","Antiagregante plaquetario","B"],["#Anticoagulante","Anticoagulante","B"],["#Hemostático","Hemostático","B"],
+ ["#Antihipertensivo","Antihipertensivo","C"],["#Antianginoso","Antianginoso","C"],["#Antiarrítmico","Antiarrítmico","C"],["#Hipolipemiante","Hipolipemiante","C"],["#Diurético","Diurético","C"],
+ ["#Antidiabético","Antidiabético","A"],["#Hormonal","Hormonal / sustitución endocrina","H"],["#Antiulceroso","Antiulceroso / antisecretor","A"],["#Antiemético","Antiemético","A"],["#Laxante","Laxante","A"],["#Antidiarreico","Antidiarreico","A"],["#Antiespasmódico","Antiespasmódico","A"],
+ ["#Antibiótico","Antibiótico","J"],["#Antiviral","Antiviral","J"],["#Antifúngico","Antifúngico","J"],["#Antiparasitario","Antiparasitario","P"],
+ ["#Inmunosupresor","Inmunosupresor","L"],["#Antineoplásico","Antineoplásico","L"],
+ ["#Antiepiléptico","Antiepiléptico","N"],["#Antidepresivo","Antidepresivo","N"],["#Ansiolítico","Ansiolítico","N"],["#Antipsicótico","Antipsicótico","N"],["#Anestésico","Anestésico","N"],
+ ["#Broncodilatador","Broncodilatador","R"],["#Antialérgico","Antialérgico","R"],["#Corticosteroide","Corticosteroide","H"],["#RelajanteMuscular","Relajante muscular","M"],["#Antiglaucomatoso","Antiglaucomatoso","S"],["#Antitusivo","Antitusivo","R"],["#Descongestionante","Descongestionante","R"],["#Antídoto","Antídoto","V"]
+];
+function makeTag(tag,type){
+ const s=document.createElement("button");s.type="button";
+ s.className="tag filter-tag "+(type==="category"?"category-tag "+categoryClass(tag):"function-tag");
+ s.textContent=tag.replace(/^#/,"");
+ s.title="Filtrar por "+(type==="category"?"categoría":"función")+": "+s.textContent;
+ s.setAttribute("aria-label",s.title);
+ s.addEventListener("click",e=>{e.preventDefault();e.stopPropagation();applyTagFilter(tag,type);});
+ return s;
+}
+function applyTagFilter(tag,type){
+ if(type==="category"){state.category=state.category===tag?"":tag;$("#categoryFilter").value=state.category;}
+ else{state.fn=state.fn===tag?"":tag;$("#functionFilter").value=state.fn;}
+ render();
 }
 function renderAlertas(alertas){
  if(!Array.isArray(alertas)||!alertas.length)return null;
@@ -46,12 +91,11 @@ async function select(slug){
   const r=await fetch("farmacos/"+encodeURIComponent(slug)+".md");if(!r.ok)throw Error("HTTP "+r.status);
   const p=parse(await r.text());
   const head=document.createElement("header");head.className="detail-head";
-  head.innerHTML='<div class="detail-title-row"><h2></h2><span class="detail-route"></span></div><div class="tags"></div>';
+  head.innerHTML='<div class="detail-title-row"><h2></h2><span class="detail-route"></span></div><div class="tags categories"></div><div class="tags functions"></div>';
   head.querySelector("h2").textContent=p.meta.nombre||d.nombre;
   head.querySelector(".detail-route").textContent=(p.meta.vias||d.vias||[]).join(" · ");
-  [...(p.meta.categorias||[]),...(p.meta.funciones||[])].forEach(t=>{
-   const s=document.createElement("span");s.className="tag "+(t.startsWith("#")?"category-tag "+categoryClass(t):"");s.textContent=t.replace(/^#/,"");head.querySelector(".tags").append(s);
-  });
+  (p.meta.categorias||d.categorias||[]).forEach(t=>head.querySelector(".categories").append(makeTag(t,"category")));
+  (p.meta.funciones||d.funciones||[]).forEach(t=>head.querySelector(".functions").append(makeTag(t,"function")));
   const content=document.createElement("div");content.className="drug-content";
   content.innerHTML=window.marked?marked.parse(p.body):"<pre></pre>";
   if(!window.marked)content.querySelector("pre").textContent=p.body;
@@ -66,30 +110,15 @@ async function init(){
  try{
   const r=await fetch("farmacos/index.json");if(!r.ok)throw Error("index.json");
   state.drugs=await r.json();
-  const categoryTaxonomy=[
-   ["#DigestivoMetabolismo","Digestivo y metabolismo"],
-   ["#Hematología","Hematología"],
-   ["#Cardiovascular","Cardiovascular"],
-   ["#Dermatología","Dermatología"],
-   ["#Genitourinario","Genitourinario y salud sexual"],
-   ["#EndocrinoMetabólico","Endocrino y metabolismo hormonal"],
-   ["#Antiinfeccioso","Antiinfecciosos sistémicos"],
-   ["#OncologíaInmunología","Oncología e inmunología"],
-   ["#Musculoesquelético","Musculoesquelético"],
-   ["#SistemaNervioso","Sistema nervioso"],
-   ["#Antiparasitarios","Antiparasitarios"],
-   ["#Respiratorio","Respiratorio"],
-   ["#ÓrganosSentidos","Órganos de los sentidos"],
-   ["#Otros","Otros / varios"],
-   ["#DolorFiebre","Dolor y fiebre (transversal)"]
-  ];
   categoryTaxonomy.forEach(([value,label])=>{
    const o=document.createElement("option");o.value=value;o.textContent=label;
    o.disabled=!state.drugs.some(d=>d.categorias.includes(value));
    $("#categoryFilter").append(o);
   });
-  [...new Set(state.drugs.flatMap(d=>d.funciones))].sort().forEach(v=>{
-   const o=document.createElement("option");o.value=v;o.textContent=v.replace(/^#/,"");$("#functionFilter").append(o);
+  functionTaxonomy.forEach(([value,label])=>{
+   const o=document.createElement("option");o.value=value;o.textContent=label;
+   o.disabled=!state.drugs.some(d=>d.funciones.includes(value));
+   $("#functionFilter").append(o);
   });
   render();if(state.drugs.length)select(state.drugs[0].slug);
  }catch(e){$("#drugList").textContent="No se pudo cargar el catálogo.";console.error(e);}
