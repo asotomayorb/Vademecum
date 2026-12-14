@@ -310,3 +310,17 @@ Criterios:
 - Validación: regla CSS específica añadida al final de la hoja; pendiente comprobación visual en Android.
 - Render: sin cambios de dependencias, build/start ni variables de entorno.
 - Estado: [PENDIENTE: comprobar visualmente en Android que desapareció el recuadro verde sin afectar la navegación por teclado].
+
+
+- Instrucción actual: fijar checkpoint, auditar si las fichas farmacológicas carecen de elementos/secciones relevantes, ordenar etiquetas por frecuencia/importancia y registrar el enlace público de Render en cada respuesta del proyecto.
+- Checkpoint creado desde `main` antes de la auditoría y el ordenamiento: `checkpoint/before-medication-audit-tag-order-2026-12-14`.
+- Archivos modificados: `app.js` y `README.md`. No se modificaron las fichas farmacológicas ni el índice clínico en esta etapa.
+- Auditoría del catálogo (2 fichas: paracetamol y clopidogrel): ambas cuentan con Generalidades, Posología, Poblaciones especiales, Monitorización e Interacciones. Elementos que requieren desarrollo explícito:
+  - Ambas: indicaciones clínicas/escenarios de uso y contraindicaciones separadas de advertencias; reacciones adversas frecuentes frente a graves.
+  - Paracetamol: sobredosis (manifestaciones, evaluación y manejo con N-acetilcisteína), precauciones/ajustes por formulación y límites de dosis contextualizados por edad, peso y factores de riesgo.
+  - Clopidogrel: PTT y otras reacciones graves, manejo perioperatorio de interrupción/reinicio, riesgo hemorrágico con criterios de actuación y mayor detalle de la relevancia clínica de CYP2C19.
+- Recomendación de estructura: conservar los cinco módulos actuales y completar Generalidades con indicaciones/contraindicaciones; ampliar Monitorización con reacciones adversas y señales de alarma; incorporar un apartado breve de Sobredosis cuando corresponda (imprescindible para paracetamol). Para clopidogrel, añadir el manejo perioperatorio en Posología/Advertencias y PTT en Monitorización. Evitar secciones vacías o genéricas en medicamentos donde no apliquen.
+- Orden de etiquetas: `app.js` calcula la frecuencia real de cada categoría/función en el catálogo y usa prioridad clínica como desempate; aplica el orden a los filtros y a las etiquetas de tarjetas/cabeceras. Con el catálogo actual, Cardiovascular y Hematología preceden a Dolor y fiebre entre categorías; Analgésico, Antiagregante plaquetario y Antipirético encabezan funciones según prioridad clínica cuando la frecuencia empata. El orden se recalcula al cargar el índice, por lo que evoluciona al añadir medicamentos.
+- Validación técnica: sintaxis de JavaScript compilada correctamente. No se cambió contenido de prescripción ni se realizó validación clínica independiente ni prueba humana en navegador.
+- Render: servicio Static Site `vademecum-clinico-avanzado`, URL pública https://vademecum-clinico-avanzado.onrender.com; dashboard https://dashboard.render.com/static/srv-dcf1enjl550s73fkseu0. Rama `main`, auto deploy activado, publish path `.`; no requiere cambios de dependencias, build/start ni variables de entorno.
+- Estado: [PENDIENTE: aprobar el alcance de los elementos clínicos faltantes y completar su incorporación ficha por ficha con contraste de fichas técnicas ISP vigentes y fuentes clínicas; realizar prueba humana en navegador].
