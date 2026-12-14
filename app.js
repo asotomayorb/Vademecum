@@ -56,7 +56,8 @@ const categoryTaxonomy=[
  ["#DolorFiebre","Dolor y fiebre (transversal)"]
 ];
 const atcGroupLabels={A:"Digestivo y metabolismo",B:"Sangre y órganos hematopoyéticos",C:"Sistema cardiovascular",D:"Dermatológicos",G:"Genitourinario y hormonas sexuales",H:"Preparados hormonales sistémicos",J:"Antiinfecciosos sistémicos",L:"Antineoplásicos e inmunomoduladores",M:"Sistema musculoesquelético",N:"Sistema nervioso",P:"Antiparasitarios",R:"Sistema respiratorio",S:"Órganos de los sentidos",V:"Varios"};
-const categoryGroupMap={"#DigestivoMetabolismo":"A","#Hematología":"B","#Cardiovascular":"C","#Dermatología":"D","#Genitourinario":"G","#EndocrinoMetabólico":"H","#Antiinfeccioso":"J","#OncologíaInmunología":"L","#Musculoesquelético":"M","#SistemaNervioso":"N","#Antiparasitarios":"P","#Respiratorio":"R","#ÓrganosSentidos":"S","#Otros":"V","#DolorFiebre":"N"};
+const categoryGroupMap={"#DigestivoMetabolismo":"A","#Hematología":"B","#Cardiovascular":"C","#Dermatología":"D","#Genitourinario":"G","#EndocrinoMetabólico":"H","#Antiinfeccioso":"J","#OncologíaInmunología":"L","#Musculoesquelético":"M","#SistemaNervioso":"N","#Antiparasitarios":"P","#Respiratorio":"R","#ÓrganosSentidos":"S","#Otros":"V"};
+const transversalCategoryFunctions={"#DolorFiebre":["#Analgésico","#Antipirético","#Antiinflamatorio"]};
 const functionTaxonomy=[
  ["#Analgésico","Analgésico","N"],["#Antipirético","Antipirético","N"],["#Antiinflamatorio","Antiinflamatorio","M"],["#Antirreumático","Antirreumático","M"],["#Antigotoso","Antigotoso","M"],
  ["#AntiagregantePlaquetario","Antiagregante plaquetario","B"],["#Anticoagulante","Anticoagulante","B"],["#Hemostático","Hemostático","B"],
@@ -97,11 +98,15 @@ function refreshFunctionFilter(){
  placeholder.textContent=state.category?"Todas las funciones":"Selecciona una categoría primero";
  select.append(placeholder);
  const groupCode=categoryGroupMap[state.category];
- if(!groupCode){state.fn="";select.disabled=true;return;}
+ const transversalFunctions=transversalCategoryFunctions[state.category];
+ if(!groupCode&&!transversalFunctions){state.fn="";select.disabled=true;return;}
  select.disabled=false;
  const group=document.createElement("optgroup");
- group.label=groupCode+" · "+(atcGroupLabels[groupCode]||"Otros");
- functionTaxonomy.filter(([, ,code])=>code===groupCode).forEach(([value,label])=>{
+ group.label=transversalFunctions?"Funciones asociadas a dolor y fiebre":groupCode+" · "+(atcGroupLabels[groupCode]||"Otros");
+ const availableFunctions=transversalFunctions
+  ?functionTaxonomy.filter(([value])=>transversalFunctions.includes(value))
+  :functionTaxonomy.filter(([, ,code])=>code===groupCode);
+ availableFunctions.forEach(([value,label])=>{
   const option=document.createElement("option");option.value=value;option.textContent=label;
   option.disabled=!state.drugs.some(d=>d.categorias.includes(state.category)&&d.funciones.includes(value));
   group.append(option);
