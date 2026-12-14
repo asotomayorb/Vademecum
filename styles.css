@@ -12,7 +12,9 @@
 .searchbox input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font:13px "DM Sans"}.searchbox kbd{font:10px monospace;color:var(--muted);border:1px solid var(--line);padding:3px 6px;border-radius:5px}
 .filters{display:flex;gap:16px;align-items:end;margin-top:16px}.filters label{flex:1;display:grid;gap:6px;font-size:10px;color:var(--muted);font-weight:700}
 .filters select{height:39px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);font:12px "DM Sans"}
-.search-reset{display:grid;place-items:center;width:38px;height:38px;margin:14px 0 0 auto;border:1px solid var(--line);border-radius:50%;background:var(--soft);color:var(--muted);font:24px/1 "DM Sans";cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease}
+.search-row{display:flex;align-items:center;gap:10px}
+.search-row .searchbox{flex:1;min-width:0}
+.search-reset{flex:0 0 38px;display:grid;place-items:center;width:38px;height:38px;margin:0;border:1px solid var(--line);border-radius:50%;background:var(--soft);color:var(--muted);font:24px/1 "DM Sans";cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease}
 .search-reset:hover{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
 .search-reset:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .section-head{display:flex;justify-content:space-between;align-items:end;margin:34px 0 16px}.section-head h2{font:800 25px Manrope;margin:0}.section-head h2 small{font:500 12px "DM Sans";color:var(--muted)}
@@ -55,7 +57,7 @@
 .source-note{font-size:10px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin-top:20px}.no-results{padding:18px;border:1px dashed var(--line);border-radius:8px;color:var(--muted);font-size:12px}
 footer{display:flex;justify-content:space-between;gap:14px;padding:30px 0;margin-top:28px;border-top:1px solid var(--line);font-size:10px;color:var(--muted)}footer a{color:var(--accent);text-decoration:none}
 @media(max-width:760px){.hero{padding:30px 0 20px}.filters{display:grid;grid-template-columns:1fr}.section-head{margin-top:28px}.section-head>.muted{display:none}.content-grid{grid-template-columns:1fr}.drug-list{grid-template-columns:repeat(2,1fr)}.drug-detail{padding:18px}footer{flex-wrap:wrap}}
-@media(max-width:520px){.drug-list{grid-template-columns:1fr}.drug-card-main{align-items:center}.detail-title-row{align-items:flex-start}.detail-title-row h2{font-size:25px}.detail-route{max-width:42%}.search-panel{padding:13px}.searchbox kbd{display:none}}
+@media(max-width:520px){.drug-list{grid-template-columns:1fr}.drug-card-main{align-items:center}.detail-title-row{align-items:flex-start}.detail-title-row h2{font-size:25px}.detail-route{max-width:42%}.search-panel{padding:13px}.searchbox kbd{display:none}.search-row{gap:8px}.search-reset{flex-basis:36px;width:36px;height:36px}}
 
 /* Poblaciones especiales: justificación clínica destacada */
 .drug-content .population-item{margin:9px 10px;padding:9px 12px;border:1px solid var(--line);border-left:3px solid var(--muted);border-radius:7px;background:var(--soft)}
