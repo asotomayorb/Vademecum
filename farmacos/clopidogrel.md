@@ -20,9 +20,7 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 |---|---|---:|
 | Oral | Comprimidos recubiertos | **75 mg** |
 
-Las dosis de carga de 300 o 600 mg se obtienen con 4 u 8 comprimidos de 75 mg, respectivamente; no asumir que existe comprimido de 300 mg. No hay presentación parenteral de clopidogrel para uso habitual. Confirmar registro y producto concreto. [Ejemplo de registro ISP vigente, 75 mg](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-25050%2F24).
-
-**Eliminación:** metabolismo hepático; metabolitos por orina y heces.
+Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg. [Registro ISP 75 mg](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-25050%2F24).
 
 **Advertencia:** riesgo hemorrágico. No suspender sin indicación médica, especialmente tras SCA o implante de stent.
 
@@ -48,7 +46,7 @@ Las dosis de carga de 300 o 600 mg se obtienen con 4 u 8 comprimidos de 75 mg, r
 | STEMI con fibrinólisis, edad ≤75 años | 300 mg | 75 mg cada 24 h |
 | STEMI con fibrinólisis, edad >75 años | Sin carga | 75 mg cada 24 h |
 
-Las cargas equivalen a 4 comprimidos (300 mg) u 8 comprimidos (600 mg) de 75 mg. Confirmar indicación y estrategia antitrombótica antes de administrar.
+Confirmar la indicación y la estrategia antitrombótica antes de administrar.
 
 ### II. Duración de doble antiagregación (AAS + P2Y₁₂)
 
