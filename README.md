@@ -170,6 +170,19 @@ Criterios:
 
 ## Bitácora
 
+- Instrucción actual: fijar checkpoint y continuar con sincronización de etiquetas de función, orden de poblaciones especiales según leyenda, presentaciones por vía y preparación de filtros de cálculo rápido.
+- Checkpoint creado desde `main` antes de los cambios: `checkpoint/before-quick-dose-filters-2026-12-14`.
+- Archivos modificados: `app.js`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`, nuevo `farmacos/reglas-clinicas.json` y `README.md`.
+- Selector de función: al seleccionar una etiqueta de función, el valor del selector nativo y el desplegable personalizado se sincronizan; se conserva la selección de categoría superior y el filtrado de resultados.
+- Poblaciones especiales: reordenadas siguiendo exactamente la secuencia de la leyenda: verde (uso aceptable), amarillo (precaución), rojo (contraindicado), gris (datos insuficientes). Se conserva el orden relativo de los elementos dentro de cada nivel.
+- Presentaciones: paracetamol detalla formas orales, solución IV y supositorios rectales; clopidogrel detalla comprimidos orales de 75 mg y aclara que cargas de 300/600 mg pueden componerse con varios comprimidos según producto/protocolo, sin asumir disponibilidad local de comprimidos de 300 mg.
+- Filtros clínicos/cálculo rápido: creado `farmacos/reglas-clinicas.json` como modelo estructurado de entradas de paciente (edad, peso, ClCr, estado hepático, embarazo/lactancia, comorbilidades, indicación, vía, formulación y concentración), reglas de alertas, dosis por presentación, fuentes y estado de validación. Incluye un primer mapeo de paracetamol y clopidogrel. Las reglas permanecen desactivadas; todavía no se añadió interfaz ni cálculo automático.
+- Seguridad del diseño: no se debe confundir ClCr con VFG/eGFR, ni calcular sin indicación, datos, concentración y presentación requeridos. Clopidogrel se mantiene sin cálculo automático por depender de indicación/estrategia antitrombótica; paracetamol queda desactivado hasta cotejo de cada presentación, revisión clínica independiente y pruebas de límites/unidades.
+- Validación técnica: JSON de reglas parseable; se comprobaron estáticamente la sincronización del selector, el orden de niveles de poblaciones y las presentaciones por vía. Pendiente prueba funcional en navegador y revisión clínica/regulatoria.
+- Render: Static Site con auto deploy; no requiere cambios de variables de entorno, dependencias ni comandos build/start.
+- Estado: [PENDIENTE: prueba humana del selector y orden visual; cotejo ISP por presentación; validación clínica independiente; implementar interfaz de filtros y cálculo solo tras aprobar reglas].
+
+
 - Instrucción actual: fijar checkpoint y mejorar el comportamiento de filtros, estructura de contraindicaciones, presentaciones por vía y evaluar filtros clínicos basados en características del paciente.
 - Checkpoint creado desde `main` antes de los cambios: `checkpoint/before-patient-filters-presentations-2026-12-14`.
 - Archivos modificados: `app.js`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
