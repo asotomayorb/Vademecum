@@ -59,22 +59,22 @@ No se establece una pauta rectal universal en esta ficha. La dosis debe definirs
 
 ### IV. Ajustes y condiciones transversales
 
-**A. Función renal (pauta oral de ficha técnica específica)**
+**A. Función renal (vía oral)**
 
 | ClCr | Dosis | Intervalo (h) |
 |---|---:|---:|
 | 10–50 mL/min | 500 mg | 6 |
 | <10 mL/min | 500 mg | 8 |
 
-ClCr no es intercambiable con VFG/eGFR. Para IV, usar el ajuste de intervalo indicado en la pauta IV; no trasladar umbrales entre vías.
+El aclaramiento de creatinina (ClCr) no es intercambiable con la velocidad de filtración glomerular (VFG). Para la vía intravenosa, aplicar el ajuste de intervalo indicado en su pauta; no trasladar umbrales entre vías.
 
 **B. Bajo peso y riesgo hepático**
-- Peso <50 kg, hepatopatía, alcoholismo crónico, malnutrición o deshidratación: reducir dosis y/o prolongar intervalo según la ficha del producto.
-- Algunas fichas orales limitan a 60 mg/kg/24 h, máximo 2.000 mg/24 h. No sustituir automáticamente el máximo de 3.000 mg indicado arriba sin revisar factores de riesgo y ficha aplicable.
+- Peso <50 kg, hepatopatía, alcoholismo crónico, malnutrición o deshidratación: reducir la dosis y/o prolongar el intervalo según el riesgo clínico.
+- En pacientes con factores de riesgo hepatotóxico puede ser necesario limitar la dosis a 60 mg/kg/24 h, con máximo de 2.000 mg/24 h. No aplicar automáticamente el máximo general de 3.000 mg.
 - En IV, usar la fila específica para >50 kg con factores de riesgo; para ≤50 kg, respetar el máximo por peso y evaluar riesgo hepático adicional.
 
 **C. Insuficiencia hepática grave**
-- Contraindicación en la ficha IV citada. No extrapolar esta restricción a todas las presentaciones sin revisar su ficha técnica.
+- Evitar la vía intravenosa en insuficiencia hepática grave. La contraindicación y las restricciones de otras presentaciones deben evaluarse según el producto y la situación clínica.
 
 </details>
 
@@ -94,7 +94,7 @@ ClCr no es intercambiable con VFG/eGFR. Para IV, usar el ajuste de intervalo ind
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Adulto mayor frágil</strong></p><p class="population-reason">La fragilidad y la comorbilidad pueden aumentar la susceptibilidad a eventos adversos.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Neonatos y lactantes</strong></p><p class="population-reason">La maduración metabólica y la depuración varían con la edad; ajustar estrictamente por edad, peso, intervalo y formulación para evitar errores de concentración.</p></div>
 <div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hipersensibilidad al paracetamol o excipientes</strong></p><p class="population-reason">Contraindicación para todas las vías; verificar excipientes de la presentación.</p></div>
-<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Enfermedad hepática o renal grave</strong></p><p class="population-reason">Contraindicación descrita en el folleto ISP histórico de Panadol Adultos 500 mg; confirmar en la ficha vigente de la presentación y vía concreta antes de generalizar.</p></div>
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Enfermedad hepática o renal grave</strong></p><p class="population-reason">La contraindicación depende de la gravedad y de la presentación; evaluar la ficha del producto antes de indicar.</p></div>
 <div class="status-legend status-legend-box"><span><i class="status status-green"></i >Uso aceptable</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i >Datos insuficientes</span></div>
 
 </details>
@@ -102,7 +102,7 @@ ClCr no es intercambiable con VFG/eGFR. Para IV, usar el ajuste de intervalo ind
 <details>
 <summary>4. Seguridad y monitorización</summary>
 
-**Reacciones adversas:** el folleto ISP consultado describe como raras las reacciones alérgicas (erupción, prurito, descamación, edema facial o dificultad respiratoria). La lesión hepática grave es el riesgo principal de la sobredosis; puede aparecer de forma retardada.
+**Reacciones adversas:** pueden presentarse reacciones alérgicas (erupción, prurito, descamación, edema facial o dificultad respiratoria). La lesión hepática grave es el riesgo principal de la sobredosis y puede aparecer de forma retardada.
 
 **Control:** en uso prolongado con hepatopatía o factores de riesgo, evaluar función hepática según contexto. Suspender y evaluar ante exantema o signos de hipersensibilidad grave. En pacientes de riesgo que reciben dosis altas/prolongadas, revisar necesidad y dosis diariamente.
 
@@ -124,16 +124,15 @@ ClCr no es intercambiable con VFG/eGFR. Para IV, usar el ajuste de intervalo ind
 
 La sobredosis puede causar lesión hepática grave, inicialmente con pocos síntomas; no esperar a que aparezcan manifestaciones. Derivar de inmediato a urgencias/centro toxicológico ante ingesta superior a la indicada, dosis acumuladas inciertas o sospecha de sobredosis.
 
-**Evaluación:** precisar hora, cantidad, formulación y coingestas; medir paracetamol sérico al menos 4 horas después de una ingesta aguda única con hora conocida. Interpretar con nomograma de Rumack–Matthew solo cuando corresponda (ingesta aguda única y tiempo conocido). Solicitar AST/ALT, INR, creatinina, glucosa y electrolitos según evaluación clínica.
+**Evaluación:** precisar hora, cantidad, formulación y coingestas; medir paracetamol sérico al menos 4 horas después de una ingesta aguda única con hora conocida. Interpretar con nomograma de Rumack–Matthew solo cuando corresponda (ingesta aguda única y tiempo conocido). Solicitar aspartato aminotransferasa/alanina aminotransferasa (AST/ALT), razón internacional normalizada (INR), creatinina, glucosa y electrolitos según evaluación clínica.
 
-**Tratamiento:** N-acetilcisteína (NAC) es el antídoto y debe iniciarse precozmente cuando esté indicada. Si el tiempo es desconocido, la consulta es tardía o no se dispone oportunamente de concentración interpretable y existe riesgo clínico, no retrasar la evaluación ni el inicio de NAC por esperar síntomas o resultados. La pauta y duración deben seguir protocolo toxicológico; no usar el nomograma en ingestas repetidas supraterapéuticas.
+**Tratamiento:** la N-acetilcisteína (NAC) es el antídoto y debe iniciarse precozmente cuando esté indicada. Si el tiempo es desconocido, la consulta es tardía o no se dispone oportunamente de concentración interpretable y existe riesgo clínico, no retrasar la evaluación ni el inicio de NAC por esperar síntomas o resultados. La pauta y duración deben seguir protocolo toxicológico; no usar el nomograma en ingestas repetidas supraterapéuticas.
 
 </details>
 
 <details>
 <summary>7. Fuentes</summary>
 
-<p><strong>Fuentes:</strong></p>
 <ul>
 <li>ISP Chile, folleto profesional Panadol Adultos 500 mg (referencia histórica).</li>
 <li><a href="https://www.medicines.org.uk/emc/product/100803/smpc" target="_blank" rel="noreferrer">SmPC, paracetamol IV 10 mg/ml (actualización 2025; dosis por peso, intervalos y advertencias)</a>.</li>
