@@ -59,7 +59,7 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 4. **Listado:** nombre del medicamento, etiquetas de categoría a su derecha, vía de administración en el extremo derecho y etiquetas de función debajo; todas son controles seleccionables para filtrar.
 5. **Cabecera de ficha:** nombre, vía a la derecha y etiquetas seleccionables de categoría seguidas por funciones en la misma línea flexible; sin rótulo “Ficha farmacológica”.
 7. **Alerta contextual:** mensaje breve, solo cuando aplica. El detalle y la conducta se desarrollan en Generalidades.
-8. **Módulos clínicos:** seis acordeones: “1. Uso clínico”, “2. Dosis y administración”, “3. Poblaciones especiales y contraindicaciones”, “4. Seguridad y monitorización”, “5. Interacciones” y “6. Sobredosis y toxicidad”.
+8. **Módulos clínicos:** siete acordeones: “1. Uso clínico”, “2. Dosis y administración”, “3. Poblaciones especiales y contraindicaciones”, “4. Seguridad y monitorización”, “5. Interacciones”, “6. Sobredosis y toxicidad” y “7. Fuentes”. Las referencias bibliográficas se despliegan en el módulo 7, no al pie de la ficha.
 9. **Uso clínico y contraindicaciones:** clase, indicaciones, contraindicaciones y advertencias diferenciadas; farmacocinética solo cuando cambie la conducta clínica.
 10. **Ajustes y poblaciones especiales:** cada condición muestra estado, explicación breve del motivo clínico y una caja de leyenda diferenciada visualmente. Verde: uso aceptable según indicación; amarillo: precaución; rojo: contraindicado; gris: evidencia insuficiente/no establecida.
 11. **Seguridad y monitorización:** reacciones adversas frecuentes y graves, señales de alarma, controles y conducta; evitar controles rutinarios innecesarios.
@@ -485,3 +485,15 @@ Criterios:
 - Validación técnica: ajuste CSS localizado; pendiente comprobación visual responsive en navegador.
 - Render: Static Site con auto deploy; sin cambios de variables de entorno, dependencias ni comandos build/start.
 - Estado: [PENDIENTE: validar visualmente el espaciado del buscador y acordar la jerarquía visual del módulo 2 antes de modificar las fichas].
+
+
+- Instrucción actual: fijar checkpoint y aplicar la jerarquía aprobada para «2. Dosis y administración»: renombrar columnas, normalizar intervalos, incorporar duración, retirar el bloque de preparación/cálculo y trasladar referencias al módulo 7.
+- Checkpoint creado desde `main` antes de los cambios: `checkpoint/before-dose-hierarchy-sources-2026-12-15`.
+- Archivos modificados: `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
+- Posología paracetamol: tablas oral e IV usan «Dosis», «Intervalo (h)», «Máximo (24 h)» y «Duración»; ajustes renales muestran intervalo numérico en horas. Se retiró la nota de cálculo mg→mL del módulo. Las instrucciones IV específicas permanecen junto a su pauta.
+- Posología clopidogrel: tabla por escenario distingue dosis de carga y dosis de mantenimiento, intervalo (h) y duración vinculada a la tabla de duración DAPT para evitar duplicaciones.
+- Jerarquía: pauta principal por vía/escenario; duración junto a la pauta y detalle DAPT cuando aplica; ajustes del paciente en subsección independiente; instrucciones de administración junto a la vía correspondiente. No se crea un bloque genérico de preparación/cálculo.
+- Fuentes: referencias bibliográficas retiradas del pie de ficha y colocadas en un acordeón «7. Fuentes» en ambas fichas.
+- Validación técnica: comprobación estática de encabezados, valores de intervalo sin «cada», presencia de duración y existencia de módulo 7; pendiente prueba visual responsive y revisión clínica independiente de las duraciones añadidas/expresadas.
+- Render: Static Site con auto deploy; sin cambios de variables de entorno, dependencias ni comandos build/start.
+- Estado: [PENDIENTE: validar legibilidad de tablas y acordeón de fuentes en móvil/escritorio; revisión clínica independiente y cotejo de pautas/duraciones con fichas profesionales vigentes].
