@@ -442,3 +442,14 @@ Criterios:
 - Validación estática: reglas CSS para encabezados de tablas añadidas tanto en tema claro como oscuro. Pendiente comprobar visualmente en móvil/escritorio y en ambos temas.
 - Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
 - Estado: [PENDIENTE: prueba humana del color y contraste de encabezados de tablas en móvil/escritorio y temas claro/oscuro; revisión clínica independiente y cotejo de fichas vigentes continúan pendientes].
+
+
+- Instrucción actual: fijar checkpoint; depurar «2. Dosis y administración» para conservar solo datos necesarios para calcular dosis; evaluar unificación de tablas y proponer esquema visual sin implementar cambios de interfaz.
+- Checkpoint creado desde `main` antes de los cambios: `checkpoint/before-dose-section-consolidation-2026-12-15`.
+- Archivos modificados: `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
+- Paracetamol: se eliminó del módulo 2 la referencia explícita a la concentración IV y el cálculo de volumen dependiente de esa concentración; se mantuvo dosis por peso, intervalo, máximos y ajustes. En adultos, la tabla identifica población en vez de presentación. La vía rectal dejó de mostrar una fila de presentación/concentración y conserva la advertencia de que no hay pauta universal y no debe extrapolarse la dosis oral.
+- Clopidogrel: se retiró la presentación/concentración del encabezado de la sección de dosis; se mantienen dosis de carga, mantenimiento, duración y situaciones especiales.
+- Evaluación de tablas: conviene unificar tablas que comparten columnas y lógica posológica, pero no forzar una tabla única entre vías o escenarios clínicos con variables incompatibles. Propuesta visual pendiente de aprobación en conversación: tabla compacta con primera columna «Población / escenario», columnas numéricas «Dosis», «Intervalo» y «Máximo en 24 h» cuando apliquen; para clopidogrel, «Escenario», «Carga» y «Mantenimiento»; para ajustes, tablas pequeñas por parámetro (p. ej., ClCr → dosis → intervalo). Evitar celdas combinadas, repetir unidades en encabezados y separar subgrupos con subtítulos, no con tablas redundantes.
+- Validación: cambios de contenido aplicados; falta revisar visualmente tablas en móvil/escritorio y cotejar clínicamente cada pauta con la ficha profesional vigente del producto. No se modificó CSS, HTML ni JavaScript y no se implementó la propuesta de unificación visual.
+- Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
+- Estado: [PENDIENTE: aprobar el esquema de tablas antes de unificar estructura; prueba humana de lectura responsive; revisión clínica independiente y cotejo de dosis con fichas profesionales vigentes].
