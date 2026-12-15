@@ -14,37 +14,13 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 
 **Indicaciones:** prevención de eventos aterotrombóticos en infarto de miocardio o ACV isquémico recientes y enfermedad arterial periférica establecida; también en síndrome coronario agudo, según estrategia de manejo y en combinación con AAS cuando corresponda.
 
+**Presentaciones por vía:**
+- **Oral:** comprimidos recubiertos de 75 mg. Las cargas de 300 o 600 mg se componen habitualmente de varios comprimidos de 75 mg; confirmar producto, concentración, ranurado y disponibilidad en registro ISP.
+- **Parenteral:** no hay presentación parenteral de uso habitual para clopidogrel.
+
 **Eliminación:** metabolismo hepático; metabolitos por orina y heces.
 
 **Advertencia:** riesgo hemorrágico. No suspender sin indicación médica, especialmente tras SCA o implante de stent.
-
-</details>
-
-<details>
-<summary>2. Dosis y administración</summary>
-
-**Presentaciones por vía:**
-- **Oral:** comprimidos recubiertos de 75 mg (mantenimiento). La dosis de carga de 300 o 600 mg suele alcanzarse con varios comprimidos de 75 mg; no asumir que existe una tableta de 300 mg comercializada localmente. Confirmar concentración, ranurado y disponibilidad en el registro ISP del producto. No hay una presentación parenteral de uso habitual en esta ficha.
-
-**Mantenimiento habitual:** 75 mg VO cada 24 h. En prevención secundaria (infarto o ACV isquémico previo, enfermedad arterial periférica), iniciar sin dosis de carga; la duración depende de la indicación y del balance isquémico/hemorrágico.
-
-**Duración de la doble antiagregación (AAS + P2Y₁₂):**
-- **SCA:** estrategia por defecto ≥12 meses si no existe alto riesgo hemorrágico. No significa que clopidogrel sea siempre el P2Y₁₂ preferido; en SCA con PCI se prefieren ticagrelor o prasugrel si son apropiados.
-- **PCI por enfermedad coronaria crónica (no SCA):** referencia habitual de 6 meses de DAPT; puede acortarse o prolongarse según riesgo hemorrágico/isquémico, tipo de stent y evolución.
-- **Alto riesgo hemorrágico, anticoagulación oral concomitante o complicaciones:** individualizar duración y estrategia con cardiología; no aplicar automáticamente los plazos anteriores.
-- **Monoterapia:** puede mantenerse a largo plazo según indicación vascular; no existe una duración única para todas las indicaciones. Reevaluar periódicamente necesidad y riesgo.
-
-**Síndrome coronario agudo (SCA):**
-- **Manejo médico sin fibrinólisis ni PCI:** carga de 300 mg; luego dosis de mantenimiento habitual.
-- **PCI (angioplastia):** carga de 600 mg; luego dosis de mantenimiento habitual.
-- **STEMI con fibrinólisis, edad ≤75 años:** carga de 300 mg; luego dosis de mantenimiento habitual.
-- **STEMI con fibrinólisis, edad >75 años:** iniciar directamente con la dosis de mantenimiento habitual, sin carga.
-
-**Procedimiento quirúrgico:** no suspender por cuenta propia, especialmente tras SCA o implante de stent. Si una intervención electiva exige interrupción, coordinar con cardiología, cirujano y anestesia: habitualmente suspender 5 días (algunas guías/fichas: 5–7 días) antes, solo si el riesgo hemorrágico lo justifica. Reiniciar cuando la hemostasia sea adecuada y el equipo lo indique; el momento depende del procedimiento y del riesgo trombótico.
-
-**Farmacogenética CYP2C19 (si el resultado está disponible):** en SCA y/o PCI, evitar clopidogrel en metabolizadores intermedios o pobres; preferir prasugrel o ticagrelor si no hay contraindicación. No aumentar empíricamente la dosis de clopidogrel para compensar el genotipo. En indicaciones cardiovasculares no SCA/no PCI, la evidencia es menos concluyente para metabolizadores intermedios; interpretar según indicación y guía. CPIC orienta cómo actuar ante un genotipo conocido; no establece por sí sola que deba solicitarse genotipado universal.
-
-**Ajuste renal:** no requiere ajuste de dosis establecido.
 
 </details>
 
