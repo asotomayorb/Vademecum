@@ -509,3 +509,14 @@ Criterios:
 - Validación técnica: cambios estructurales aplicados; pendiente prueba visual de tablas/listas en móvil y escritorio y revisión clínica independiente de las duraciones y pautas.
 - Render: Static Site con auto deploy; sin cambios de variables de entorno, dependencias ni comandos build/start.
 - Estado: [PENDIENTE: prueba humana de legibilidad responsive y revisión clínica independiente/cotejo de pautas con fichas profesionales vigentes].
+
+- Instrucción actual: fijar checkpoint antes de depurar atribuciones bibliográficas dentro de las fichas, normalizar siglas clínicas/farmacológicas y revisar «2. Dosis y administración», incluidas las celdas de duración y la redundancia de vía.
+- Checkpoint creado desde `main` antes de los cambios: `checkpoint/before-dose-abbreviation-source-cleanup-2026-12-15`.
+- Archivos modificados: `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
+- Atribuciones y fuentes: retiradas del texto clínico las menciones a ISP, guías, folletos o fichas específicas cuando solo identificaban el origen de la información; las referencias permanecen en «7. Fuentes». Se eliminó el rótulo interior «Fuentes:» redundante con el encabezado del módulo.
+- Siglas: normalizadas en español y desarrolladas en su primera aparición, entre ellas IM, ACV, EAP, SCA, ICP, AAS, ClCr, VFG, INR, AST/ALT, NAC, PTT, AINE, ISRS, IRSN y CPIC. Se conserva CYP2C19 como nomenclatura oficial del gen/isoenzima.
+- Paracetamol, módulo 2: renombrado el ajuste renal como «Función renal (vía oral)»; se explicitó ClCr en su primera aparición, se aclaró el intervalo oral común y se retiraron atribuciones a una ficha concreta. Se mantuvieron separadas las pautas oral, intravenosa y rectal.
+- Clopidogrel, módulo 2: eliminada la subsección redundante «Vía oral» porque es la única vía disponible; los encabezados ahora distinguen indicación, duración y ajustes. Se reemplazaron guiones por «No indicada», «No administrar carga» o «Individualizar» cuando correspondía; monoterapia expresa «A largo plazo». Se uniformó PCI como intervención coronaria percutánea (ICP).
+- Validación estática: comprobados ambos módulos 2, ausencia de guiones en celdas posológicas, eliminación de rótulos duplicados de fuentes y ausencia de atribuciones bibliográficas dentro del texto clínico, salvo el listado del módulo 7. No se realizó validación clínica independiente ni prueba humana en navegador.
+- Render: Static Site con auto deploy; no requiere cambios de variables de entorno, dependencias ni comandos build/start.
+- Estado: [PENDIENTE: cotejo clínico independiente de dosis, intervalos, máximos, duración y ajustes; prueba humana de legibilidad responsive; verificar fichas profesionales vigentes de los productos concretos].
