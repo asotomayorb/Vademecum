@@ -10,7 +10,7 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <details>
 <summary>1. Uso clínico y contraindicaciones</summary>
 
-**Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de CYP2C19, y las variantes de pérdida de función pueden reducir su efecto; en SCA/PCI, valorar una alternativa P2Y₁₂ según guía.
+**Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de CYP2C19. En SCA con PCI, ticagrelor o prasugrel se prefieren sobre clopidogrel cuando no están contraindicados; clopidogrel se utiliza cuando aquellos no son adecuados, no están disponibles o según estrategia clínica (incluida fibrinólisis). Si se conoce un fenotipo CYP2C19 intermedio o pobre, consultar la recomendación farmacogenética del módulo 2.
 
 **Indicaciones:** prevención de eventos aterotrombóticos en infarto de miocardio o ACV isquémico recientes y enfermedad arterial periférica establecida; también en síndrome coronario agudo, según estrategia de manejo y en combinación con AAS cuando corresponda.
 
@@ -25,7 +25,13 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <details>
 <summary>2. Dosis y administración</summary>
 
-**Mantenimiento habitual:** 75 mg VO cada 24 h. En prevención secundaria (cardiopatía isquémica estable, infarto o ACV previo, enfermedad arterial periférica), iniciar sin dosis de carga.
+**Mantenimiento habitual:** 75 mg VO cada 24 h. En prevención secundaria (infarto o ACV isquémico previo, enfermedad arterial periférica), iniciar sin dosis de carga; la duración depende de la indicación y del balance isquémico/hemorrágico.
+
+**Duración de la doble antiagregación (AAS + P2Y₁₂):**
+- **SCA:** estrategia por defecto ≥12 meses si no existe alto riesgo hemorrágico. No significa que clopidogrel sea siempre el P2Y₁₂ preferido; en SCA con PCI se prefieren ticagrelor o prasugrel si son apropiados.
+- **PCI por enfermedad coronaria crónica (no SCA):** referencia habitual de 6 meses de DAPT; puede acortarse o prolongarse según riesgo hemorrágico/isquémico, tipo de stent y evolución.
+- **Alto riesgo hemorrágico, anticoagulación oral concomitante o complicaciones:** individualizar duración y estrategia con cardiología; no aplicar automáticamente los plazos anteriores.
+- **Monoterapia:** puede mantenerse a largo plazo según indicación vascular; no existe una duración única para todas las indicaciones. Reevaluar periódicamente necesidad y riesgo.
 
 **Síndrome coronario agudo (SCA):**
 - **Manejo médico sin fibrinólisis ni PCI:** carga de 300 mg; luego dosis de mantenimiento habitual.
@@ -33,7 +39,9 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 - **STEMI con fibrinólisis, edad ≤75 años:** carga de 300 mg; luego dosis de mantenimiento habitual.
 - **STEMI con fibrinólisis, edad >75 años:** iniciar directamente con la dosis de mantenimiento habitual, sin carga.
 
-**Procedimiento quirúrgico:** no suspender por cuenta propia, especialmente tras SCA o implante de stent. Si una intervención electiva con riesgo hemorrágico importante exige interrupción, coordinar previamente con cardiología/equipo tratante; el folleto ISP consultado indica suspender 5–7 días antes. Reiniciar tan pronto como se consiga hemostasia adecuada, según riesgo trombótico y procedimiento.
+**Procedimiento quirúrgico:** no suspender por cuenta propia, especialmente tras SCA o implante de stent. Si una intervención electiva exige interrupción, coordinar con cardiología, cirujano y anestesia: habitualmente suspender 5 días (algunas guías/fichas: 5–7 días) antes, solo si el riesgo hemorrágico lo justifica. Reiniciar cuando la hemostasia sea adecuada y el equipo lo indique; el momento depende del procedimiento y del riesgo trombótico.
+
+**Farmacogenética CYP2C19 (si el resultado está disponible):** en SCA y/o PCI, evitar clopidogrel en metabolizadores intermedios o pobres; preferir prasugrel o ticagrelor si no hay contraindicación. No aumentar empíricamente la dosis de clopidogrel para compensar el genotipo. En indicaciones cardiovasculares no SCA/no PCI, la evidencia es menos concluyente para metabolizadores intermedios; interpretar según indicación y guía. CPIC orienta cómo actuar ante un genotipo conocido; no establece por sí sola que deba solicitarse genotipado universal.
 
 **Ajuste renal:** no requiere ajuste de dosis establecido.
 
@@ -57,7 +65,7 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 
 **Reacciones adversas comunes descritas en el folleto ISP consultado:** dispepsia, dolor abdominal y diarrea. Infrecuentes: cefalea, mareos, náuseas, rash y prurito.
 
-**Sangrado:** vigilar melena, hematemesis, hematuria, epistaxis persistente, hematomas extensos o sangrado que no cede; puede ser grave o fatal.
+**Sangrado:** vigilar melena, hematemesis, hematuria, epistaxis persistente, hematomas extensos o sangrado que no cede. Hemorragia activa importante, síntomas neurológicos súbitos, síncope o inestabilidad hemodinámica requieren evaluación urgente. No suspender automáticamente ante hematomas menores; valorar gravedad, causa y riesgo de trombosis del stent.
 
 **PTT (muy rara, potencialmente mortal):** sospechar ante trombocitopenia/anemia hemolítica, púrpura, palidez o ictericia, fiebre, síntomas neurológicos o deterioro renal. Requiere evaluación y tratamiento urgente.
 
