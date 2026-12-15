@@ -29,32 +29,30 @@ Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg.
 <details>
 <summary>2. Dosis y administración</summary>
 
-### Dosis según indicación
+### I. Dosis según indicación
 
-| Escenario clínico | Dosis de carga |
+| Escenario clínico | Carga (mg) | Mantenimiento (mg) | Intervalo de mantenimiento (h) |
+|---|---:|---:|---:|
+| Prevención secundaria estable (IM/ACV isquémico previo o EAP) | - | 75 | 24 |
+| SCA: manejo médico, sin fibrinólisis ni intervención coronaria percutánea (ICP) | 300 | 75 | 24 |
+| SCA: ICP | 600 | 75 | 24 |
+| Infarto agudo de miocardio con elevación del segmento ST (IAMCEST) tratado con fibrinólisis, edad ≤75 años | 300 | 75 | 24 |
+| IAMCEST tratado con fibrinólisis, edad >75 años | - | 75 | 24 |
+
+### II. Duración de doble antiagregación plaquetaria (AAS + inhibidor P2Y₁₂)
+
+| Contexto | Duración |
 |---|---:|
-| Prevención secundaria estable (IM/ACV isquémico previo o EAP) | No indicada |
-| SCA: manejo médico, sin fibrinólisis ni intervención coronaria percutánea (ICP) | 300 mg |
-| SCA: ICP | 600 mg |
-| Infarto agudo de miocardio con elevación del segmento ST (IAMCEST) tratado con fibrinólisis, edad ≤75 años | 300 mg |
-| IAMCEST tratado con fibrinólisis, edad >75 años | No administrar carga |
-
-**Mantenimiento:** 75 mg por vía oral cada 24 h. Confirmar la indicación y la estrategia antitrombótica antes de administrar.
-
-### Duración de doble antiagregación plaquetaria (AAS + inhibidor P2Y₁₂)
-
-| Contexto | Duración (meses) |
-|---|---:|
-| SCA | 12* |
-| ICP por enfermedad coronaria crónica (no SCA) | 6 |
+| SCA | 12 meses* |
+| ICP por enfermedad coronaria crónica (no SCA) | 6 meses |
 | Alto riesgo hemorrágico, anticoagulación concomitante o complicaciones | Individualizar |
-| Monoterapia con clopidogrel | A largo plazo |
+| Monoterapia con clopidogrel | Continuada mientras persista la indicación |
 
-* En SCA, 12 meses es la duración de referencia si no existe alto riesgo hemorrágico. Individualizar según riesgo isquémico y hemorrágico y estrategia clínica. En alto riesgo hemorrágico, definir duración con cardiología. La monoterapia se mantiene a largo plazo mientras persista la indicación vascular y el balance beneficio-riesgo sea favorable.
+* En SCA, 12 meses es la duración de referencia si no existe alto riesgo hemorrágico. Individualizar según riesgo isquémico y hemorrágico y estrategia clínica. En alto riesgo hemorrágico, definir duración con cardiología.
 
-En SCA con ICP se prefieren ticagrelor o prasugrel cuando sean apropiados; clopidogrel se utiliza cuando aquellos no son adecuados, no están disponibles o la estrategia clínica lo indica.
+En monoterapia, mantener clopidogrel mientras persista la indicación vascular y el balance beneficio-riesgo sea favorable. En SCA con ICP se prefieren ticagrelor o prasugrel cuando sean apropiados; clopidogrel se utiliza cuando aquellos no son adecuados, no están disponibles o la estrategia clínica lo indica.
 
-### Ajustes y situaciones especiales
+### III. Ajustes y situaciones especiales
 
 **A. Función renal:** no requiere ajuste de dosis establecido.
 
