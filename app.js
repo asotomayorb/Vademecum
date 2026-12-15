@@ -127,18 +127,21 @@ function syncTagStates(){
 function applyTagFilter(tag,type,drug=null){
  if(type==="category"){
   state.category=state.category===tag?"":tag;$("#categoryFilter").value=state.category;
+  if(!state.category){state.fn="";$("#functionFilter").value="";}
   refreshFunctionFilter();
  }else{
   // La función siempre lleva consigo una categoría superior. Si el fármaco
   // tiene varias, conservar la ya seleccionada cuando sea compatible;
   // de lo contrario elegir la primera categoría asociada a esa ficha.
-  const parentCategories=(drug?.categorias||[]);
-  const parent=parentCategories.includes(state.category)?state.category:parentCategories[0];
-  if(parent){
-   state.category=parent;$("#categoryFilter").value=parent;
-   refreshFunctionFilter();
+  const deselecting=state.fn===tag;
+  if(deselecting){state.fn="";$("#functionFilter").value="";}
+  else{
+   const matchingDrug=drug||state.drugs.find(d=>d.funciones.includes(tag));
+   const parentCategories=matchingDrug?.categorias||[];
+   const parent=parentCategories.includes(state.category)?state.category:parentCategories[0];
+   if(parent){state.category=parent;$("#categoryFilter").value=parent;refreshFunctionFilter();}
+   state.fn=tag;$("#functionFilter").value=tag;
   }
-  state.fn=state.fn===tag?"":tag;$("#functionFilter").value=state.fn;
  }
  render();syncTagStates();
 }
@@ -146,25 +149,24 @@ function refreshFunctionFilter(){
  const select=$("#functionFilter");
  const previous=state.fn;select.replaceChildren();
  const placeholder=document.createElement("option");placeholder.value="";
- placeholder.textContent=state.category?"Todas las funciones":"Selecciona una categoría primero";
- select.append(placeholder);
+ placeholder.textContent=state.category?"Todas las funciones":"Todas";
+ select.append(placeholder);select.disabled=false;
  const groupCode=categoryGroupMap[state.category];
  const transversalFunctions=transversalCategoryFunctions[state.category];
- if(!groupCode&&!transversalFunctions){state.fn="";select.disabled=true;return;}
- select.disabled=false;
- const baseFunctions=functionTaxonomy.filter(([value, ,code])=>
-  transversalFunctions?transversalFunctions.includes(value):code===groupCode
- );
- // Una ficha puede pertenecer a varias categorías ATC; incorporar sus funciones cruzadas.
- const linkedTags=state.drugs.filter(d=>d.categorias.includes(state.category)).flatMap(d=>d.funciones);
- const allowedTags=new Set([...baseFunctions.map(([value])=>value),...linkedTags]);
- // Mostrar directamente las funciones subordinadas: la categoría ya está
- // indicada en el filtro superior y no debe repetirse como encabezado.
- functionTaxonomy.filter(([value])=>allowedTags.has(value)).forEach(([value,label])=>{
-  const option=document.createElement("option");option.value=value;option.textContent=label;
-  option.disabled=!state.drugs.some(d=>d.categorias.includes(state.category)&&d.funciones.includes(value));
-  select.append(option);
- });
+ let allowedTags;
+ if(!state.category) allowedTags=new Set(functionTaxonomy.map(([value])=>value));
+ else{
+  const base=functionTaxonomy.filter(([value,,code])=>transversalFunctions?transversalFunctions.includes(value):code===groupCode);
+  const linked=state.drugs.filter(d=>d.categorias.includes(state.category)).flatMap(d=>d.funciones);
+  allowedTags=new Set([...base.map(([value])=>value),...linked]);
+ }
+ functionTaxonomy.filter(([value])=>allowedTags.has(value))
+  .sort((a,b)=>a[1].localeCompare(b[1],"es",{sensitivity:"base"}))
+  .forEach(([value,label])=>{
+   const option=document.createElement("option");option.value=value;option.textContent=label;
+   option.disabled=!!state.category&&!state.drugs.some(d=>d.categorias.includes(state.category)&&d.funciones.includes(value));
+   select.append(option);
+  });
  if(previous&&[...select.options].some(o=>o.value===previous&&!o.disabled)){state.fn=previous;select.value=previous;}
  else{state.fn="";select.value="";}
  syncCustomDropdowns();
@@ -228,7 +230,11 @@ $("#searchReset").onclick=()=>{
  render();$("#searchInput").focus();
 };
 $("#categoryFilter").onchange=e=>{state.category=e.target.value;refreshFunctionFilter();render();syncCustomDropdowns();};
-$("#functionFilter").onchange=e=>{state.fn=e.target.value;render();syncCustomDropdowns();};
+$("#functionFilter").onchange=e=>{
+ state.fn=e.target.value;
+ if(state.fn){const d=state.drugs.find(x=>x.funciones.includes(state.fn));const parent=d?.categorias?.[0]||"";if(parent){state.category=parent;$("#categoryFilter").value=parent;}}
+ refreshFunctionFilter();$("#functionFilter").value=state.fn;render();syncCustomDropdowns();
+};
 
 function closeCustomDropdowns(except=null){
  document.querySelectorAll(".custom-select.open").forEach(menu=>{
