@@ -195,3 +195,19 @@ footer{display:flex;justify-content:space-between;gap:14px;padding:30px 0;margin
 .drug-content details > table { width:calc(100% - 20px); margin-left:10px; margin-right:10px; }
 .drug-content details > ul, .drug-content details > ol { padding-left:28px; }
 .drug-content details > .population-item, .drug-content details > .status-legend { padding-left:12px; padding-right:12px; }
+
+
+/* Tablas clínicas: encabezado suave para separar títulos del contenido */
+.drug-content table thead th,
+.drug-content table tr:first-child th {
+  background: #e8f2f0;
+  color: #244b49;
+  font-weight: 700;
+  border-bottom: 1px solid #cbded9;
+}
+[data-theme=dark] .drug-content table thead th,
+[data-theme=dark] .drug-content table tr:first-child th {
+  background: #263f43;
+  color: #e0f0ec;
+  border-bottom-color: #456267;
+}
