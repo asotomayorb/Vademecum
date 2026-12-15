@@ -365,12 +365,14 @@
   "doseSourceFormat": {
     "purpose": "Contrato de lectura para el módulo 2. Cada pauta se presenta por población, vía y formulación; separar dosis por toma, intervalo, máximo acumulado en 24 h, ajustes y condiciones. No inferir datos ausentes.",
     "fields": [
-      "population",
+      "clinicalScenarioOrPopulation",
       "route",
       "formulation",
       "strength",
+      "loadingDose",
       "dosePerAdministration",
-      "interval",
+      "maintenanceDose",
+      "intervalHours",
       "maxPer24h",
       "duration",
       "administration",
@@ -379,12 +381,17 @@
       "source"
     ],
     "rules": [
-      "Una pauta por combinación de población y vía.",
+      "Una fila por combinación clínicamente diferenciada de indicación, población, peso, vía y formulación; no repetir filas si la pauta es idéntica.",
+      "Mantener unidades en los encabezados cuando sean comunes; separar carga, mantenimiento y dosis por administración.",
+      "Cuando una pauta comparta mantenimiento e intervalo, repetirlos en cada fila si eso permite que cada escenario sea interpretable y calculable de forma autónoma.",
+      "Separar tablas cuando cambien las variables o la lógica de cálculo; no forzar una tabla única entre vías o escenarios incompatibles.",
+      "Mostrar intervalo numérico y máximo acumulado por periodo explícito (por ejemplo, 24 h) cuando estén definidos.",
       "Concentración obligatoria para convertir mg a mL o unidades.",
       "Distinguir ClCr de eGFR/VFG.",
       "Sumar dosis de todas las vías y productos en 24 h.",
       "No reutilizar umbrales o máximos de otra formulación o ficha técnica.",
-      "Las pautas draft no pueden alimentar un cálculo para pacientes."
+      "Las pautas draft no pueden alimentar un cálculo para pacientes.",
+      "Usar '-' solo cuando el dato no aplica; usar 'Individualizar' cuando sí aplica pero depende de la situación clínica."
     ]
   },
   "dosePresentationHierarchy": {
@@ -399,5 +406,30 @@
     "presentationCatalogSource": "farmacos/<drug>.md section 1; exact ISP registration/product leaflet required",
     "rendering": "Render section 2 grouped by route first, then age/weight/indication within route. Put renal/hepatic and other adjustments after base route-specific doses.",
     "calculationGuard": "Never calculate from presentation name alone; exact strength and validated rule are mandatory."
+  },
+  "calculationTableDesign": {
+    "purpose": "Estructura canónica de la sección 2 para facilitar lectura tabular, extracción de datos y cálculo rápido futuro, sin activar cálculo clínico.",
+    "principles": [
+      "Priorizar campos numéricos y unidades explícitas sobre prosa narrativa.",
+      "Identificar primero la variable que diferencia la pauta: indicación, población/edad, peso, vía o formulación.",
+      "Separar dosis de carga, dosis por administración y mantenimiento; no inferir que son equivalentes.",
+      "Incluir intervalo, máximo por periodo y duración en columnas cuando existan valores comparables.",
+      "Repetir valores comunes en filas si evita depender de notas externas para reconstruir una pauta.",
+      "Mantener ajustes renales/hepáticos y condiciones de exclusión como reglas separadas, vinculadas a la pauta base.",
+      "No mostrar una columna o encabezado de vía si solo existe una vía y no aporta diferenciación.",
+      "Usar '-' exclusivamente para datos no aplicables; usar 'Individualizar' o una condición explícita para variables clínicamente aplicables sin valor fijo.",
+      "Si una observación afecta una sola fila, marcarla con * y colocar su nota inmediatamente después de la tabla; si afecta a todas o a la mayoría, omitir los asteriscos y agrupar la observación después de la tabla.",
+      "Conservar fuente, versión y estado de validación asociados a cada regla para permitir trazabilidad del cálculo."
+    ],
+    "preferredColumnOrder": [
+      "Escenario / población",
+      "Vía / formulación (solo si diferencia)",
+      "Carga",
+      "Dosis por administración",
+      "Mantenimiento",
+      "Intervalo",
+      "Máximo por periodo",
+      "Duración"
+    ]
   }
 }
