@@ -29,7 +29,7 @@ Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg. [Registro ISP
 <details>
 <summary>2. Dosis y administración</summary>
 
-### I. Vía oral · comprimidos recubiertos 75 mg
+### I. Vía oral
 
 **A. Prevención secundaria estable (IM/ACV isquémico previo o enfermedad arterial periférica)**
 
