@@ -10,7 +10,7 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <details>
 <summary>1. Uso clínico</summary>
 
-**Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de la isoenzima CYP2C19 del citocromo P450. En síndrome coronario agudo (SCA) con intervención coronaria percutánea (ICP), ticagrelor o prasugrel se prefieren sobre clopidogrel cuando no están contraindicados; clopidogrel se utiliza cuando aquellos no son adecuados, no están disponibles o según estrategia clínica (incluida fibrinólisis).
+**Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de la isoenzima 2C19 del citocromo P450 (CYP2C19). En síndrome coronario agudo (SCA) con intervención coronaria percutánea (ICP), ticagrelor o prasugrel se prefieren sobre clopidogrel cuando no están contraindicados; clopidogrel se utiliza cuando aquellos no son adecuados, no están disponibles o según estrategia clínica (incluida fibrinólisis).
 
 **Indicaciones:** prevención de eventos aterotrombóticos tras infarto de miocardio (IM) o accidente cerebrovascular (ACV) isquémico y en enfermedad arterial periférica (EAP); también en síndrome coronario agudo (SCA), según estrategia de manejo y en combinación con ácido acetilsalicílico (AAS) cuando corresponda.
 
@@ -41,7 +41,7 @@ Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg.
 
 **Mantenimiento:** 75 mg por vía oral cada 24 h. Confirmar la indicación y la estrategia antitrombótica antes de administrar.
 
-### II. Duración de doble antiagregación plaquetaria (AAS + inhibidor P2Y₁₂)
+### Duración de doble antiagregación plaquetaria (AAS + inhibidor P2Y₁₂)
 
 | Contexto | Duración (meses) |
 |---|---:|
@@ -54,7 +54,7 @@ Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg.
 
 En SCA con ICP se prefieren ticagrelor o prasugrel cuando sean apropiados; clopidogrel se utiliza cuando aquellos no son adecuados, no están disponibles o la estrategia clínica lo indica.
 
-### III. Ajustes y situaciones especiales
+### Ajustes y situaciones especiales
 
 **A. Función renal:** no requiere ajuste de dosis establecido.
 
