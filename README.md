@@ -170,6 +170,11 @@ Criterios:
 
 ## Bitácora
 
+- Continuación solicitada: fijar checkpoint y avanzar desde la auditoría de fichas hacia el refinamiento clínico de posología y conducta.
+- Checkpoint creado desde `main`: `checkpoint/before-dose-clinical-evidence-pass-2026-12-14`.
+- Estado de partida: estructura de seis módulos aplicada a paracetamol y clopidogrel; quedan por desarrollar pautas dependientes de vía/peso y decisiones clínicas específicas.
+
+
 - Instrucción actual: auditar la estructura de las fichas para priorizar utilidad clínica rápida, modificar títulos y retirar redundancias sin introducir pautas clínicas no verificadas.
 - Checkpoint creado desde `main`: `checkpoint/before-clinical-record-structure-review-2026-12-14`.
 - Archivos modificados: `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
