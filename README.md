@@ -53,12 +53,11 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 
 ## Estructura vigente de la interfaz
 
-1. **Barra superior:** identidad Vademécum, referencia Chile–LATAM y control de tema.
-2. **Título principal:** solo “Medicamentos”.
-3. **Búsqueda y filtros:** buscador, selectores rotulados “Categoría” y “Función”, ambos con opción inicial “Todas”; sin filtro farmacogenético.
-4. **Encabezado de resultados:** título “Fármacos” y contador; sin rótulo “Biblioteca”.
-5. **Listado:** nombre del medicamento, vía alineada a la derecha y etiquetas de categoría seguidas inmediatamente por las de función, en una misma línea flexible; todas son controles seleccionables para filtrar.
-6. **Cabecera de ficha:** nombre, vía a la derecha y etiquetas seleccionables de categoría seguidas por funciones en la misma línea flexible; sin rótulo “Ficha farmacológica”.
+1. **Barra superior:** identidad Vademécum, identificación “CHILE” y control de tema; sin título principal independiente.
+2. **Búsqueda y filtros:** buscador, selectores rotulados “Categoría” y “Función”, ambos con opción inicial “Todas”; sin filtro farmacogenético.
+3. **Encabezado de resultados:** título “Resultados” y contador; sin título principal “Medicamentos”.
+4. **Listado:** nombre del medicamento, etiquetas de categoría a su derecha, vía de administración en el extremo derecho y etiquetas de función debajo; todas son controles seleccionables para filtrar.
+5. **Cabecera de ficha:** nombre, vía a la derecha y etiquetas seleccionables de categoría seguidas por funciones en la misma línea flexible; sin rótulo “Ficha farmacológica”.
 7. **Alerta contextual:** mensaje breve, solo cuando aplica. El detalle y la conducta se desarrollan en Generalidades.
 8. **Módulos clínicos:** seis acordeones: “1. Uso clínico”, “2. Dosis y administración”, “3. Poblaciones especiales y contraindicaciones”, “4. Seguridad y monitorización”, “5. Interacciones” y “6. Sobredosis y toxicidad”.
 9. **Uso clínico y contraindicaciones:** clase, indicaciones, contraindicaciones y advertencias diferenciadas; farmacocinética solo cuando cambie la conducta clínica.
@@ -465,3 +464,14 @@ Criterios:
 - Validación: comprobación estática de presencia de ambas tablas unificadas y ausencia de los encabezados redundantes previos. Pendiente revisión visual responsive y validación clínica independiente de dosis.
 - Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
 - Estado: [PENDIENTE: prueba humana de tablas en móvil/escritorio y temas claro/oscuro; revisión clínica independiente y cotejo de dosis con fichas profesionales vigentes].
+
+
+- Instrucción actual: modificar encabezado, jerarquía visual del listado y concisión de «1. Uso clínico».
+- Archivos modificados: `index.html`, `app.js`, `styles.css`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
+- Encabezado: identificación geográfica reducida a «CHILE»; eliminado el título «Medicamentos» y su espacio; el contenido de búsqueda asciende a continuación de la barra superior.
+- Resultados: el encabezado cambia de «Fármacos» a «Resultados».
+- Tarjetas: etiquetas de categoría ubicadas a la derecha del nombre del medicamento, antes de la vía; las etiquetas de función permanecen debajo.
+- Uso clínico: etiquetas internas reducidas a títulos de una palabra («Clase», «Indicaciones», «Presentaciones», «Advertencia»); retirados los enlaces y referencias bibliográficas del contenido de esta sección. Las fuentes generales al pie de cada ficha se mantienen.
+- Validación técnica: sintaxis de `app.js` comprobada y sustituciones estructurales verificadas. Pendiente comprobación visual responsive y prueba humana en navegador.
+- Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
+- Estado: [PENDIENTE: prueba humana de jerarquía visual y etiquetas en móvil/escritorio; revisión clínica independiente y cotejo de fichas vigentes siguen pendientes].
