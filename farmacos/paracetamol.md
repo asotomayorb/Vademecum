@@ -14,6 +14,11 @@ alertas: []
 
 **Indicaciones:** alivio sintomático del dolor leve a moderado y reducción de la fiebre.
 
+**Presentaciones por vía (confirmar concentración y disponibilidad del producto):**
+- **Oral:** comprimidos (habitualmente 500 mg; algunas presentaciones permiten dosis de 1.000 mg), cápsulas, jarabe/solución o suspensión (p. ej., 120 mg/5 mL), gotas y sobres/granulados. Verificar siempre los mg por comprimido o por cada 5 mL en el envase.
+- **Intravenosa:** solución para infusión (referencia de esta ficha: 10 mg/mL); confirmar concentración y volumen del envase.
+- **Rectal:** supositorios en distintas concentraciones según edad/peso y producto; comprobar mg por supositorio.
+
 **Eliminación:** metabolismo hepático; >90% se elimina por orina como metabolitos y <5% sin modificar.
 
 **Advertencia:** la sobredosis puede causar hepatotoxicidad grave. Considerar el aporte de todas las formulaciones y vías.
@@ -23,37 +28,43 @@ alertas: []
 <details>
 <summary>2. Dosis y administración</summary>
 
-**Presentaciones por vía (referenciales; confirmar disponibilidad y concentración del producto):**
-- **Oral:** comprimidos (incluidas variantes dispersables/masticables cuando estén autorizadas), cápsulas, solución o suspensión oral (jarabe) y gotas; también sobres/granulados para reconstituir. La concentración y el volumen por toma deben verificarse en el envase.
-- **Intravenosa:** solución para infusión, habitualmente 10 mg/ml en la referencia de esta ficha; confirmar concentración, volumen del envase y compatibilidad.
-- **Rectal:** supositorios, disponibles en distintas concentraciones según edad/peso y producto.
+**Pautas de referencia — liberación inmediata.** Confirmar producto, concentración, edad, peso, factores de riesgo y dosis acumulada antes de aplicar. Los máximos son acumulativos entre todas las vías.
 
-Las dosis se detallan por vía y peso a continuación. No se asigna una dosis independiente a cada forma farmacéutica porque la concentración, liberación y ficha técnica pueden variar entre productos.
+**Adulto · oral**
+- Dosis: 500–1.000 mg por toma.
+- Intervalo: cada 4–6 h según necesidad.
+- Máximo: 3.000 mg en 24 h (límite conservador adoptado en esta ficha).
+- Formulación: comprimido/cápsula de liberación inmediata; no extrapolar a liberación modificada.
 
-**Adultos (VO, liberación inmediata):** 500–1.000 mg cada 4–6 h según necesidad. En esta ficha se adopta un máximo conservador de **3 g/24 h**; no extrapolar el máximo de otra presentación.
+**Pediatría no neonatal · oral**
+- Dosis: 10–15 mg/kg por toma.
+- Intervalo: cada 4–6 h.
+- Máximo: 60 mg/kg en 24 h.
+- Aplicación: calcular volumen solo con la concentración exacta del jarabe/gotas; respetar edad mínima y máximo por toma del producto. No extrapolar a neonatos ni lactantes pequeños.
 
-**Pediatría (VO):** 10–15 mg/kg/dosis cada 4–6 h; máximo habitual de referencia **60 mg/kg/24 h**. Respetar edad mínima, dosis máxima por toma y concentración indicadas en el producto. En neonatos y lactantes pequeños, usar pauta por edad/peso de protocolo neonatal; no extrapolar la pauta pediátrica general.
+**Intravenoso · solución 10 mg/mL (pauta de ficha técnica específica)**
+- Peso ≤10 kg: 7,5 mg/kg por toma; máximo 30 mg/kg/24 h.
+- Peso >10–33 kg: 15 mg/kg por toma; máximo 60 mg/kg/24 h, sin superar 2.000 mg.
+- Peso >33–50 kg: 15 mg/kg por toma; máximo 60 mg/kg/24 h, sin superar 3.000 mg.
+- Peso >50 kg con factores de riesgo hepático: 1.000 mg por toma; máximo 3.000 mg/24 h.
+- Peso >50 kg sin factores de riesgo: 1.000 mg por toma; máximo 4.000 mg/24 h.
+- Intervalo mínimo: 4 h; máximo 4 dosis/24 h. ClCr ≤30 mL/min: intervalo mínimo 6 h. Infundir en 15 min.
+- Conversión: con solución 10 mg/mL, volumen (mL) = dosis (mg) ÷ 10. Confirmar concentración real antes de calcular.
 
-**Intravenoso (solución 10 mg/ml; pauta de la ficha técnica citada, no universal):**
-- **≤10 kg:** 7,5 mg/kg/dosis; máximo 30 mg/kg/24 h.
-- **>10–33 kg:** 15 mg/kg/dosis; máximo 60 mg/kg/24 h, sin superar 2 g.
-- **>33–50 kg:** 15 mg/kg/dosis; máximo 60 mg/kg/24 h, sin superar 3 g.
-- **>50 kg, con factores de riesgo hepático:** 1 g/dosis; máximo 3 g/24 h.
-- **>50 kg, sin factores de riesgo:** 1 g/dosis; máximo 4 g/24 h.
-- Intervalo mínimo 4 h; máximo 4 dosis/24 h. En ClCr ≤30 ml/min, intervalo mínimo 6 h. Infundir en 15 min. Prescribir siempre dosis en **mg y ml**; comprobar concentración y sumar el paracetamol de todas las vías.
+**Rectal**
+- No hay pauta única en esta ficha. Requiere concentración exacta (mg por supositorio), edad/peso y ficha técnica específica. No convertir directamente la dosis oral a rectal.
 
-**Rectal:** no establecer una pauta única: dosis, intervalo y máximo dependen de la concentración del supositorio y de la ficha técnica. No convertir directamente la dosis oral a rectal.
+**Ajuste renal · oral (ficha técnica específica)**
+- ClCr 10–50 mL/min: 500 mg cada 6 h.
+- ClCr <10 mL/min: 500 mg cada 8 h.
+- Para IV, usar el intervalo de la ficha técnica IV citada; no trasladar umbrales entre vías.
 
-**Ajustes por función renal (VO; pauta de una ficha técnica específica):**
-- **ClCr 10–50 ml/min:** 500 mg cada 6 h.
-- **ClCr <10 ml/min:** 500 mg cada 8 h.
-Para IV, aplicar el intervalo de la ficha técnica de esa solución (en la referencia citada, ≥6 h si ClCr ≤30 ml/min); no mezclar umbrales entre vías.
+**Factores de riesgo hepático o peso <50 kg**
+- Bajo peso, hepatopatía, alcoholismo crónico, malnutrición o deshidratación: reducir dosis y/o prolongar intervalo según ficha específica.
+- Algunas fichas orales limitan a 60 mg/kg/24 h, máximo 2.000 mg/24 h. La pauta IV citada establece límites diferentes según peso y factores de riesgo.
+- Insuficiencia hepática grave: contraindicación en la ficha IV citada. No extrapolar esta restricción a todas las presentaciones sin revisar su ficha.
 
-**Peso <50 kg, hepatopatía, alcoholismo crónico, malnutrición o deshidratación:** reducir dosis y/o prolongar intervalo. Algunas fichas orales limitan a **60 mg/kg/24 h, máximo 2 g/24 h**; la ficha IV citada establece límites distintos según peso y factores de riesgo. Confirmar la presentación concreta.
-
-**Insuficiencia hepática grave:** contraindicación en la ficha IV citada. En hepatopatía menos grave, aplicar el límite e intervalo de la ficha específica; no asumir que 2 g/día es válido para todas las vías.
-
-*Los máximos son acumulativos entre productos y vías. Si el paciente recibe combinaciones, sumar todo el paracetamol administrado.*
+**Reglas de aplicación:** sumar todas las dosis y vías en una ventana móvil de 24 h; no calcular volumen si falta concentración; no aplicar dosis pediátrica general a neonatos; no mezclar máximos de fichas o vías distintas.
 
 </details>
 
