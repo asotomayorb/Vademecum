@@ -170,6 +170,16 @@ Criterios:
 
 ## Bitácora
 
+- Instrucción actual: fijar checkpoint y continuar la auditoría clínica de dosis por vía/peso para paracetamol y duración, farmacogenética y conducta clínica para clopidogrel.
+- Checkpoint creado desde `main`: `checkpoint/before-dose-clinical-evidence-pass-2026-12-14`.
+- Archivos modificados: `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
+- Paracetamol: se separó la pauta oral de la IV; se añadieron dosis IV por rangos de peso para una solución 10 mg/ml específica, límites diarios por grupo, intervalo en insuficiencia renal grave, infusión de 15 min y prevención de errores mg/ml. Se explicitó que la vía rectal requiere pauta de la presentación concreta y no debe extrapolarse desde VO. Se simplificó la pauta pediátrica oral a un máximo de referencia de 60 mg/kg/24 h y se reforzó el ajuste en peso <50 kg/riesgo hepático. Se añadieron interacciones relevantes con flucloxacilina, probenecid y warfarina.
+- Clopidogrel: se añadieron duraciones orientativas de DAPT (SCA: por defecto ≥12 meses si no hay alto riesgo hemorrágico; PCI por enfermedad coronaria crónica: referencia habitual 6 meses), aclarando que la duración y el P2Y12 se individualizan. Se añadió preferencia de ticagrelor/prasugrel sobre clopidogrel en SCA con PCI cuando sean apropiados, recomendación CPIC ante metabolizador CYP2C19 intermedio/pobre, límites de interpretación del genotipo y conducta ante sangrado importante. Se precisó coordinación perioperatoria sin convertir el intervalo en regla absoluta.
+- Fuentes nuevas: SmPC de paracetamol IV 10 mg/ml y oral (eMC, 2025); AHA/ACC 2025 ACS; AHA/ACC 2023 chronic coronary disease; AHA/ACC 2024 perioperative; CPIC 2022 CYP2C19. Las dosis IV se identifican explícitamente como dependientes de esa presentación; no se presentan como pauta ISP universal.
+- Validación: las dos fichas mantienen seis módulos. No se cambiaron dependencias, aplicación ni índice. Falta cotejo con ficha profesional ISP vigente para cada producto comercializado en Chile, revisión clínica independiente y prueba humana en navegador.
+- Render: Static Site con auto deploy; sin cambios de variables de entorno, dependencias ni comandos build/start.
+- Estado: [PENDIENTE: cotejo regulatorio ISP específico por presentación y validación clínica independiente; prueba humana en navegador].
+
 - Continuación solicitada: fijar checkpoint y avanzar desde la auditoría de fichas hacia el refinamiento clínico de posología y conducta.
 - Checkpoint creado desde `main`: `checkpoint/before-dose-clinical-evidence-pass-2026-12-14`.
 - Estado de partida: estructura de seis módulos aplicada a paracetamol y clopidogrel; quedan por desarrollar pautas dependientes de vía/peso y decisiones clínicas específicas.
