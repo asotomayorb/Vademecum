@@ -31,24 +31,26 @@ Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg.
 
 ### I. Vía oral
 
-| Escenario clínico | Dosis de carga | Dosis | Intervalo (h) | Duración |
-|---|---:|---:|---:|---|
-| Prevención secundaria estable (IM/ACV isquémico previo o enfermedad arterial periférica) | Sin carga | 75 mg | 24 | Largo plazo, según indicación |
-| SCA: manejo médico, sin fibrinólisis ni PCI | 300 mg | 75 mg | 24 | Según duración de doble antiagregación indicada en la tabla siguiente |
-| SCA: PCI | 600 mg | 75 mg | 24 | Habitualmente 12 meses de doble antiagregación; individualizar |
-| STEMI con fibrinólisis, edad ≤75 años | 300 mg | 75 mg | 24 | Habitualmente 12 meses de doble antiagregación; individualizar |
-| STEMI con fibrinólisis, edad >75 años | Sin carga | 75 mg | 24 | Habitualmente 12 meses de doble antiagregación; individualizar |
+| Escenario clínico | Dosis de carga |
+|---|---:|
+| Prevención secundaria estable (IM/ACV isquémico previo o enfermedad arterial periférica) | - |
+| SCA: manejo médico, sin fibrinólisis ni PCI | 300 mg |
+| SCA: PCI | 600 mg |
+| STEMI con fibrinólisis, edad ≤75 años | 300 mg |
+| STEMI con fibrinólisis, edad >75 años | - |
 
-Confirmar la indicación y la estrategia antitrombótica antes de administrar.
+**Mantenimiento:** 75 mg VO cada 24 h. Confirmar la indicación y la estrategia antitrombótica antes de administrar.
 
 ### II. Duración de doble antiagregación (AAS + P2Y₁₂)
 
-| Contexto | Duración de referencia |
-|---|---|
-| SCA | ≥12 meses si no existe alto riesgo hemorrágico |
-| PCI por enfermedad coronaria crónica (no SCA) | Habitualmente 6 meses |
-| Alto riesgo hemorrágico, anticoagulación concomitante o complicaciones | Individualizar con cardiología |
-| Monoterapia | Puede mantenerse a largo plazo según indicación vascular; reevaluar periódicamente |
+| Contexto | Duración DAPT (meses) |
+|---|---:|
+| SCA | 12* |
+| PCI por enfermedad coronaria crónica (no SCA) | 6 |
+| Alto riesgo hemorrágico, anticoagulación concomitante o complicaciones | - |
+| Monoterapia | - |
+
+* En SCA, 12 meses es la duración de referencia si no existe alto riesgo hemorrágico. Individualizar según riesgo isquémico/hemorrágico y estrategia clínica. En alto riesgo hemorrágico, definir duración con cardiología. La monoterapia puede mantenerse a largo plazo según indicación vascular.
 
 En SCA con PCI se prefieren ticagrelor o prasugrel cuando sean apropiados; clopidogrel se reserva para situaciones en que aquellos no sean adecuados, no estén disponibles o según estrategia clínica.
 
@@ -128,6 +130,13 @@ Puede prolongar el tiempo de sangría y causar complicaciones hemorrágicas. No 
 <details>
 <summary>7. Fuentes</summary>
 
-<div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional clopidogrel 75 mg; <a href="https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes%5Ctop-things-to-know" target="_blank" rel="noreferrer">AHA/ACC 2025, guía de síndrome coronario agudo</a>; <a href="https://www.jacc.org/doi/10.1016/j.jacc.2023.04.003" target="_blank" rel="noreferrer">AHA/ACC 2023, enfermedad coronaria crónica y DAPT tras PCI</a>; <a href="https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001285" target="_blank" rel="noreferrer">AHA/ACC 2024, manejo perioperatorio</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9287492/" target="_blank" rel="noreferrer">CPIC 2022, CYP2C19–clopidogrel</a>; <a href="https://www.ema.europa.eu/es/documents/product-information/clopidogrel-viatris-epar-product-information_es.pdf" target="_blank" rel="noreferrer">EMA, ficha técnica de clopidogrel</a>; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=602d4863-a62e-24d8-e063-6394a90a359e" target="_blank" rel="noreferrer">DailyMed/FDA, embarazo, lactancia y uso pediátrico</a>; guía ACC/AHA 2025 de síndrome coronario agudo; <a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2969deac-274b-4042-9c90-9522e62a979d" target="_blank" rel="noreferrer">DailyMed, ficha de clopidogrel actualizada en diciembre de 2026</a>.</div>
+- ISP Chile, folleto profesional clopidogrel 75 mg.
+- [AHA/ACC 2025, guía de síndrome coronario agudo](https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes%5Ctop-things-to-know).
+- [AHA/ACC 2023, enfermedad coronaria crónica y DAPT tras PCI](https://www.jacc.org/doi/10.1016/j.jacc.2023.04.003).
+- [AHA/ACC 2024, manejo perioperatorio](https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001285).
+- [CPIC 2022, CYP2C19–clopidogrel](https://pmc.ncbi.nlm.nih.gov/articles/PMC9287492/).
+- [EMA, ficha técnica de clopidogrel](https://www.ema.europa.eu/es/documents/product-information/clopidogrel-viatris-epar-product-information_es.pdf).
+- [DailyMed/FDA, embarazo, lactancia y uso pediátrico](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=602d4863-a62e-24d8-e063-6394a90a359e).
+- [DailyMed, ficha de clopidogrel actualizada en diciembre de 2026](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2969deac-274b-4042-9c90-9522e62a979d).
 
 </details>
