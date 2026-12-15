@@ -10,13 +10,17 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <details>
 <summary>1. Uso clínico</summary>
 
-**Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de CYP2C19. En SCA con PCI, ticagrelor o prasugrel se prefieren sobre clopidogrel cuando no están contraindicados; clopidogrel se utiliza cuando aquellos no son adecuados, no están disponibles o según estrategia clínica (incluida fibrinólisis). Si se conoce un fenotipo CYP2C19 intermedio o pobre, consultar la recomendación farmacogenética del módulo 2.
+**Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de CYP2C19. En SCA con PCI, ticagrelor o prasugrel se prefieren sobre clopidogrel cuando no están contraindicados; clopidogrel se utiliza cuando aquellos no son adecuados, no están disponibles o según estrategia clínica (incluida fibrinólisis).
 
 **Indicaciones:** prevención de eventos aterotrombóticos en infarto de miocardio o ACV isquémico recientes y enfermedad arterial periférica establecida; también en síndrome coronario agudo, según estrategia de manejo y en combinación con AAS cuando corresponda.
 
-**Presentaciones por vía:**
-- **Oral:** comprimidos recubiertos de 75 mg. Las cargas de 300 o 600 mg se componen habitualmente de varios comprimidos de 75 mg; confirmar producto, concentración, ranurado y disponibilidad en registro ISP.
-- **Parenteral:** no hay presentación parenteral de uso habitual para clopidogrel.
+**Presentación registrada en Chile:**
+
+| Vía | Presentación | Concentración |
+|---|---|---:|
+| Oral | Comprimidos recubiertos | **75 mg** |
+
+Las dosis de carga de 300 o 600 mg se obtienen con 4 u 8 comprimidos de 75 mg, respectivamente; no asumir que existe comprimido de 300 mg. No hay presentación parenteral de clopidogrel para uso habitual. Confirmar registro y producto concreto. [Ejemplo de registro ISP vigente, 75 mg](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-25050%2F24).
 
 **Eliminación:** metabolismo hepático; metabolitos por orina y heces.
 
@@ -27,34 +31,51 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <details>
 <summary>2. Dosis y administración</summary>
 
-**Mantenimiento habitual · oral**
-- Dosis: 75 mg por vía oral cada 24 h.
-- Inicio en prevención secundaria estable: sin dosis de carga.
-- Duración: depende de la indicación y del balance isquémico/hemorrágico; no existe una duración única para todas las indicaciones.
+### I. Vía oral · comprimidos recubiertos 75 mg
 
-**Síndrome coronario agudo (SCA)**
-- Manejo médico sin fibrinólisis ni PCI: carga 300 mg; luego 75 mg cada 24 h.
-- PCI: carga 600 mg; luego 75 mg cada 24 h.
-- STEMI con fibrinólisis, edad ≤75 años: carga 300 mg; luego 75 mg cada 24 h.
-- STEMI con fibrinólisis, edad >75 años: iniciar 75 mg cada 24 h, sin dosis de carga.
+**A. Prevención secundaria estable (IM/ACV isquémico previo o enfermedad arterial periférica)**
 
-**Duración de doble antiagregación (AAS + P2Y₁₂)**
-- SCA: estrategia por defecto ≥12 meses si no existe alto riesgo hemorrágico. En SCA con PCI se prefieren ticagrelor o prasugrel cuando sean apropiados.
-- PCI por enfermedad coronaria crónica (no SCA): referencia habitual de 6 meses; acortar o prolongar según riesgo hemorrágico/isquémico, tipo de stent y evolución.
-- Alto riesgo hemorrágico, anticoagulación oral concomitante o complicaciones: individualizar con cardiología.
-- Monoterapia: puede mantenerse a largo plazo según indicación vascular; reevaluar periódicamente.
+| Edad | Dosis de inicio | Mantenimiento |
+|---|---|---|
+| Adultos | Sin dosis de carga | 75 mg cada 24 h |
 
-**Procedimiento quirúrgico**
-- No suspender por cuenta propia, especialmente tras SCA o implante de stent.
-- Si la intervención electiva exige interrupción, coordinar con cardiología, cirugía y anestesia. Habitualmente suspender 5 días (algunas fichas/guías: 5–7 días) antes, solo si el riesgo hemorrágico lo justifica.
-- Reiniciar cuando la hemostasia sea adecuada y el equipo lo indique.
+**B. Síndrome coronario agudo (SCA)**
 
-**Farmacogenética CYP2C19**
+| Escenario | Dosis de carga | Mantenimiento |
+|---|---:|---:|
+| Manejo médico, sin fibrinólisis ni PCI | 300 mg | 75 mg cada 24 h |
+| PCI | 600 mg | 75 mg cada 24 h |
+| STEMI con fibrinólisis, edad ≤75 años | 300 mg | 75 mg cada 24 h |
+| STEMI con fibrinólisis, edad >75 años | Sin carga | 75 mg cada 24 h |
+
+Las cargas equivalen a 4 comprimidos (300 mg) u 8 comprimidos (600 mg) de 75 mg. Confirmar indicación y estrategia antitrombótica antes de administrar.
+
+### II. Duración de doble antiagregación (AAS + P2Y₁₂)
+
+| Contexto | Duración de referencia |
+|---|---|
+| SCA | ≥12 meses si no existe alto riesgo hemorrágico |
+| PCI por enfermedad coronaria crónica (no SCA) | Habitualmente 6 meses |
+| Alto riesgo hemorrágico, anticoagulación concomitante o complicaciones | Individualizar con cardiología |
+| Monoterapia | Puede mantenerse a largo plazo según indicación vascular; reevaluar periódicamente |
+
+En SCA con PCI se prefieren ticagrelor o prasugrel cuando sean apropiados; clopidogrel se reserva para situaciones en que aquellos no sean adecuados, no estén disponibles o según estrategia clínica.
+
+### III. Ajustes y situaciones especiales
+
+**A. Función renal:** no requiere ajuste de dosis establecido.
+
+**B. Edad avanzada:** no requiere ajuste de dosis por edad. En fragilidad, individualizar riesgo hemorrágico.
+
+**C. Farmacogenética CYP2C19**
 - En SCA y/o PCI, evitar clopidogrel en metabolizadores intermedios o pobres; preferir prasugrel o ticagrelor si no hay contraindicación.
 - No aumentar empíricamente la dosis para compensar el genotipo.
 - En indicaciones no SCA/no PCI, la evidencia es menos concluyente para metabolizadores intermedios. CPIC orienta la conducta ante un genotipo conocido; no establece genotipado universal.
 
-**Ajuste renal:** no requiere ajuste de dosis establecido.
+**D. Procedimiento quirúrgico**
+- No suspender por cuenta propia, especialmente tras SCA o implante de stent.
+- Si una intervención electiva exige interrupción, coordinar con cardiología, cirugía y anestesia. Habitualmente suspender 5 días (algunas fichas/guías: 5–7 días) antes, solo si el riesgo hemorrágico lo justifica.
+- Reiniciar cuando la hemostasia sea adecuada y el equipo lo indique.
 
 </details>
 
