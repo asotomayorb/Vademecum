@@ -34,7 +34,7 @@ Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg.
 | Escenario clínico | Dosis de carga | Dosis | Intervalo (h) | Duración |
 |---|---:|---:|---:|---|
 | Prevención secundaria estable (IM/ACV isquémico previo o enfermedad arterial periférica) | Sin carga | 75 mg | 24 | Largo plazo, según indicación |
-| SCA: manejo médico, sin fibrinólisis ni PCI | 300 mg | 75 mg | 24 | Habitualmente 12 meses de doble antiagregación; individualizar |
+| SCA: manejo médico, sin fibrinólisis ni PCI | 300 mg | 75 mg | 24 | Según duración de doble antiagregación indicada en la tabla siguiente |
 | SCA: PCI | 600 mg | 75 mg | 24 | Habitualmente 12 meses de doble antiagregación; individualizar |
 | STEMI con fibrinólisis, edad ≤75 años | 300 mg | 75 mg | 24 | Habitualmente 12 meses de doble antiagregación; individualizar |
 | STEMI con fibrinólisis, edad >75 años | Sin carga | 75 mg | 24 | Habitualmente 12 meses de doble antiagregación; individualizar |
