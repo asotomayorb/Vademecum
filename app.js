@@ -255,6 +255,11 @@ function syncCustomDropdowns(){
   const panel=menu.querySelector(".select-panel"), optionsBox=menu.querySelector(".select-options"), search=menu.querySelector(".select-search");
   const selected=native.options[native.selectedIndex];
   valueLabel.textContent=selected?.textContent||"Todas";
+  // Mantener en el control cerrado el color de la categoría seleccionada.
+  trigger.classList.remove("category-option",...([...trigger.classList].filter(name=>name.startsWith("cat-"))));
+  if(type==="category"&&selected?.value){
+   trigger.classList.add("category-option",categoryClass(selected.value));
+  }
   trigger.disabled=native.disabled;
   trigger.setAttribute("aria-label",(type==="category"?"Categoría: ":"Función: ")+valueLabel.textContent);
   optionsBox.replaceChildren();
