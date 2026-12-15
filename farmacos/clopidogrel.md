@@ -25,6 +25,40 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 </details>
 
 <details>
+<summary>2. Dosis y administración</summary>
+
+**Mantenimiento habitual · oral**
+- Dosis: 75 mg por vía oral cada 24 h.
+- Inicio en prevención secundaria estable: sin dosis de carga.
+- Duración: depende de la indicación y del balance isquémico/hemorrágico; no existe una duración única para todas las indicaciones.
+
+**Síndrome coronario agudo (SCA)**
+- Manejo médico sin fibrinólisis ni PCI: carga 300 mg; luego 75 mg cada 24 h.
+- PCI: carga 600 mg; luego 75 mg cada 24 h.
+- STEMI con fibrinólisis, edad ≤75 años: carga 300 mg; luego 75 mg cada 24 h.
+- STEMI con fibrinólisis, edad >75 años: iniciar 75 mg cada 24 h, sin dosis de carga.
+
+**Duración de doble antiagregación (AAS + P2Y₁₂)**
+- SCA: estrategia por defecto ≥12 meses si no existe alto riesgo hemorrágico. En SCA con PCI se prefieren ticagrelor o prasugrel cuando sean apropiados.
+- PCI por enfermedad coronaria crónica (no SCA): referencia habitual de 6 meses; acortar o prolongar según riesgo hemorrágico/isquémico, tipo de stent y evolución.
+- Alto riesgo hemorrágico, anticoagulación oral concomitante o complicaciones: individualizar con cardiología.
+- Monoterapia: puede mantenerse a largo plazo según indicación vascular; reevaluar periódicamente.
+
+**Procedimiento quirúrgico**
+- No suspender por cuenta propia, especialmente tras SCA o implante de stent.
+- Si la intervención electiva exige interrupción, coordinar con cardiología, cirugía y anestesia. Habitualmente suspender 5 días (algunas fichas/guías: 5–7 días) antes, solo si el riesgo hemorrágico lo justifica.
+- Reiniciar cuando la hemostasia sea adecuada y el equipo lo indique.
+
+**Farmacogenética CYP2C19**
+- En SCA y/o PCI, evitar clopidogrel en metabolizadores intermedios o pobres; preferir prasugrel o ticagrelor si no hay contraindicación.
+- No aumentar empíricamente la dosis para compensar el genotipo.
+- En indicaciones no SCA/no PCI, la evidencia es menos concluyente para metabolizadores intermedios. CPIC orienta la conducta ante un genotipo conocido; no establece genotipado universal.
+
+**Ajuste renal:** no requiere ajuste de dosis establecido.
+
+</details>
+
+<details>
 <summary>3. Poblaciones especiales y contraindicaciones</summary>
 
 
