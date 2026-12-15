@@ -124,6 +124,12 @@ function syncTagStates(){
   el.setAttribute("aria-pressed",String(active));el.classList.toggle("selected",active);
  });
 }
+function categoryForFunction(tag,drug=null){
+ const matched=drug||state.drugs.find(d=>d.funciones.includes(tag));
+ if(matched?.categorias?.length)return matched.categorias.includes(state.category)?state.category:matched.categorias[0];
+ const code=functionTaxonomy.find(([value])=>value===tag)?.[2];
+ return Object.keys(categoryGroupMap).find(category=>categoryGroupMap[category]===code)||"";
+}
 function applyTagFilter(tag,type,drug=null){
  if(type==="category"){
   state.category=state.category===tag?"":tag;$("#categoryFilter").value=state.category;
@@ -136,9 +142,7 @@ function applyTagFilter(tag,type,drug=null){
   const deselecting=state.fn===tag;
   if(deselecting){state.fn="";$("#functionFilter").value="";}
   else{
-   const matchingDrug=drug||state.drugs.find(d=>d.funciones.includes(tag));
-   const parentCategories=matchingDrug?.categorias||[];
-   const parent=parentCategories.includes(state.category)?state.category:parentCategories[0];
+   const parent=categoryForFunction(tag,drug);
    if(parent){state.category=parent;$("#categoryFilter").value=parent;refreshFunctionFilter();}
    state.fn=tag;$("#functionFilter").value=tag;
   }
@@ -232,7 +236,7 @@ $("#searchReset").onclick=()=>{
 $("#categoryFilter").onchange=e=>{state.category=e.target.value;refreshFunctionFilter();render();syncCustomDropdowns();};
 $("#functionFilter").onchange=e=>{
  state.fn=e.target.value;
- if(state.fn){const d=state.drugs.find(x=>x.funciones.includes(state.fn));const parent=d?.categorias?.[0]||"";if(parent){state.category=parent;$("#categoryFilter").value=parent;}}
+ if(state.fn){const parent=categoryForFunction(state.fn);if(parent){state.category=parent;$("#categoryFilter").value=parent;}}
  refreshFunctionFilter();$("#functionFilter").value=state.fn;render();syncCustomDropdowns();
 };
 
