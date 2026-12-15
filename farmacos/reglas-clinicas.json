@@ -316,8 +316,15 @@
           "validationStatus": "draft",
           "blockingConditions": [
             "exact_strength_and_product_leaflet_required",
-            "all_routes_all_products_24h_total_required"
-          ]
+            "all_routes_all_products_24h_total_required",
+            "weight_required_to_screen_under_50kg_and_hepatic_risk"
+          ],
+          "presentationIds": [
+            "paracetamol_tablet_500mg",
+            "paracetamol_tablet_1000mg",
+            "paracetamol_syrup_120mg_5ml"
+          ],
+          "weightRequired": true
         },
         {
           "id": "para_oral_pediatric_reference",
@@ -366,6 +373,10 @@
             "neonates_excluded",
             "exact_strength_required",
             "all_routes_all_products_24h_total_required"
+          ],
+          "presentationIds": [
+            "paracetamol_tablet_500mg",
+            "paracetamol_syrup_120mg_5ml"
           ]
         },
         {
@@ -430,7 +441,8 @@
             "numeric_weight_band_doses_not_normalized",
             "exact_product_leaflet_required",
             "all_routes_all_products_24h_total_required"
-          ]
+          ],
+          "presentationId": "paracetamol_iv_10mg_ml"
         }
       ],
       "safetyRules": [
