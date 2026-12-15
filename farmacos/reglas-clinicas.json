@@ -154,27 +154,52 @@
         {
           "route": "oral",
           "formulations": [
-            "immediate_release_tablet",
-            "capsule",
-            "oral_solution",
-            "oral_suspension",
-            "drops",
-            "sachet"
+            {
+              "name": "tablet",
+              "strengthMg": 500,
+              "ispRegistration": "F-4001/25",
+              "registrationStatus": "vigente"
+            },
+            {
+              "name": "tablet",
+              "strengthMg": 1000,
+              "ispRegistration": "F-25228/25",
+              "registrationStatus": "vigente"
+            },
+            {
+              "name": "syrup",
+              "strengthMgPer5mL": 120,
+              "ispRegistration": "F-5871/10",
+              "registrationStatus": "vigente"
+            }
           ],
           "strengthRequired": true
         },
         {
           "route": "intravenous",
           "formulations": [
-            "infusion_solution"
+            {
+              "name": "infusion_solution",
+              "strengthMgPerMl": 10,
+              "containerMl": [
+                50,
+                100
+              ],
+              "productSpecific": true,
+              "source": "ISP leaflet F-19185/11"
+            }
           ],
-          "strengthMgPerMl": 10,
-          "productSpecific": true
+          "strengthRequired": true
         },
         {
           "route": "rectal",
           "formulations": [
-            "suppository"
+            {
+              "name": "suppository",
+              "strengthMg": 125,
+              "ispRegistration": "F-4002/25",
+              "registrationStatus": "vigente"
+            }
           ],
           "strengthRequired": true,
           "universalDose": false
@@ -280,10 +305,12 @@
         {
           "route": "oral",
           "formulations": [
-            "film_coated_tablet"
-          ],
-          "strengthMg": [
-            75
+            {
+              "name": "film_coated_tablet",
+              "strengthMg": 75,
+              "ispRegistration": "F-25050/24",
+              "registrationStatus": "vigente"
+            }
           ],
           "strengthRequired": true
         }
@@ -359,5 +386,18 @@
       "No reutilizar umbrales o máximos de otra formulación o ficha técnica.",
       "Las pautas draft no pueden alimentar un cálculo para pacientes."
     ]
+  },
+  "dosePresentationHierarchy": {
+    "order": [
+      "route",
+      "presentation",
+      "population_or_weight_band",
+      "dose_and_interval",
+      "max_per_24h",
+      "adjustments"
+    ],
+    "presentationCatalogSource": "farmacos/<drug>.md section 1; exact ISP registration/product leaflet required",
+    "rendering": "Render section 2 grouped by route first, then age/weight/indication within route. Put renal/hepatic and other adjustments after base route-specific doses.",
+    "calculationGuard": "Never calculate from presentation name alone; exact strength and validated rule are mandatory."
   }
 }
