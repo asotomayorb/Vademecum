@@ -24,9 +24,9 @@ alertas: []
 <summary>2. Dosis y administración</summary>
 
 **Presentaciones por vía (referenciales; confirmar disponibilidad y concentración del producto):**
-- **Oral:** comprimidos, cápsulas, solución/suspensión oral (jarabe o gotas) y sobres/granulados.
-- **Intravenosa:** solución para infusión; la referencia de dosis IV de esta ficha corresponde a solución 10 mg/ml.
-- **Rectal:** supositorios.
+- **Oral:** comprimidos (incluidas variantes dispersables/masticables cuando estén autorizadas), cápsulas, solución o suspensión oral (jarabe) y gotas; también sobres/granulados para reconstituir. La concentración y el volumen por toma deben verificarse en el envase.
+- **Intravenosa:** solución para infusión, habitualmente 10 mg/ml en la referencia de esta ficha; confirmar concentración, volumen del envase y compatibilidad.
+- **Rectal:** supositorios, disponibles en distintas concentraciones según edad/peso y producto.
 
 Las dosis se detallan por vía y peso a continuación. No se asigna una dosis independiente a cada forma farmacéutica porque la concentración, liberación y ficha técnica pueden variar entre productos.
 
@@ -60,13 +60,20 @@ Para IV, aplicar el intervalo de la ficha técnica de esa solución (en la refer
 <details>
 <summary>3. Poblaciones especiales y contraindicaciones</summary>
 
-<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hipersensibilidad al paracetamol o excipientes</strong></p><p class="population-reason">Contraindicación para todas las vías; verificar excipientes de la presentación.</p></div>
-<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Enfermedad hepática o renal grave</strong></p><p class="population-reason">Contraindicación descrita en el folleto ISP histórico de Panadol Adultos 500 mg; confirmar en la ficha vigente de la presentación y vía concreta antes de generalizar.</p></div>
+
+
+
+
+
+
+
 <div class="population-item population-green"><p><span class="status status-green">●</span> <strong>Embarazo</strong></p><p class="population-reason">Puede utilizarse cuando está clínicamente indicado; preferir la menor dosis eficaz durante el menor tiempo necesario.</p></div>
 <div class="population-item population-green"><p><span class="status status-green">●</span> <strong>Lactancia</strong></p><p class="population-reason">La exposición del lactante a través de la leche es baja con dosis terapéuticas habituales.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Bajo peso, malnutrición o alcoholismo crónico</strong></p><p class="population-reason">Pueden reducir las reservas de glutatión y aumentar la susceptibilidad a lesión hepática.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Adulto mayor frágil</strong></p><p class="population-reason">La fragilidad y la comorbilidad pueden aumentar la susceptibilidad a eventos adversos.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Neonatos y lactantes</strong></p><p class="population-reason">La maduración metabólica y la depuración varían con la edad; ajustar estrictamente por edad, peso, intervalo y formulación para evitar errores de concentración.</p></div>
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hipersensibilidad al paracetamol o excipientes</strong></p><p class="population-reason">Contraindicación para todas las vías; verificar excipientes de la presentación.</p></div>
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Enfermedad hepática o renal grave</strong></p><p class="population-reason">Contraindicación descrita en el folleto ISP histórico de Panadol Adultos 500 mg; confirmar en la ficha vigente de la presentación y vía concreta antes de generalizar.</p></div>
 <div class="status-legend status-legend-box"><span><i class="status status-green"></i >Uso aceptable</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i >Datos insuficientes</span></div>
 
 </details>
