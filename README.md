@@ -497,3 +497,15 @@ Criterios:
 - Validación técnica: comprobación estática de encabezados, valores de intervalo sin «cada», presencia de duración y existencia de módulo 7; pendiente prueba visual responsive y revisión clínica independiente de las duraciones añadidas/expresadas.
 - Render: Static Site con auto deploy; sin cambios de variables de entorno, dependencias ni comandos build/start.
 - Estado: [PENDIENTE: validar legibilidad de tablas y acordeón de fuentes en móvil/escritorio; revisión clínica independiente y cotejo de pautas/duraciones con fichas profesionales vigentes].
+
+
+- Instrucción actual: simplificar tablas posológicas, representar solo duraciones clínicamente relevantes, agrupar datos repetidos, señalar datos no aplicables con «-», conciliar duplicidades y normalizar el módulo 7 de fuentes.
+- Archivos modificados: `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
+- Paracetamol oral: se retiró la columna de duración por no aportar un plazo fijo clínicamente aplicable; el intervalo común (4–6 h) queda fuera de la tabla. Se mantiene el máximo diario por población.
+- Paracetamol IV: se retiró duración no específica; dosis y máximos permanecen por peso/riesgo. El intervalo común y la excepción por ClCr se consolidaron en una sola instrucción junto al tiempo de infusión y máximo de administraciones. Se eliminó la repetición de esa excepción en ajustes renales.
+- Clopidogrel: tabla de carga conserva «-» cuando no corresponde; mantenimiento común (75 mg VO cada 24 h) se expresa una sola vez fuera de la tabla. DAPT expresa duración en meses: 12* para SCA y 6 para PCI por enfermedad coronaria crónica; la nota aclara individualización y el asterisco. Se usa «-» cuando la duración no es aplicable/no puede fijarse en esa tabla.
+- Duplicidades: se consolidó la interacción con warfarina en paracetamol y se retiraron repeticiones de dosis/intervalo y duración de clopidogrel.
+- Fuentes: módulo 7 ahora presenta las referencias como lista compacta con hipervínculos, sin separador horizontal ni bloque visual de fuente independiente.
+- Validación técnica: cambios estructurales aplicados; pendiente prueba visual de tablas/listas en móvil y escritorio y revisión clínica independiente de las duraciones y pautas.
+- Render: Static Site con auto deploy; sin cambios de variables de entorno, dependencias ni comandos build/start.
+- Estado: [PENDIENTE: prueba humana de legibilidad responsive y revisión clínica independiente/cotejo de pautas con fichas profesionales vigentes].
