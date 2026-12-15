@@ -133,13 +133,16 @@ La sobredosis puede causar lesión hepática grave, inicialmente con pocos sínt
 <details>
 <summary>7. Fuentes</summary>
 
-- ISP Chile, folleto profesional Panadol Adultos 500 mg (referencia histórica).
-- [SmPC, paracetamol IV 10 mg/ml (actualización 2025; dosis por peso, intervalos y advertencias)](https://www.medicines.org.uk/emc/product/100803/smpc).
-- [SmPC, paracetamol oral (ajustes renales/hepáticos y peso bajo)](https://www.medicines.org.uk/emc/product/2853/smpc).
-- [FDA, seguridad del paracetamol](https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen).
-- [OMS, guía clínica sobre paracetamol en embarazo, lactancia e insuficiencia renal](https://iris.who.int/bitstream/handle/10665/381804/9789240111110-eng.pdf?isAllowed=y&sequence=2).
-- [HSE Irlanda, bajo peso y factores de hepatotoxicidad](https://www2.healthservice.hse.ie/organisation/nqpsd/pst/safety-supplements/paracetamol-dosing-for-adult-patients-under-50-kg-and-those-with-additional-risk-factors-for-hepatotoxicity/).
-- [FDA, acetilcisteína IV y evaluación de sobredosis (2025)](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021539s021lbl.pdf).
-- [BMJ 2026, manejo de toxicidad por paracetamol](https://www.bmj.com/content/393/bmj-2025-085033.full.pdf).
+<p><strong>Fuentes:</strong></p>
+<ul>
+<li>ISP Chile, folleto profesional Panadol Adultos 500 mg (referencia histórica).</li>
+<li><a href="https://www.medicines.org.uk/emc/product/100803/smpc" target="_blank" rel="noreferrer">SmPC, paracetamol IV 10 mg/ml (actualización 2025; dosis por peso, intervalos y advertencias)</a>.</li>
+<li><a href="https://www.medicines.org.uk/emc/product/2853/smpc" target="_blank" rel="noreferrer">SmPC, paracetamol oral (ajustes renales/hepáticos y peso bajo)</a>.</li>
+<li><a href="https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen" target="_blank" rel="noreferrer">FDA, seguridad del paracetamol</a>.</li>
+<li><a href="https://iris.who.int/bitstream/handle/10665/381804/9789240111110-eng.pdf?isAllowed=y&sequence=2" target="_blank" rel="noreferrer">OMS, guía clínica sobre paracetamol en embarazo, lactancia e insuficiencia renal</a>.</li>
+<li><a href="https://www2.healthservice.hse.ie/organisation/nqpsd/pst/safety-supplements/paracetamol-dosing-for-adult-patients-under-50-kg-and-those-with-additional-risk-factors-for-hepatotoxicity/" target="_blank" rel="noreferrer">HSE Irlanda, bajo peso y factores de hepatotoxicidad</a>.</li>
+<li><a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021539s021lbl.pdf" target="_blank" rel="noreferrer">FDA, acetilcisteína IV y evaluación de sobredosis (2025)</a>.</li>
+<li><a href="https://www.bmj.com/content/393/bmj-2025-085033.full.pdf" target="_blank" rel="noreferrer">BMJ 2026, manejo de toxicidad por paracetamol</a>.</li>
+</ul>
 
 </details>
