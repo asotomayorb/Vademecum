@@ -544,3 +544,11 @@ Criterios:
 
 - Checkpoint fijado desde `main` después de retirar los datos repetidos de mantenimiento/intervalo de la tabla de clopidogrel y eliminar el asterisco de duración: `checkpoint/clopidogrel-common-dose-no-asterisk-2026-12-15`.
 - El checkpoint conserva el resto de los archivos y el estado pendiente de revisión clínica independiente y prueba humana; no implica validación clínica.
+
+
+- Instrucción actual: retirar el identificador del pie global y alinear el aviso a la izquierda y el enlace regulatorio a la derecha.
+- Archivos modificados: `index.html`, `styles.css` y `README.md`.
+- Pie global: eliminado «VA / 01»; el aviso queda como primer elemento alineado a la izquierda y «Fuentes regulatorias» como enlace a la derecha. Se conserva el texto actual del aviso mientras se elige su redacción definitiva.
+- Validación estática: comprobado que el pie contiene solo aviso y enlace, y que la distribución usa alineación opuesta; pendiente revisión visual responsive en navegador.
+- Render: Static Site con auto deploy; sin cambios de variables de entorno, dependencias ni comandos build/start.
+- Estado: [PENDIENTE: elegir redacción final del aviso y comprobar visualmente el pie en móvil/escritorio; prueba humana y revisión clínica independiente del proyecto siguen pendientes].
