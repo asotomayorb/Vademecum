@@ -574,3 +574,14 @@ Criterios:
 - Fuentes externas consultadas: DailyMed, etiqueta de acetaminofén IV; DailyMed, etiqueta de clopidogrel actualizada en diciembre de 2026; guía ACC/AHA 2025 de SCA; CPIC 2022 para CYP2C19.
 - Render: Static Site con auto deploy; no se modificaron dependencias, variables de entorno ni comandos build/start.
 - Estado: [PENDIENTE: revisión clínica independiente y cotejo ISP de cada presentación; definir alcance de pautas de ACV/AIT; normalizar reglas de cálculo y validar casos límite antes de implementar la calculadora].
+
+
+- Instrucción actual: continuar la normalización de reglas para cálculo rápido sin activar la calculadora.
+- Archivos modificados: `farmacos/reglas-clinicas.json` y `README.md`.
+- Contrato de datos v1.1: edad pediátrica en meses; peso y función renal requeridos según la regla; presentación exacta identificada por ID; concentración con unidades inequívocas (mg/unidad, mg/mL o mg/5 mL); registro ISP asociado a la entrada del paciente.
+- Reglas estructuradas: paracetamol oral adulto y pediátrico, pauta IV incompleta bloqueada hasta normalizar dosis por bandas de peso, y clopidogrel para prevención secundaria, alternativas de carga 300/600 mg en SCA sin fibrinólisis y escenarios con fibrinólisis por edad. Las alternativas de carga no se seleccionan automáticamente.
+- Contrato de cálculo: define dosis individual, carga, mantenimiento, intervalo, máximo diario, duración, ajustes, redondeo, acumulación, salida explicativa y bloqueos. Se exige exposición total de paracetamol de todas las presentaciones y vías durante 24 h.
+- Seguridad: todas las reglas permanecen en `draft`; paracetamol y clopidogrel conservan automatización desactivada. No se añadió interfaz ni se calcula dosis para pacientes. Los valores estructurados son una transcripción preliminar de las fichas actuales, no una validación clínica.
+- Validación técnica: JSON parseado correctamente; comprobados IDs de presentación, reglas por fármaco, estado draft y bloqueos de acumulación/selección clínica. Pendiente validación semántica de cada campo, cotejo ISP por producto y pruebas unitarias de límites/conversiones.
+- Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
+- Estado: [PENDIENTE: revisar semántica de reglas y fuentes por presentación; normalizar todas las pautas IV y ajustes; validar clínicamente y probar límites antes de implementar cualquier cálculo].
