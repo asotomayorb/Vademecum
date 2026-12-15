@@ -20,7 +20,7 @@ alertas: []
 |---|---|---|
 | Oral | Comprimidos | **500 mg**; también **1 g** |
 | Oral | Jarabe | **120 mg/5 mL** |
-| Intravenosa | Solución para infusión | **10 mg/mL**; viales de **50 mL (500 mg)** y **100 mL (1.000 mg)** en la ficha de producto consultada |
+| Intravenosa | Solución para infusión | **10 mg/mL**; viales de **50 mL (500 mg)** y **100 mL (1.000 mg)** |
 | Rectal | Supositorios infantiles | **125 mg** |
 
 **Advertencia:** la sobredosis puede causar hepatotoxicidad grave. Considerar el aporte de todas las formulaciones y vías.
@@ -71,7 +71,7 @@ El ClCr no es intercambiable con la velocidad de filtración glomerular (VFG). P
 **B. Bajo peso y riesgo hepático**
 - Peso <50 kg, hepatopatía, alcoholismo crónico, malnutrición o deshidratación: reducir la dosis y/o prolongar el intervalo según el riesgo clínico.
 - En pacientes con factores de riesgo hepatotóxico puede ser necesario limitar la dosis a 60 mg/kg/24 h, con máximo de 2.000 mg/24 h. No aplicar automáticamente el máximo general de 3.000 mg.
-- En IV, usar la fila específica para >50 kg con factores de riesgo; para ≤50 kg, respetar el máximo por peso y evaluar riesgo hepático adicional.
+- En la vía intravenosa, usar la fila específica para >50 kg con factores de riesgo; para ≤50 kg, respetar el máximo por peso y evaluar riesgo hepático adicional.
 
 **C. Insuficiencia hepática grave**
 - Evitar la vía intravenosa en insuficiencia hepática grave. La contraindicación y las restricciones de otras presentaciones deben evaluarse según el producto y la situación clínica.
