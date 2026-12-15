@@ -25,18 +25,30 @@ alertas: []
 <details>
 <summary>2. Dosis y administración</summary>
 
-**Adultos (VO):** 500–1.000 mg cada 4–6 h. Máximo habitual: 3 g/día.
+**Adultos (VO, liberación inmediata):** 500–1.000 mg cada 4–6 h según necesidad. En esta ficha se adopta un máximo conservador de **3 g/24 h**; no extrapolar el máximo de otra presentación.
 
-**Pediatría (VO):** 10–15 mg/kg/dosis cada 4–6 h. Máximo: 60–75 mg/kg/día, según edad y protocolo.
+**Pediatría (VO):** 10–15 mg/kg/dosis cada 4–6 h; máximo habitual de referencia **60 mg/kg/24 h**. Respetar edad mínima, dosis máxima por toma y concentración indicadas en el producto. En neonatos y lactantes pequeños, usar pauta por edad/peso de protocolo neonatal; no extrapolar la pauta pediátrica general.
 
-**Ajustes:**
-- **ClCr 10–50 ml/min:** 500 mg cada 6 h (pauta oral de fichas técnicas específicas).
-- **ClCr <10 ml/min:** 500 mg cada 8 h (pauta oral de fichas técnicas específicas).
-- **Peso <50 kg, malnutrición o alcoholismo crónico:** algunas fichas limitan a 60 mg/kg/día, máximo 2 g/día.
-- **Insuficiencia hepática:** algunas fichas limitan a 2 g/día; contraindicado en insuficiencia grave según producto.
-- **IV/rectal:** pauta específica según formulación y peso.
+**Intravenoso (solución 10 mg/ml; pauta de la ficha técnica citada, no universal):**
+- **≤10 kg:** 7,5 mg/kg/dosis; máximo 30 mg/kg/24 h.
+- **>10–33 kg:** 15 mg/kg/dosis; máximo 60 mg/kg/24 h, sin superar 2 g.
+- **>33–50 kg:** 15 mg/kg/dosis; máximo 60 mg/kg/24 h, sin superar 3 g.
+- **>50 kg, con factores de riesgo hepático:** 1 g/dosis; máximo 3 g/24 h.
+- **>50 kg, sin factores de riesgo:** 1 g/dosis; máximo 4 g/24 h.
+- Intervalo mínimo 4 h; máximo 4 dosis/24 h. En ClCr ≤30 ml/min, intervalo mínimo 6 h. Infundir en 15 min. Prescribir siempre dosis en **mg y ml**; comprobar concentración y sumar el paracetamol de todas las vías.
 
-*Sumar todas las vías al máximo diario.*
+**Rectal:** no establecer una pauta única: dosis, intervalo y máximo dependen de la concentración del supositorio y de la ficha técnica. No convertir directamente la dosis oral a rectal.
+
+**Ajustes por función renal (VO; pauta de una ficha técnica específica):**
+- **ClCr 10–50 ml/min:** 500 mg cada 6 h.
+- **ClCr <10 ml/min:** 500 mg cada 8 h.
+Para IV, aplicar el intervalo de la ficha técnica de esa solución (en la referencia citada, ≥6 h si ClCr ≤30 ml/min); no mezclar umbrales entre vías.
+
+**Peso <50 kg, hepatopatía, alcoholismo crónico, malnutrición o deshidratación:** reducir dosis y/o prolongar intervalo. Algunas fichas orales limitan a **60 mg/kg/24 h, máximo 2 g/24 h**; la ficha IV citada establece límites distintos según peso y factores de riesgo. Confirmar la presentación concreta.
+
+**Insuficiencia hepática grave:** contraindicación en la ficha IV citada. En hepatopatía menos grave, aplicar el límite e intervalo de la ficha específica; no asumir que 2 g/día es válido para todas las vías.
+
+*Los máximos son acumulativos entre productos y vías. Si el paciente recibe combinaciones, sumar todo el paracetamol administrado.*
 
 </details>
 
@@ -57,7 +69,7 @@ alertas: []
 
 **Reacciones adversas:** el folleto ISP consultado describe como raras las reacciones alérgicas (erupción, prurito, descamación, edema facial o dificultad respiratoria). La lesión hepática grave es el riesgo principal de la sobredosis; puede aparecer de forma retardada.
 
-**Control:** en uso prolongado con hepatopatía o factores de riesgo, evaluar función hepática según contexto.
+**Control:** en uso prolongado con hepatopatía o factores de riesgo, evaluar función hepática según contexto. Suspender y evaluar ante exantema o signos de hipersensibilidad grave. En pacientes de riesgo que reciben dosis altas/prolongadas, revisar necesidad y dosis diariamente.
 
 </details>
 
@@ -66,6 +78,9 @@ alertas: []
 
 - **Warfarina:** el uso regular puede elevar el INR.
 - **Carbamazepina, fenitoína, fenobarbital y rifampicina:** pueden aumentar el riesgo de hepatotoxicidad.
+- **Flucloxacilina:** asociación rara con acidosis metabólica con brecha aniónica elevada, sobre todo con insuficiencia renal grave, sepsis, malnutrición, alcoholismo o dosis máximas; monitorizar si se combinan.
+- **Probenecid:** reduce la depuración de paracetamol; considerar reducción de dosis.
+- **Warfarina:** uso regular, especialmente ≥4 g/día durante varios días, puede elevar el INR; controlar INR durante la asociación y después de suspenderla.
 - **Otros productos con paracetamol:** riesgo de duplicidad y sobredosis.
 
 </details>
