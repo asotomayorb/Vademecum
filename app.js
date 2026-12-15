@@ -237,7 +237,10 @@ $("#categoryFilter").onchange=e=>{state.category=e.target.value;refreshFunctionF
 $("#functionFilter").onchange=e=>{
  state.fn=e.target.value;
  if(state.fn){const parent=categoryForFunction(state.fn);if(parent){state.category=parent;$("#categoryFilter").value=parent;}}
- refreshFunctionFilter();$("#functionFilter").value=state.fn;render();syncCustomDropdowns();
+ refreshFunctionFilter();
+ $("#functionFilter").value=state.fn;
+ syncCustomDropdowns();
+ render();
 };
 
 function closeCustomDropdowns(except=null){
