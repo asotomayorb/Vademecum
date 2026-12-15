@@ -34,19 +34,12 @@ alertas: []
 
 ### I. Vía oral
 
-**A. Pediatría no neonatal**
-
 | Población | Dosis por toma | Intervalo | Máximo en 24 h |
 |---|---:|---:|---:|
-| Niños (no neonatos) | 10–15 mg/kg | Cada 4–6 h | 60 mg/kg |
-
-- Calcular el volumen solo con la concentración exacta: mL = dosis (mg) ÷ concentración (mg/mL). No aplicar esta pauta a neonatos.
-
-**B. Adultos**
-
-| Población | Dosis por toma | Intervalo | Máximo en 24 h |
-|---|---:|---:|---:|
+| Pediatría no neonatal | 10–15 mg/kg | Cada 4–6 h | 60 mg/kg |
 | Adultos | 500–1.000 mg | Cada 4–6 h según necesidad | 3.000 mg |
+
+- En pediatría, calcular el volumen solo con la concentración exacta: mL = dosis (mg) ÷ concentración (mg/mL). No aplicar esta pauta a neonatos.
 
 
 
