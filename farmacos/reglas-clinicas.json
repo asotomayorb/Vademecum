@@ -334,5 +334,30 @@
     "Unit-tested boundary conditions, missing-data handling, cumulative daily dose and route/formulation mismatches.",
     "Never calculate when indication, age, weight, renal measure, formulation or strength required by the rule is missing.",
     "Show the applied rule, source, calculation and maximum dose; require clinician confirmation."
-  ]
+  ],
+  "doseSourceFormat": {
+    "purpose": "Contrato de lectura para el módulo 2. Cada pauta se presenta por población, vía y formulación; separar dosis por toma, intervalo, máximo acumulado en 24 h, ajustes y condiciones. No inferir datos ausentes.",
+    "fields": [
+      "population",
+      "route",
+      "formulation",
+      "strength",
+      "dosePerAdministration",
+      "interval",
+      "maxPer24h",
+      "duration",
+      "administration",
+      "adjustments",
+      "conditions",
+      "source"
+    ],
+    "rules": [
+      "Una pauta por combinación de población y vía.",
+      "Concentración obligatoria para convertir mg a mL o unidades.",
+      "Distinguir ClCr de eGFR/VFG.",
+      "Sumar dosis de todas las vías y productos en 24 h.",
+      "No reutilizar umbrales o máximos de otra formulación o ficha técnica.",
+      "Las pautas draft no pueden alimentar un cálculo para pacientes."
+    ]
+  }
 }
