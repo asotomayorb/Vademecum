@@ -130,13 +130,16 @@ Puede prolongar el tiempo de sangría y causar complicaciones hemorrágicas. No 
 <details>
 <summary>7. Fuentes</summary>
 
-- ISP Chile, folleto profesional clopidogrel 75 mg.
-- [AHA/ACC 2025, guía de síndrome coronario agudo](https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes%5Ctop-things-to-know).
-- [AHA/ACC 2023, enfermedad coronaria crónica y DAPT tras PCI](https://www.jacc.org/doi/10.1016/j.jacc.2023.04.003).
-- [AHA/ACC 2024, manejo perioperatorio](https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001285).
-- [CPIC 2022, CYP2C19–clopidogrel](https://pmc.ncbi.nlm.nih.gov/articles/PMC9287492/).
-- [EMA, ficha técnica de clopidogrel](https://www.ema.europa.eu/es/documents/product-information/clopidogrel-viatris-epar-product-information_es.pdf).
-- [DailyMed/FDA, embarazo, lactancia y uso pediátrico](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=602d4863-a62e-24d8-e063-6394a90a359e).
-- [DailyMed, ficha de clopidogrel actualizada en diciembre de 2026](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2969deac-274b-4042-9c90-9522e62a979d).
+<p><strong>Fuentes:</strong></p>
+<ul>
+<li>ISP Chile, folleto profesional clopidogrel 75 mg.</li>
+<li><a href="https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes%5Ctop-things-to-know" target="_blank" rel="noreferrer">AHA/ACC 2025, guía de síndrome coronario agudo</a>.</li>
+<li><a href="https://www.jacc.org/doi/10.1016/j.jacc.2023.04.003" target="_blank" rel="noreferrer">AHA/ACC 2023, enfermedad coronaria crónica y DAPT tras PCI</a>.</li>
+<li><a href="https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001285" target="_blank" rel="noreferrer">AHA/ACC 2024, manejo perioperatorio</a>.</li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9287492/" target="_blank" rel="noreferrer">CPIC 2022, CYP2C19–clopidogrel</a>.</li>
+<li><a href="https://www.ema.europa.eu/es/documents/product-information/clopidogrel-viatris-epar-product-information_es.pdf" target="_blank" rel="noreferrer">EMA, ficha técnica de clopidogrel</a>.</li>
+<li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=602d4863-a62e-24d8-e063-6394a90a359e" target="_blank" rel="noreferrer">DailyMed/FDA, embarazo, lactancia y uso pediátrico</a>.</li>
+<li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2969deac-274b-4042-9c90-9522e62a979d" target="_blank" rel="noreferrer">DailyMed, ficha de clopidogrel actualizada en diciembre de 2026</a>.</li>
+</ul>
 
 </details>
