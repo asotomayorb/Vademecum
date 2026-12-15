@@ -453,3 +453,15 @@ Criterios:
 - Validación: cambios de contenido aplicados; falta revisar visualmente tablas en móvil/escritorio y cotejar clínicamente cada pauta con la ficha profesional vigente del producto. No se modificó CSS, HTML ni JavaScript y no se implementó la propuesta de unificación visual.
 - Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
 - Estado: [PENDIENTE: aprobar el esquema de tablas antes de unificar estructura; prueba humana de lectura responsive; revisión clínica independiente y cotejo de dosis con fichas profesionales vigentes].
+
+
+- Instrucción actual: fijar checkpoint y unificar las tablas posológicas de paracetamol oral y clopidogrel por indicación; describir en la respuesta la composición vigente de las secciones clínicas.
+- Checkpoint creado desde `main` antes de los cambios: `checkpoint/before-dose-table-unification-2026-12-15`.
+- Archivos modificados: `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
+- Paracetamol, sección 2: pediatría no neonatal y adultos ahora comparten una tabla oral con columnas de población, dosis por toma, intervalo y máximo en 24 h. Se conserva una única nota pediátrica para conversión de mg a mL con concentración exacta y exclusión de neonatos. La tabla IV por peso permanece independiente; la vía rectal no muestra una pauta universal; ajustes renales/hepáticos siguen separados.
+- Clopidogrel, sección 2: prevención secundaria estable y escenarios de SCA se integraron en una tabla por escenario clínico, carga y mantenimiento. Se mantienen separados duración de doble antiagregación y ajustes/situaciones especiales.
+- Criterio de unificación: se consolidaron solo pautas con columnas y lógica comparables; se conservaron tablas separadas cuando cambian la vía, variables clínicas o finalidad.
+- Composición vigente de las fichas: 1) Uso clínico (clase, indicaciones, presentaciones registradas y advertencias relevantes); 2) Dosis y administración (dosis por población/indicación/vía, intervalo, máximo, duración, administración y ajustes); 3) Poblaciones especiales y contraindicaciones (estado clínico y justificación); 4) Seguridad y monitorización (reacciones adversas, señales de alarma, controles y conducta); 5) Interacciones (combinaciones relevantes y conducta); 6) Sobredosis y toxicidad (evaluación, derivación y manejo cuando aporta valor).
+- Validación: comprobación estática de presencia de ambas tablas unificadas y ausencia de los encabezados redundantes previos. Pendiente revisión visual responsive y validación clínica independiente de dosis.
+- Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
+- Estado: [PENDIENTE: prueba humana de tablas en móvil/escritorio y temas claro/oscuro; revisión clínica independiente y cotejo de dosis con fichas profesionales vigentes].
