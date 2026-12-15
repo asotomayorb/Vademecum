@@ -422,3 +422,14 @@ Criterios:
 - Validación técnica: JSON parseable; 9 comprobaciones estáticas satisfactorias de concentraciones, orden de vías, tablas, jerarquía y estado desactivado de reglas. No se realizó prueba humana en navegador ni validación clínica independiente.
 - Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
 - Estado: [PENDIENTE: cotejar las pautas posológicas tabuladas con la ficha profesional vigente de cada producto exacto; revisión clínica independiente; prueba humana de legibilidad y renderizado de tablas en móvil/escritorio; no activar cálculo automático antes de esas validaciones].
+
+
+- Instrucción actual: fijar checkpoint y uniformar padding/sangrías en los módulos clínicos; depurar los acápites 1 y 2 de paracetamol y clopidogrel.
+- Checkpoint creado desde `main` antes de los cambios: `checkpoint/before-section10-padding-concision-2026-12-15`.
+- Archivos modificados: `styles.css`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
+- Presentación visual: párrafos, tablas y títulos de los módulos reciben padding horizontal mínimo de 10 px; tablas mantienen separación de borde; subtítulos `h2` y `h3` añaden sangría progresiva para mostrar jerarquía. Las listas conservan espacio para sus marcadores y las cajas de poblaciones especiales mantienen su padding propio.
+- Paracetamol: en «1. Uso clínico» se retiraron la nota de disponibilidad y el dato de eliminación que no aportaban a la decisión de uso; se compactaron los enlaces de presentaciones. En «2. Dosis y administración» se eliminó el texto de orden de consulta, se condensaron notas repetitivas y se conservaron instrucciones necesarias para cálculo por concentración, neonatos, intervalos y ajustes.
+- Clopidogrel: en «1. Uso clínico» se retiró el dato de eliminación y se resumió la información de carga/presentación. En «2. Dosis y administración» se eliminó la repetición de equivalencias de carga, manteniendo las pautas por indicación, mantenimiento y duración.
+- Validación estática: comprobado que se retiraron los bloques solicitados, se conservaron las tablas posológicas y se añadieron reglas de padding y sangría. No se realizó prueba visual en navegador ni prueba humana; verificar legibilidad y espaciado en móvil/escritorio.
+- Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
+- Estado: [PENDIENTE: prueba humana de presentación/espaciado en navegador; revisión clínica independiente y cotejo de pautas con fichas profesionales vigentes siguen pendientes].
