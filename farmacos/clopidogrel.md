@@ -10,7 +10,7 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <details>
 <summary>1. Uso clínico</summary>
 
-**Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de CYP2C19. En SCA con PCI, ticagrelor o prasugrel se prefieren sobre clopidogrel cuando no están contraindicados; clopidogrel se utiliza cuando aquellos no son adecuados, no están disponibles o según estrategia clínica (incluida fibrinólisis).
+**Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de la isoenzima CYP2C19 del citocromo P450. En síndrome coronario agudo (SCA) con intervención coronaria percutánea (ICP), ticagrelor o prasugrel se prefieren sobre clopidogrel cuando no están contraindicados; clopidogrel se utiliza cuando aquellos no son adecuados, no están disponibles o según estrategia clínica (incluida fibrinólisis).
 
 **Indicaciones:** prevención de eventos aterotrombóticos tras infarto de miocardio (IM) o accidente cerebrovascular (ACV) isquémico y en enfermedad arterial periférica (EAP); también en síndrome coronario agudo (SCA), según estrategia de manejo y en combinación con ácido acetilsalicílico (AAS) cuando corresponda.
 
@@ -46,9 +46,9 @@ Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg.
 | Contexto | Duración (meses) |
 |---|---:|
 | SCA | 12* |
-| PCI por enfermedad coronaria crónica (no SCA) | 6 |
+| ICP por enfermedad coronaria crónica (no SCA) | 6 |
 | Alto riesgo hemorrágico, anticoagulación concomitante o complicaciones | Individualizar |
-| Monoterapia con clopidogrel | A largo plazo* |
+| Monoterapia con clopidogrel | A largo plazo |
 
 * En SCA, 12 meses es la duración de referencia si no existe alto riesgo hemorrágico. Individualizar según riesgo isquémico y hemorrágico y estrategia clínica. En alto riesgo hemorrágico, definir duración con cardiología. La monoterapia se mantiene a largo plazo mientras persista la indicación vascular y el balance beneficio-riesgo sea favorable.
 
@@ -61,9 +61,9 @@ En SCA con ICP se prefieren ticagrelor o prasugrel cuando sean apropiados; clopi
 **B. Edad avanzada:** no requiere ajuste de dosis por edad. En fragilidad, individualizar riesgo hemorrágico.
 
 **C. Farmacogenética CYP2C19**
-- En SCA y/o PCI, evitar clopidogrel en metabolizadores intermedios o pobres; preferir prasugrel o ticagrelor si no hay contraindicación.
+- En SCA y/o ICP, evitar clopidogrel en metabolizadores intermedios o pobres; preferir prasugrel o ticagrelor si no hay contraindicación.
 - No aumentar empíricamente la dosis para compensar el genotipo.
-- En indicaciones no SCA/no PCI, la evidencia es menos concluyente para metabolizadores intermedios. CPIC orienta la conducta ante un genotipo conocido; no establece genotipado universal.
+- En indicaciones distintas de SCA o ICP, la evidencia es menos concluyente para metabolizadores intermedios. El Consorcio para la Implementación de Farmacogenética Clínica (CPIC) orienta la conducta ante un genotipo conocido; no establece genotipado universal.
 
 **D. Procedimiento quirúrgico**
 - No suspender por cuenta propia, especialmente tras SCA o implante de stent.
