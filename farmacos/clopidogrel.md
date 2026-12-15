@@ -8,13 +8,11 @@ genetica: true
 alertas: [CYP2C19: posible menor efecto antiagregante.]
 ---
 <details>
-<summary>1. Uso clínico y contraindicaciones</summary>
+<summary>1. Uso clínico</summary>
 
 **Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de CYP2C19. En SCA con PCI, ticagrelor o prasugrel se prefieren sobre clopidogrel cuando no están contraindicados; clopidogrel se utiliza cuando aquellos no son adecuados, no están disponibles o según estrategia clínica (incluida fibrinólisis). Si se conoce un fenotipo CYP2C19 intermedio o pobre, consultar la recomendación farmacogenética del módulo 2.
 
 **Indicaciones:** prevención de eventos aterotrombóticos en infarto de miocardio o ACV isquémico recientes y enfermedad arterial periférica establecida; también en síndrome coronario agudo, según estrategia de manejo y en combinación con AAS cuando corresponda.
-
-**Contraindicaciones:** sangrado patológico activo (p. ej., úlcera péptica o hemorragia intracraneal) e hipersensibilidad. El folleto ISP consultado agrega insuficiencia hepática grave; confirmar la ficha vigente del producto utilizado.
 
 **Eliminación:** metabolismo hepático; metabolitos por orina y heces.
 
@@ -24,6 +22,9 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 
 <details>
 <summary>2. Dosis y administración</summary>
+
+**Presentaciones por vía:**
+- **Oral:** comprimidos recubiertos de 75 mg; existen presentaciones de carga de 300 mg según producto/mercado. La disponibilidad local debe verificarse en el registro ISP.
 
 **Mantenimiento habitual:** 75 mg VO cada 24 h. En prevención secundaria (infarto o ACV isquémico previo, enfermedad arterial periférica), iniciar sin dosis de carga; la duración depende de la indicación y del balance isquémico/hemorrágico.
 
@@ -48,8 +49,11 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 </details>
 
 <details>
-<summary>3. Ajustes y poblaciones especiales</summary>
+<summary>3. Poblaciones especiales y contraindicaciones</summary>
 
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Sangrado patológico activo</strong></p><p class="population-reason">Contraindicado, por ejemplo, ante hemorragia intracraneal o úlcera péptica sangrante.</p></div>
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hipersensibilidad al clopidogrel</strong></p><p class="population-reason">Contraindicación por riesgo de reacción de hipersensibilidad.</p></div>
+<div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Insuficiencia hepática grave</strong></p><p class="population-reason">Contraindicación indicada en el folleto ISP consultado; confirmar la ficha técnica vigente del producto.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Adulto mayor/frágil</strong></p><p class="population-reason">No requiere ajuste de dosis por edad; en pacientes frágiles individualizar el riesgo hemorrágico según comorbilidad, antecedentes y tratamientos concomitantes.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Insuficiencia renal</strong></p><p class="population-reason">La experiencia clínica es limitada y puede coexistir disfunción plaquetaria urémica, lo que aumenta la vulnerabilidad al sangrado.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Hepatopatía</strong></p><p class="population-reason">Puede coexistir alteración de la hemostasia, aumentando el riesgo de sangrado.</p></div>
