@@ -32,10 +32,10 @@ alertas: []
 
 ### I. Vía oral
 
-| Población | Dosis por toma | Intervalo | Máximo en 24 h |
-|---|---:|---:|---:|
-| Pediatría no neonatal | 10–15 mg/kg | Cada 4–6 h | 60 mg/kg |
-| Adultos | 500–1.000 mg | Cada 4–6 h según necesidad | 3.000 mg |
+| Población | Dosis | Intervalo (h) | Máximo (24 h) | Duración |
+|---|---:|---:|---:|---|
+| Pediatría no neonatal | 10–15 mg/kg | 4–6 | 60 mg/kg | Menor tiempo necesario; reevaluar si persiste |
+| Adultos | 500–1.000 mg | 4–6, según necesidad | 3.000 mg | Menor tiempo necesario; reevaluar si persiste |
 
 - En pediatría, calcular el volumen solo con la concentración exacta: mL = dosis (mg) ÷ concentración (mg/mL). No aplicar esta pauta a neonatos.
 
@@ -43,18 +43,15 @@ alertas: []
 
 ### II. Vía intravenosa
 
-| Peso / condición | Dosis por administración | Máximo en 24 h |
-|---|---:|---:|
-| ≤10 kg | 7,5 mg/kg | 30 mg/kg |
-| >10–33 kg | 15 mg/kg | 60 mg/kg, máximo 2.000 mg |
-| >33–50 kg | 15 mg/kg | 60 mg/kg, máximo 3.000 mg |
-| >50 kg, con factores de riesgo hepático | 1.000 mg | 3.000 mg |
-| >50 kg, sin factores de riesgo hepático | 1.000 mg | 4.000 mg |
+| Peso / condición | Dosis | Intervalo mínimo (h) | Máximo (24 h) | Duración |
+|---|---:|---:|---:|---|
+| ≤10 kg | 7,5 mg/kg | 4 | 30 mg/kg | Menor tiempo necesario; reevaluar diariamente |
+| >10–33 kg | 15 mg/kg | 4 | 60 mg/kg, máximo 2.000 mg | Menor tiempo necesario; reevaluar diariamente |
+| >33–50 kg | 15 mg/kg | 4 | 60 mg/kg, máximo 3.000 mg | Menor tiempo necesario; reevaluar diariamente |
+| >50 kg, con factores de riesgo hepático | 1.000 mg | 4 | 3.000 mg | Menor tiempo necesario; reevaluar diariamente |
+| >50 kg, sin factores de riesgo hepático | 1.000 mg | 4 | 4.000 mg | Menor tiempo necesario; reevaluar diariamente |
 
-**Administración IV**
-- Intervalo mínimo: 4 h; máximo 4 dosis en 24 h.
-- ClCr ≤30 mL/min: intervalo mínimo 6 h.
-- Infundir en 15 min.
+**Administración IV:** infundir en 15 min. Máximo 4 administraciones en 24 h. Si ClCr ≤30 mL/min, ampliar el intervalo mínimo a 6 h.
 
 ### III. Vía rectal
 
@@ -64,10 +61,10 @@ No se establece una pauta rectal universal en esta ficha. La dosis debe definirs
 
 **A. Función renal (pauta oral de ficha técnica específica)**
 
-| ClCr | Dosis | Intervalo |
+| ClCr | Dosis | Intervalo (h) |
 |---|---:|---:|
-| 10–50 mL/min | 500 mg | Cada 6 h |
-| <10 mL/min | 500 mg | Cada 8 h |
+| 10–50 mL/min | 500 mg | 6 |
+| <10 mL/min | 500 mg | 8 |
 
 Para IV, aplicar el intervalo mínimo indicado para esa solución (ClCr ≤30 mL/min: 6 h); no trasladar umbrales entre vías. ClCr no es intercambiable con VFG/eGFR.
 
@@ -134,4 +131,9 @@ La sobredosis puede causar lesión hepática grave, inicialmente con pocos sínt
 
 </details>
 
+<details>
+<summary>7. Fuentes</summary>
+
 <div class="source-note"><strong>Fuentes:</strong> ISP Chile, folleto profesional Panadol Adultos 500 mg (referencia histórica); <a href="https://www.medicines.org.uk/emc/product/100803/smpc" target="_blank" rel="noreferrer">SmPC, paracetamol IV 10 mg/ml (actualización 2025; dosis por peso, intervalos y advertencias)</a>; <a href="https://www.medicines.org.uk/emc/product/2853/smpc" target="_blank" rel="noreferrer">SmPC, paracetamol oral (ajustes renales/hepáticos y peso bajo)</a>; <a href="https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen" target="_blank" rel="noreferrer">FDA, seguridad del paracetamol</a>; <a href="https://iris.who.int/bitstream/handle/10665/381804/9789240111110-eng.pdf?isAllowed=y&sequence=2" target="_blank" rel="noreferrer">OMS, guía clínica sobre paracetamol en embarazo, lactancia e insuficiencia renal</a>; <a href="https://www2.healthservice.hse.ie/organisation/nqpsd/pst/safety-supplements/paracetamol-dosing-for-adult-patients-under-50-kg-and-those-with-additional-risk-factors-for-hepatotoxicity/" target="_blank" rel="noreferrer">HSE Irlanda, bajo peso y factores de hepatotoxicidad</a>; <a href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021539s021lbl.pdf" target="_blank" rel="noreferrer">FDA, acetilcisteína IV y evaluación de sobredosis (2025)</a>; <a href="https://www.bmj.com/content/393/bmj-2025-085033.full.pdf" target="_blank" rel="noreferrer">BMJ 2026, manejo de toxicidad por paracetamol</a>.</div>
+
+</details>
