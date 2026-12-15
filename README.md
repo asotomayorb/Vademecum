@@ -475,3 +475,13 @@ Criterios:
 - Validación técnica: sintaxis de `app.js` comprobada y sustituciones estructurales verificadas. Pendiente comprobación visual responsive y prueba humana en navegador.
 - Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
 - Estado: [PENDIENTE: prueba humana de jerarquía visual y etiquetas en móvil/escritorio; revisión clínica independiente y cotejo de fichas vigentes siguen pendientes].
+
+
+- Instrucción actual: fijar checkpoint, equilibrar el espacio vertical del buscador y presentar el inventario visual de «2. Dosis y administración» antes de rediseñar el módulo.
+- Checkpoint creado desde `main` antes del ajuste: `checkpoint/before-search-spacing-dose-outline-2026-12-15`.
+- Archivos modificados: `styles.css` y `README.md`.
+- Buscador: se establece un margen exterior superior e inferior de 17 px; se elimina el margen superior independiente del encabezado «Resultados». El espacio queda equilibrado y equivale aproximadamente a la mitad de la separación anterior entre buscador y resultados.
+- Esquema de «2. Dosis y administración» presentado para revisión, sin cambios en las fichas: identificar escenario/población; vía y presentación; dosis por toma (unidad y base de cálculo); intervalo/frecuencia; máximo por periodo; duración; ajustes por condiciones del paciente; preparación/conversión de volumen; forma y velocidad de administración; restricciones, condiciones y advertencias operativas. La aplicabilidad de cada elemento depende de la pauta y no todos deben forzarse en una tabla única.
+- Validación técnica: ajuste CSS localizado; pendiente comprobación visual responsive en navegador.
+- Render: Static Site con auto deploy; sin cambios de variables de entorno, dependencias ni comandos build/start.
+- Estado: [PENDIENTE: validar visualmente el espaciado del buscador y acordar la jerarquía visual del módulo 2 antes de modificar las fichas].
