@@ -147,13 +147,13 @@ function applyTagFilter(tag,type,drug=null){
    state.fn=tag;$("#functionFilter").value=tag;
   }
  }
- render();syncTagStates();
+ render();syncTagStates();syncCustomDropdowns();
 }
 function refreshFunctionFilter(){
  const select=$("#functionFilter");
  const previous=state.fn;select.replaceChildren();
  const placeholder=document.createElement("option");placeholder.value="";
- placeholder.textContent=state.category?"Todas las funciones":"Todas";
+ placeholder.textContent="Todas";
  select.append(placeholder);select.disabled=false;
  const groupCode=categoryGroupMap[state.category];
  const transversalFunctions=transversalCategoryFunctions[state.category];
