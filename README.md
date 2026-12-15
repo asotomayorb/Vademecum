@@ -532,3 +532,11 @@ Criterios:
 - Validación técnica: JSON parseable y tablas/jerarquía de clopidogrel verificadas estáticamente. No se realizó prueba humana ni revisión clínica independiente de las dosis y duraciones.
 - Render: Static Site con auto deploy; no requiere cambios de variables de entorno, dependencias ni comandos build/start.
 - Estado: [PENDIENTE: cotejo clínico independiente de dosis, carga, mantenimiento, duración y criterios de individualización; prueba humana responsive; validar cada regla y presentación antes de habilitar cálculos].
+
+
+- Instrucción actual: retirar datos repetidos de las tablas de clopidogrel y eliminar el uso de asteriscos en tablas.
+- Archivos modificados: `farmacos/clopidogrel.md` y `README.md`.
+- Clopidogrel, módulo 2: se retiraron de la tabla los valores comunes de mantenimiento (75 mg) e intervalo (24 h), que ahora se indican una sola vez debajo de la tabla. Se eliminaron todos los asteriscos de la tabla de duración y su nota asociada; la duración de referencia para SCA queda expresada directamente como 12 meses, con la individualización explicada en texto.
+- Validación estática: comprobado que la tabla ya no repite mantenimiento/intervalo y que no quedan asteriscos en las tablas ni la nota marcada.
+- Render: Static Site con auto deploy; sin cambios de variables de entorno, dependencias ni comandos build/start.
+- Estado: [PENDIENTE: cotejo clínico independiente de dosis, carga, mantenimiento, duración y criterios de individualización; prueba humana responsive; validar cada regla y presentación antes de habilitar cálculos].
