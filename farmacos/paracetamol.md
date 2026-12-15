@@ -14,7 +14,7 @@ alertas: []
 
 **Indicaciones:** alivio sintomático del dolor leve a moderado y reducción de la fiebre.
 
-**Presentaciones registradas en Chile (concentración por unidad):**
+**Presentaciones:**
 
 | Vía | Presentación | Concentración / contenido |
 |---|---|---|
@@ -24,8 +24,6 @@ alertas: []
 | Rectal | Supositorios infantiles | **125 mg** |
 
 **Advertencia:** la sobredosis puede causar hepatotoxicidad grave. Considerar el aporte de todas las formulaciones y vías.
-
-**Fuentes de presentaciones:** [ISP oral 500 mg](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-4001%2F25), [oral 1 g](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-25228%2F25), [jarabe](https://www.farmaciasdechile.cl/medicamento/F-5871__10/paracetamol-jarabe-120-mg-5-ml), [IV](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-24073%2F23) y [rectal](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-4002%2F25).
 
 </details>
 
