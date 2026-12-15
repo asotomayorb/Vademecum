@@ -552,3 +552,12 @@ Criterios:
 - Validación estática: comprobado que el pie contiene solo aviso y enlace, y que la distribución usa alineación opuesta; pendiente revisión visual responsive en navegador.
 - Render: Static Site con auto deploy; sin cambios de variables de entorno, dependencias ni comandos build/start.
 - Estado: [PENDIENTE: elegir redacción final del aviso y comprobar visualmente el pie en móvil/escritorio; prueba humana y revisión clínica independiente del proyecto siguen pendientes].
+
+- Instrucción actual: fijar checkpoint y hacer que el selector «Categoría» conserve el color de la etiqueta elegida después de seleccionar una opción.
+- Checkpoint creado desde `main` antes del cambio: `checkpoint/before-category-selector-color-persistence-2026-12-15`.
+- Archivos modificados: `app.js`, `styles.css` y `README.md`.
+- Selector de categoría: el control cerrado adopta el color de fondo, texto y borde de la categoría seleccionada; al limpiar o volver a «Todas» retira las clases cromáticas anteriores. Se mantienen los colores de las opciones del menú y el estado seleccionado.
+- Tema oscuro: se conserva el tratamiento cromático atenuado ya aplicado a las etiquetas de categoría.
+- Validación estática: sintaxis JavaScript parseable; sincronización de clases verificada; se añadieron reglas para las 15 categorías y el tema oscuro. Pendiente prueba visual en navegador, móvil/escritorio y ambos temas.
+- Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
+- Estado: [PENDIENTE: prueba humana del selector en móvil/escritorio y temas claro/oscuro; revisión clínica independiente y cotejo de fichas vigentes siguen pendientes].
