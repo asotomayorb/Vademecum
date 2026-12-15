@@ -60,7 +60,7 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 5. **Listado:** nombre del medicamento, vía alineada a la derecha y etiquetas de categoría seguidas inmediatamente por las de función, en una misma línea flexible; todas son controles seleccionables para filtrar.
 6. **Cabecera de ficha:** nombre, vía a la derecha y etiquetas seleccionables de categoría seguidas por funciones en la misma línea flexible; sin rótulo “Ficha farmacológica”.
 7. **Alerta contextual:** mensaje breve, solo cuando aplica. El detalle y la conducta se desarrollan en Generalidades.
-8. **Módulos clínicos:** seis acordeones: “1. Uso clínico y contraindicaciones”, “2. Dosis y administración”, “3. Ajustes y poblaciones especiales”, “4. Seguridad y monitorización”, “5. Interacciones” y “6. Sobredosis y toxicidad”.
+8. **Módulos clínicos:** seis acordeones: “1. Uso clínico”, “2. Dosis y administración”, “3. Poblaciones especiales y contraindicaciones”, “4. Seguridad y monitorización”, “5. Interacciones” y “6. Sobredosis y toxicidad”.
 9. **Uso clínico y contraindicaciones:** clase, indicaciones, contraindicaciones y advertencias diferenciadas; farmacocinética solo cuando cambie la conducta clínica.
 10. **Ajustes y poblaciones especiales:** cada condición muestra estado, explicación breve del motivo clínico y una caja de leyenda diferenciada visualmente. Verde: uso aceptable según indicación; amarillo: precaución; rojo: contraindicado; gris: evidencia insuficiente/no establecida.
 11. **Seguridad y monitorización:** reacciones adversas frecuentes y graves, señales de alarma, controles y conducta; evitar controles rutinarios innecesarios.
@@ -71,7 +71,7 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 
 - Las etiquetas de categorías sistémicas usan una paleta diferenciada por categoría, consistente en tarjetas y cabecera de ficha. Las etiquetas de categoría y función son seleccionables: activan el filtro correspondiente; al volver a pulsar la etiqueta seleccionada, se limpia ese filtro.
 - El bloque «Alerta» solo se crea cuando la ficha contiene una alerta no vacía. El parser YAML convierte `[]` en un arreglo vacío real, por lo que paracetamol no muestra el bloque.
-- Uso clínico y contraindicaciones separa indicaciones, contraindicaciones y advertencias. Evitar repetir las contraindicaciones en Poblaciones especiales.
+- Uso clínico contiene indicaciones y contexto terapéutico. Las contraindicaciones se trasladan a «Poblaciones especiales y contraindicaciones», donde se presentan con estado rojo y justificación; evitar duplicarlas.
 - Dosis y administración presenta dosis, intervalo, máximo, vía, duración, preparación/velocidad cuando corresponda y condiciones concretas para cada pauta; no usar referencias genéricas como «seguir pauta específica» si la vía está ofrecida.
 - En poblaciones especiales, cada condición se presenta en una caja breve con círculo de estado, nombre en negrita y justificación clínica. Los fondos distinguen estados (verde, amarillo, rojo y gris); la leyenda queda dentro de una caja independiente con fondo de acento. No usar viñetas.
 - Los acordeones de cada ficha son excluyentes: abrir uno cierra el anterior. Los párrafos dentro de los módulos tienen padding horizontal de 10 px respecto de los bordes de su contenedor.
@@ -169,6 +169,18 @@ Criterios:
 - La lista es un vocabulario de navegación ampliable, no un sustituto de la clasificación ATC completa ni una afirmación de que todas las funciones tengan fichas.
 
 ## Bitácora
+
+- Instrucción actual: fijar checkpoint y mejorar el comportamiento de filtros, estructura de contraindicaciones, presentaciones por vía y evaluar filtros clínicos basados en características del paciente.
+- Checkpoint creado desde `main` antes de los cambios: `checkpoint/before-patient-filters-presentations-2026-12-14`.
+- Archivos modificados: `app.js`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md` y `README.md`.
+- Filtros: deseleccionar una categoría limpia también la función dependiente; el selector de funciones se ordena alfabéticamente. Con Categoría «Todas» quedan disponibles las 39 funciones del vocabulario; al elegir una función se activa una categoría asociada al medicamento para mantener coherencia jerárquica. Las funciones sin ficha compatible siguen deshabilitadas cuando se ha elegido una categoría concreta.
+- Fichas: módulos renombrados a «1. Uso clínico» y «3. Poblaciones especiales y contraindicaciones». Las contraindicaciones se trasladaron al módulo 3 con estado y explicación; no se repiten en Uso clínico.
+- Presentaciones: paracetamol incluye formas orales, solución IV y supositorios; clopidogrel, comprimidos orales. Se mantienen dosis en un acápite separado por vía/peso; no se repiten dosis por forma farmacéutica cuando dependen de concentración, liberación o ficha técnica concreta. La disponibilidad local debe cotejarse con el registro ISP de cada producto.
+- Evaluación de filtros de paciente: el contenido actual permite una primera capa de alertas por características, pero no un calculador fiable. Las fichas tienen texto libre y pautas parciales, sin un esquema normalizado completo por edad, peso, función renal/hepática, embarazo, comorbilidades, formulación y concentración. Para una futura función segura se requiere estructurar reglas por principio activo y presentación, umbrales/unidades, dosis por toma y máximos acumulados, contraindicaciones y precedencia de alertas; diferenciar ClCr de VFG/eGFR y no inferir dosis cuando falten datos. Propuesta: implementar primero un verificador de elegibilidad/alertas con explicación y fuente; habilitar cálculo de dosis solo para pautas completas, validadas por presentación y revisión clínica independiente. No se implementó aún automatización de dosis.
+- Validación técnica: cambios localizados en JavaScript y Markdown; pendiente ejecutar pruebas de navegador para selección/deselección de etiquetas y menús personalizados. Pendiente revisión clínica y regulatoria de presentaciones y contraindicaciones frente a ficha ISP vigente de cada producto.
+- Render: Static Site con auto deploy; sin cambios de variables de entorno, dependencias ni comandos build/start.
+- Estado: [PENDIENTE: prueba humana de filtros; cotejo ISP por presentación; validación clínica independiente; definir esquema estructurado antes de implementar filtros de paciente o cálculo de dosis].
+
 
 - Instrucción actual: fijar checkpoint y continuar la auditoría clínica de dosis por vía/peso para paracetamol y duración, farmacogenética y conducta clínica para clopidogrel.
 - Checkpoint creado desde `main`: `checkpoint/before-dose-clinical-evidence-pass-2026-12-14`.
