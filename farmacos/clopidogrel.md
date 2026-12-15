@@ -12,7 +12,7 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 
 **Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de CYP2C19. En SCA con PCI, ticagrelor o prasugrel se prefieren sobre clopidogrel cuando no están contraindicados; clopidogrel se utiliza cuando aquellos no son adecuados, no están disponibles o según estrategia clínica (incluida fibrinólisis).
 
-**Indicaciones:** prevención de eventos aterotrombóticos en infarto de miocardio o ACV isquémico recientes y enfermedad arterial periférica establecida; también en síndrome coronario agudo, según estrategia de manejo y en combinación con AAS cuando corresponda.
+**Indicaciones:** prevención de eventos aterotrombóticos tras infarto de miocardio (IM) o accidente cerebrovascular (ACV) isquémico y en enfermedad arterial periférica (EAP); también en síndrome coronario agudo (SCA), según estrategia de manejo y en combinación con ácido acetilsalicílico (AAS) cuando corresponda.
 
 **Presentación:**
 
@@ -29,30 +29,30 @@ Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg.
 <details>
 <summary>2. Dosis y administración</summary>
 
-### I. Vía oral
+### Dosis según indicación
 
 | Escenario clínico | Dosis de carga |
 |---|---:|
-| Prevención secundaria estable (IM/ACV isquémico previo o enfermedad arterial periférica) | - |
-| SCA: manejo médico, sin fibrinólisis ni PCI | 300 mg |
-| SCA: PCI | 600 mg |
-| STEMI con fibrinólisis, edad ≤75 años | 300 mg |
-| STEMI con fibrinólisis, edad >75 años | - |
+| Prevención secundaria estable (IM/ACV isquémico previo o EAP) | No indicada |
+| SCA: manejo médico, sin fibrinólisis ni intervención coronaria percutánea (ICP) | 300 mg |
+| SCA: ICP | 600 mg |
+| Infarto agudo de miocardio con elevación del segmento ST (IAMCEST) tratado con fibrinólisis, edad ≤75 años | 300 mg |
+| IAMCEST tratado con fibrinólisis, edad >75 años | No administrar carga |
 
-**Mantenimiento:** 75 mg VO cada 24 h. Confirmar la indicación y la estrategia antitrombótica antes de administrar.
+**Mantenimiento:** 75 mg por vía oral cada 24 h. Confirmar la indicación y la estrategia antitrombótica antes de administrar.
 
-### II. Duración de doble antiagregación (AAS + P2Y₁₂)
+### II. Duración de doble antiagregación plaquetaria (AAS + inhibidor P2Y₁₂)
 
-| Contexto | Duración DAPT (meses) |
+| Contexto | Duración (meses) |
 |---|---:|
 | SCA | 12* |
 | PCI por enfermedad coronaria crónica (no SCA) | 6 |
-| Alto riesgo hemorrágico, anticoagulación concomitante o complicaciones | - |
-| Monoterapia | - |
+| Alto riesgo hemorrágico, anticoagulación concomitante o complicaciones | Individualizar |
+| Monoterapia con clopidogrel | A largo plazo* |
 
-* En SCA, 12 meses es la duración de referencia si no existe alto riesgo hemorrágico. Individualizar según riesgo isquémico/hemorrágico y estrategia clínica. En alto riesgo hemorrágico, definir duración con cardiología. La monoterapia puede mantenerse a largo plazo según indicación vascular.
+* En SCA, 12 meses es la duración de referencia si no existe alto riesgo hemorrágico. Individualizar según riesgo isquémico y hemorrágico y estrategia clínica. En alto riesgo hemorrágico, definir duración con cardiología. La monoterapia se mantiene a largo plazo mientras persista la indicación vascular y el balance beneficio-riesgo sea favorable.
 
-En SCA con PCI se prefieren ticagrelor o prasugrel cuando sean apropiados; clopidogrel se reserva para situaciones en que aquellos no sean adecuados, no estén disponibles o según estrategia clínica.
+En SCA con ICP se prefieren ticagrelor o prasugrel cuando sean apropiados; clopidogrel se utiliza cuando aquellos no son adecuados, no están disponibles o la estrategia clínica lo indica.
 
 ### III. Ajustes y situaciones especiales
 
@@ -67,7 +67,7 @@ En SCA con PCI se prefieren ticagrelor o prasugrel cuando sean apropiados; clopi
 
 **D. Procedimiento quirúrgico**
 - No suspender por cuenta propia, especialmente tras SCA o implante de stent.
-- Si una intervención electiva exige interrupción, coordinar con cardiología, cirugía y anestesia. Habitualmente suspender 5 días (algunas fichas/guías: 5–7 días) antes, solo si el riesgo hemorrágico lo justifica.
+- Si una intervención electiva exige interrupción, coordinar con cardiología, cirugía y anestesia. Habitualmente suspender 5 días antes; considerar 5–7 días según riesgo hemorrágico y procedimiento.
 - Reiniciar cuando la hemostasia sea adecuada y el equipo lo indique.
 
 </details>
@@ -89,7 +89,7 @@ En SCA con PCI se prefieren ticagrelor o prasugrel cuando sean apropiados; clopi
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Hepatopatía</strong></p><p class="population-reason">Puede coexistir alteración de la hemostasia, aumentando el riesgo de sangrado.</p></div>
 <div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Sangrado patológico activo</strong></p><p class="population-reason">Contraindicado, por ejemplo, ante hemorragia intracraneal o úlcera péptica sangrante.</p></div>
 <div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hipersensibilidad al clopidogrel</strong></p><p class="population-reason">Contraindicación por riesgo de reacción de hipersensibilidad.</p></div>
-<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Insuficiencia hepática grave</strong></p><p class="population-reason">Contraindicación indicada en el folleto ISP consultado; confirmar la ficha técnica vigente del producto.</p></div>
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Insuficiencia hepática grave</strong></p><p class="population-reason">Contraindicada en insuficiencia hepática grave.</p></div>
 <div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Embarazo</strong></p><p class="population-reason">Los datos humanos publicados no muestran una señal clara de daño fetal; ponderar beneficio materno y riesgo hemorrágico, especialmente cerca del parto.</p></div>
 <div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Lactancia</strong></p><p class="population-reason">No hay datos suficientes sobre presencia en leche humana; considerar necesidad materna, beneficios de lactancia y posible riesgo para el lactante.</p></div>
 <div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Menores de 18 años</strong></p><p class="population-reason">Seguridad y eficacia no establecidas para uso rutinario en población pediátrica.</p></div>
@@ -100,13 +100,13 @@ En SCA con PCI se prefieren ticagrelor o prasugrel cuando sean apropiados; clopi
 <details>
 <summary>4. Seguridad y monitorización</summary>
 
-**Reacciones adversas comunes descritas en el folleto ISP consultado:** dispepsia, dolor abdominal y diarrea. Infrecuentes: cefalea, mareos, náuseas, rash y prurito.
+**Reacciones adversas:** dispepsia, dolor abdominal y diarrea; también pueden presentarse cefalea, mareos, náuseas, exantema y prurito.
 
 **Sangrado:** vigilar melena, hematemesis, hematuria, epistaxis persistente, hematomas extensos o sangrado que no cede. Hemorragia activa importante, síntomas neurológicos súbitos, síncope o inestabilidad hemodinámica requieren evaluación urgente. No suspender automáticamente ante hematomas menores; valorar gravedad, causa y riesgo de trombosis del stent.
 
-**PTT (muy rara, potencialmente mortal):** sospechar ante trombocitopenia/anemia hemolítica, púrpura, palidez o ictericia, fiebre, síntomas neurológicos o deterioro renal. Requiere evaluación y tratamiento urgente.
+**Púrpura trombótica trombocitopénica (PTT; muy rara y potencialmente mortal):** sospechar ante trombocitopenia/anemia hemolítica, púrpura, palidez o ictericia, fiebre, síntomas neurológicos o deterioro renal. Requiere evaluación y tratamiento urgente.
 
-**Hemograma/plaquetas:** solicitar ante sangrado, anemia, fiebre/infección inexplicada o sospecha de PTT; no se establece control seriado universal en todo paciente asintomático.
+**Hemograma y recuento de plaquetas:** solicitar ante sangrado, anemia, fiebre/infección inexplicada o sospecha de PTT; no se establece control seriado universal en todo paciente asintomático.
 
 </details>
 
@@ -114,8 +114,8 @@ En SCA con PCI se prefieren ticagrelor o prasugrel cuando sean apropiados; clopi
 <summary>5. Interacciones</summary>
 
 - **Omeprazol y esomeprazol:** pueden reducir el efecto antiagregante.
-- **AINE, anticoagulantes, AAS y otros antiagregantes:** aumentan el riesgo hemorrágico.
-- **ISRS/IRSN:** pueden aumentar el sangrado.
+- **Antiinflamatorios no esteroideos (AINE), anticoagulantes, AAS y otros antiagregantes:** aumentan el riesgo hemorrágico.
+- **Inhibidores selectivos de la recaptación de serotonina (ISRS) e inhibidores de la recaptación de serotonina y noradrenalina (IRSN):** pueden aumentar el sangrado.
 - **Opioides:** pueden reducir o retrasar la absorción oral en fase aguda.
 
 </details>
@@ -130,7 +130,6 @@ Puede prolongar el tiempo de sangría y causar complicaciones hemorrágicas. No 
 <details>
 <summary>7. Fuentes</summary>
 
-<p><strong>Fuentes:</strong></p>
 <ul>
 <li>ISP Chile, folleto profesional clopidogrel 75 mg.</li>
 <li><a href="https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes%5Ctop-things-to-know" target="_blank" rel="noreferrer">AHA/ACC 2025, guía de síndrome coronario agudo</a>.</li>
