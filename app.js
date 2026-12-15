@@ -34,10 +34,10 @@ function render(){
  items.forEach(d=>{
   const b=document.createElement("div");b.className="drug-card"+(state.active===d.slug?" active":"");
   b.setAttribute("role","button");b.setAttribute("tabindex","0");
-  b.innerHTML='<span class="drug-card-main"><strong></strong><small class="route"></small></span><span class="tags taxonomy-tags"></span>';
+  b.innerHTML='<span class="drug-card-main"><span class="drug-card-title"><strong></strong><span class="tags category-tags"></span></span><small class="route"></small></span><span class="tags function-tags"></span>';
   b.querySelector("strong").textContent=d.nombre;b.querySelector(".route").textContent=d.vias.join(" · ");
-  orderedTags(d.categorias,"category").forEach(t=>b.querySelector(".taxonomy-tags").append(makeTag(t,"category")));
-  orderedTags(d.funciones,"function").forEach(t=>b.querySelector(".taxonomy-tags").append(makeTag(t,"function",d)));
+  orderedTags(d.categorias,"category").forEach(t=>b.querySelector(".category-tags").append(makeTag(t,"category")));
+  orderedTags(d.funciones,"function").forEach(t=>b.querySelector(".function-tags").append(makeTag(t,"function",d)));
   b.addEventListener("click",()=>select(d.slug));
   b.addEventListener("keydown",e=>{if(e.target===b&&(e.key==="Enter"||e.key===" ")){e.preventDefault();select(d.slug);}});
   $("#drugList").append(b);
