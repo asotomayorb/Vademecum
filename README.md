@@ -433,3 +433,12 @@ Criterios:
 - Validación estática: comprobado que se retiraron los bloques solicitados, se conservaron las tablas posológicas y se añadieron reglas de padding y sangría. No se realizó prueba visual en navegador ni prueba humana; verificar legibilidad y espaciado en móvil/escritorio.
 - Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
 - Estado: [PENDIENTE: prueba humana de presentación/espaciado en navegador; revisión clínica independiente y cotejo de pautas con fichas profesionales vigentes siguen pendientes].
+
+
+- Instrucción actual: fijar checkpoint y aplicar color suave a los encabezados de las tablas clínicas.
+- Checkpoint creado desde `main` antes del cambio: `checkpoint/before-table-header-colors-2026-12-15`.
+- Archivos modificados: `styles.css` y `README.md`.
+- Tablas: encabezados con fondo verde azulado pálido, texto de contraste y borde inferior diferenciado; en tema oscuro se usa una variante más profunda y legible. El cuerpo de las tablas permanece sin tintes adicionales.
+- Validación estática: reglas CSS para encabezados de tablas añadidas tanto en tema claro como oscuro. Pendiente comprobar visualmente en móvil/escritorio y en ambos temas.
+- Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
+- Estado: [PENDIENTE: prueba humana del color y contraste de encabezados de tablas en móvil/escritorio y temas claro/oscuro; revisión clínica independiente y cotejo de fichas vigentes continúan pendientes].
