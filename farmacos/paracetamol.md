@@ -37,7 +37,7 @@ alertas: []
 | Pediatría no neonatal | 10–15 mg/kg | 60 mg/kg |
 | Adultos | 500–1.000 mg | 3.000 mg |
 
-**Intervalo:** 4–6 h (adultos, según necesidad). No aplicar esta pauta a neonatos.
+**Intervalo:** 4–6 h; respetar el máximo diario de cada población. En adultos, administrar según necesidad. No aplicar esta pauta a neonatos.
 
 
 
@@ -51,7 +51,7 @@ alertas: []
 | >50 kg, con factores de riesgo hepático | 1.000 mg | 3.000 mg |
 | >50 kg, sin factores de riesgo hepático | 1.000 mg | 4.000 mg |
 
-**Intervalo:** mínimo 4 h; si ClCr ≤30 mL/min, mínimo 6 h. Máximo 4 administraciones en 24 h. **Administración:** infundir en 15 min.
+**Intervalo:** mínimo 4 h; si el aclaramiento de creatinina (ClCr) es ≤30 mL/min, mínimo 6 h. Máximo 4 administraciones en 24 h. **Administración:** infundir en 15 min.
 
 ### III. Vía rectal
 
@@ -66,7 +66,7 @@ No se establece una pauta rectal universal en esta ficha. La dosis debe definirs
 | 10–50 mL/min | 500 mg | 6 |
 | <10 mL/min | 500 mg | 8 |
 
-El aclaramiento de creatinina (ClCr) no es intercambiable con la velocidad de filtración glomerular (VFG). Para la vía intravenosa, aplicar el ajuste de intervalo indicado en su pauta; no trasladar umbrales entre vías.
+El ClCr no es intercambiable con la velocidad de filtración glomerular (VFG). Para la vía intravenosa, aplicar el ajuste de intervalo indicado en su pauta; no trasladar umbrales entre vías.
 
 **B. Bajo peso y riesgo hepático**
 - Peso <50 kg, hepatopatía, alcoholismo crónico, malnutrición o deshidratación: reducir la dosis y/o prolongar el intervalo según el riesgo clínico.
