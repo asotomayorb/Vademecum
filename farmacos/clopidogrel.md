@@ -31,18 +31,11 @@ Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg. [Registro ISP
 
 ### I. Vía oral
 
-**A. Prevención secundaria estable (IM/ACV isquémico previo o enfermedad arterial periférica)**
-
-| Edad | Dosis de inicio | Mantenimiento |
-|---|---|---|
-| Adultos | Sin dosis de carga | 75 mg cada 24 h |
-
-**B. Síndrome coronario agudo (SCA)**
-
-| Escenario | Dosis de carga | Mantenimiento |
+| Escenario clínico | Dosis de carga | Mantenimiento |
 |---|---:|---:|
-| Manejo médico, sin fibrinólisis ni PCI | 300 mg | 75 mg cada 24 h |
-| PCI | 600 mg | 75 mg cada 24 h |
+| Prevención secundaria estable (IM/ACV isquémico previo o enfermedad arterial periférica) | Sin carga | 75 mg cada 24 h |
+| SCA: manejo médico, sin fibrinólisis ni PCI | 300 mg | 75 mg cada 24 h |
+| SCA: PCI | 600 mg | 75 mg cada 24 h |
 | STEMI con fibrinólisis, edad ≤75 años | 300 mg | 75 mg cada 24 h |
 | STEMI con fibrinólisis, edad >75 años | Sin carga | 75 mg cada 24 h |
 
