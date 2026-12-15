@@ -55,7 +55,7 @@
 .status-legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:10px;color:var(--muted);margin-top:12px}
 .status-legend span{white-space:nowrap}
 .source-note{font-size:10px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin-top:20px}.no-results{padding:18px;border:1px dashed var(--line);border-radius:8px;color:var(--muted);font-size:12px}
-footer{display:flex;justify-content:space-between;gap:14px;padding:30px 0;margin-top:28px;border-top:1px solid var(--line);font-size:10px;color:var(--muted)}footer a{color:var(--accent);text-decoration:none}
+footer{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:30px 0;margin-top:28px;border-top:1px solid var(--line);font-size:10px;color:var(--muted)}footer>span{margin-right:auto}footer a{margin-left:auto;color:var(--accent);text-decoration:none}
 @media(max-width:760px){.hero{padding:30px 0 20px}.filters{display:grid;grid-template-columns:1fr}.section-head{margin-top:28px}.section-head>.muted{display:none}.content-grid{grid-template-columns:1fr}.drug-list{grid-template-columns:repeat(2,1fr)}.drug-detail{padding:18px}footer{flex-wrap:wrap}}
 @media(max-width:520px){.drug-list{grid-template-columns:1fr}.drug-card-main{align-items:center}.detail-title-row{align-items:flex-start}.detail-title-row h2{font-size:25px}.detail-route{max-width:42%}.search-panel{padding:13px}.searchbox kbd{display:none}.search-row{gap:8px}.search-reset{flex-basis:36px;width:36px;height:36px}}
 
