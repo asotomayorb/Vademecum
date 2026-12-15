@@ -37,7 +37,7 @@ alertas: []
 | Pediatría no neonatal | 10–15 mg/kg | 4–6 | 60 mg/kg | Menor tiempo necesario; reevaluar si persiste |
 | Adultos | 500–1.000 mg | 4–6, según necesidad | 3.000 mg | Menor tiempo necesario; reevaluar si persiste |
 
-- En pediatría, calcular el volumen solo con la concentración exacta: mL = dosis (mg) ÷ concentración (mg/mL). No aplicar esta pauta a neonatos.
+- No aplicar esta pauta a neonatos.
 
 
 
