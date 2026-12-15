@@ -23,22 +23,14 @@ alertas: []
 | Intravenosa | Solución para infusión | **10 mg/mL**; viales de **50 mL (500 mg)** y **100 mL (1.000 mg)** en la ficha de producto consultada |
 | Rectal | Supositorios infantiles | **125 mg** |
 
-<text></text>
-
-**Nota de disponibilidad:** concentraciones respaldadas por registros/fichas de producto consultados en ISP; el registro vigente no garantiza stock en farmacia. No se incluyen concentraciones con distribución suspendida como presentación disponible. Confirmar siempre registro, fabricante, concentración y envase del producto que se administrará.
-
-**Eliminación:** metabolismo hepático; >90% se elimina por orina como metabolitos y <5% sin modificar.
-
 **Advertencia:** la sobredosis puede causar hepatotoxicidad grave. Considerar el aporte de todas las formulaciones y vías.
 
-**Referencias de presentaciones:** [comprimidos 500 mg, ISP](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-4001%2F25); [comprimidos 1 g, ISP](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-25228%2F25); [jarabe 120 mg/5 mL, registro ISP](https://www.farmaciasdechile.cl/medicamento/F-5871__10/paracetamol-jarabe-120-mg-5-ml); [solución IV 10 mg/mL, ISP](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-24073%2F23) y [folleto profesional con viales 50/100 mL](https://www.ispch.cl/sites/default/files/u7/F-19185-11.pdf); [supositorios 125 mg, ISP](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-4002%2F25).
+**Fuentes de presentaciones:** [ISP oral 500 mg](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-4001%2F25), [oral 1 g](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-25228%2F25), [jarabe](https://www.farmaciasdechile.cl/medicamento/F-5871__10/paracetamol-jarabe-120-mg-5-ml), [IV](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-24073%2F23) y [rectal](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-4002%2F25).
 
 </details>
 
 <details>
 <summary>2. Dosis y administración</summary>
-
-**Orden de consulta:** seleccionar primero la vía y presentación; después aplicar la pauta correspondiente a edad/peso. Los máximos son acumulativos entre todas las vías y productos.
 
 ### I. Vía oral
 
@@ -48,9 +40,7 @@ alertas: []
 |---|---:|---:|---:|
 | Niños (no neonatos) | 10–15 mg/kg | Cada 4–6 h | 60 mg/kg |
 
-- Aplicable a solución/jarabe o gotas solo si se conoce la concentración exacta.
-- Volumen por toma (mL) = dosis calculada (mg) ÷ concentración (mg/mL).
-- No extrapolar a neonatos ni lactantes pequeños; usar pauta neonatal específica.
+- Calcular el volumen solo con la concentración exacta: mL = dosis (mg) ÷ concentración (mg/mL). No aplicar esta pauta a neonatos.
 
 **B. Adultos**
 
@@ -58,8 +48,7 @@ alertas: []
 |---|---:|---:|---:|
 | Comprimidos/cápsulas de liberación inmediata | 500–1.000 mg | Cada 4–6 h según necesidad | 3.000 mg |
 
-- No extrapolar esta pauta a formulaciones de liberación modificada.
-- La dosis de 1.000 mg corresponde a dos comprimidos de 500 mg o a un comprimido de 1 g, si esa presentación está disponible.
+
 
 ### II. Vía intravenosa
 
@@ -105,8 +94,6 @@ Para IV, aplicar el intervalo mínimo indicado para esa solución (ClCr ≤30 mL
 
 **C. Insuficiencia hepática grave**
 - Contraindicación en la ficha IV citada. No extrapolar esta restricción a todas las presentaciones sin revisar su ficha técnica.
-
-**Reglas de aplicación:** sumar todas las dosis y vías en 24 h; no calcular volumen si falta concentración; no aplicar dosis pediátrica general a neonatos; no mezclar máximos o ajustes de fichas distintas.
 
 </details>
 
