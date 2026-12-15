@@ -24,7 +24,7 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <summary>2. Dosis y administración</summary>
 
 **Presentaciones por vía:**
-- **Oral:** comprimidos recubiertos de 75 mg; existen presentaciones de carga de 300 mg según producto/mercado. La disponibilidad local debe verificarse en el registro ISP.
+- **Oral:** comprimidos recubiertos de 75 mg (mantenimiento). La dosis de carga de 300 o 600 mg suele alcanzarse con varios comprimidos de 75 mg; no asumir que existe una tableta de 300 mg comercializada localmente. Confirmar concentración, ranurado y disponibilidad en el registro ISP del producto. No hay una presentación parenteral de uso habitual en esta ficha.
 
 **Mantenimiento habitual:** 75 mg VO cada 24 h. En prevención secundaria (infarto o ACV isquémico previo, enfermedad arterial periférica), iniciar sin dosis de carga; la duración depende de la indicación y del balance isquémico/hemorrágico.
 
@@ -51,12 +51,21 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 <details>
 <summary>3. Poblaciones especiales y contraindicaciones</summary>
 
-<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Sangrado patológico activo</strong></p><p class="population-reason">Contraindicado, por ejemplo, ante hemorragia intracraneal o úlcera péptica sangrante.</p></div>
-<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hipersensibilidad al clopidogrel</strong></p><p class="population-reason">Contraindicación por riesgo de reacción de hipersensibilidad.</p></div>
-<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Insuficiencia hepática grave</strong></p><p class="population-reason">Contraindicación indicada en el folleto ISP consultado; confirmar la ficha técnica vigente del producto.</p></div>
+
+
+
+
+
+
+
+
+
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Adulto mayor/frágil</strong></p><p class="population-reason">No requiere ajuste de dosis por edad; en pacientes frágiles individualizar el riesgo hemorrágico según comorbilidad, antecedentes y tratamientos concomitantes.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Insuficiencia renal</strong></p><p class="population-reason">La experiencia clínica es limitada y puede coexistir disfunción plaquetaria urémica, lo que aumenta la vulnerabilidad al sangrado.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Hepatopatía</strong></p><p class="population-reason">Puede coexistir alteración de la hemostasia, aumentando el riesgo de sangrado.</p></div>
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Sangrado patológico activo</strong></p><p class="population-reason">Contraindicado, por ejemplo, ante hemorragia intracraneal o úlcera péptica sangrante.</p></div>
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hipersensibilidad al clopidogrel</strong></p><p class="population-reason">Contraindicación por riesgo de reacción de hipersensibilidad.</p></div>
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Insuficiencia hepática grave</strong></p><p class="population-reason">Contraindicación indicada en el folleto ISP consultado; confirmar la ficha técnica vigente del producto.</p></div>
 <div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Embarazo</strong></p><p class="population-reason">Los datos humanos publicados no muestran una señal clara de daño fetal; ponderar beneficio materno y riesgo hemorrágico, especialmente cerca del parto.</p></div>
 <div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Lactancia</strong></p><p class="population-reason">No hay datos suficientes sobre presencia en leche humana; considerar necesidad materna, beneficios de lactancia y posible riesgo para el lactante.</p></div>
 <div class="population-item population-gray"><p><span class="status status-gray">●</span> <strong>Menores de 18 años</strong></p><p class="population-reason">Seguridad y eficacia no establecidas para uso rutinario en población pediátrica.</p></div>
