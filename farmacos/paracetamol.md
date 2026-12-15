@@ -8,13 +8,11 @@ genetica: false
 alertas: []
 ---
 <details>
-<summary>1. Uso clínico y contraindicaciones</summary>
+<summary>1. Uso clínico</summary>
 
 **Clase:** analgésico no opioide y antipirético de acción central.
 
 **Indicaciones:** alivio sintomático del dolor leve a moderado y reducción de la fiebre.
-
-**Contraindicaciones:** hipersensibilidad al paracetamol o excipientes. El folleto ISP de Panadol Adultos 500 mg consultado también contraindica su uso en enfermedad hepática o renal grave; confirmar la ficha específica de cada presentación y vía.
 
 **Eliminación:** metabolismo hepático; >90% se elimina por orina como metabolitos y <5% sin modificar.
 
@@ -24,6 +22,13 @@ alertas: []
 
 <details>
 <summary>2. Dosis y administración</summary>
+
+**Presentaciones por vía (referenciales; confirmar disponibilidad y concentración del producto):**
+- **Oral:** comprimidos, cápsulas, solución/suspensión oral (jarabe o gotas) y sobres/granulados.
+- **Intravenosa:** solución para infusión; la referencia de dosis IV de esta ficha corresponde a solución 10 mg/ml.
+- **Rectal:** supositorios.
+
+Las dosis se detallan por vía y peso a continuación. No se asigna una dosis independiente a cada forma farmacéutica porque la concentración, liberación y ficha técnica pueden variar entre productos.
 
 **Adultos (VO, liberación inmediata):** 500–1.000 mg cada 4–6 h según necesidad. En esta ficha se adopta un máximo conservador de **3 g/24 h**; no extrapolar el máximo de otra presentación.
 
@@ -53,8 +58,10 @@ Para IV, aplicar el intervalo de la ficha técnica de esa solución (en la refer
 </details>
 
 <details>
-<summary>3. Ajustes y poblaciones especiales</summary>
+<summary>3. Poblaciones especiales y contraindicaciones</summary>
 
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hipersensibilidad al paracetamol o excipientes</strong></p><p class="population-reason">Contraindicación para todas las vías; verificar excipientes de la presentación.</p></div>
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Enfermedad hepática o renal grave</strong></p><p class="population-reason">Contraindicación descrita en el folleto ISP histórico de Panadol Adultos 500 mg; confirmar en la ficha vigente de la presentación y vía concreta antes de generalizar.</p></div>
 <div class="population-item population-green"><p><span class="status status-green">●</span> <strong>Embarazo</strong></p><p class="population-reason">Puede utilizarse cuando está clínicamente indicado; preferir la menor dosis eficaz durante el menor tiempo necesario.</p></div>
 <div class="population-item population-green"><p><span class="status status-green">●</span> <strong>Lactancia</strong></p><p class="population-reason">La exposición del lactante a través de la leche es baja con dosis terapéuticas habituales.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Bajo peso, malnutrición o alcoholismo crónico</strong></p><p class="population-reason">Pueden reducir las reservas de glutatión y aumentar la susceptibilidad a lesión hepática.</p></div>
