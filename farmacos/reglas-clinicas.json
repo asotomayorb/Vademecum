@@ -1,25 +1,28 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "status": "prototipo_no_activado",
   "purpose": "Modelo de datos para filtros de elegibilidad, alertas y cálculo rápido por medicamento y presentación. No genera recomendaciones hasta completar validación clínica y regulatoria.",
   "patientInput": {
     "age": {
-      "type": "number",
-      "unit": "years",
+      "type": "integer",
+      "unit": "months",
       "required": true,
-      "allowMonths": true
+      "display": "años y meses",
+      "notes": "La edad pediátrica se registra en meses completos; menores de 1 mes quedan fuera de las reglas actuales y requieren pauta neonatal validada."
     },
     "weight": {
       "type": "number",
       "unit": "kg",
-      "required": true
+      "required": false,
+      "requiredWhen": "La regla seleccionada usa mg/kg o límites por peso."
     },
     "renalFunction": {
       "valueType": "number",
       "unit": "mL/min",
       "measure": "CrCl",
       "optional": true,
-      "notInterchangeableWith": "eGFR"
+      "notInterchangeableWith": "eGFR",
+      "requiredWhen": "La regla seleccionada define ajuste por ClCr."
     },
     "hepaticStatus": {
       "type": "enum",
@@ -87,12 +90,23 @@
     },
     "formulation": {
       "type": "string",
-      "optional": true
+      "required": true,
+      "description": "Identificador exacto de presentación comercial validada."
     },
     "strength": {
-      "type": "number",
-      "unit": "mg_per_unit_or_mL",
-      "optional": true
+      "valueType": "number",
+      "required": true,
+      "unitOptions": [
+        "mg_per_unit",
+        "mg_per_mL",
+        "mg_per_5mL"
+      ],
+      "description": "Contenido/concentración exacta de la presentación."
+    },
+    "productRegistration": {
+      "type": "string",
+      "required": true,
+      "description": "Registro ISP de la presentación exacta."
     }
   },
   "ruleModel": {
@@ -116,34 +130,80 @@
       "enabled"
     ],
     "doseRule": {
+      "id": "unique_rule_id",
+      "drugSlug": "drug_slug",
+      "scenario": "clinical_scenario_id",
+      "appliesWhen": {
+        "description": "Predicados estructurados sobre patientInput."
+      },
+      "presentationId": "exact_presentation_id",
       "route": "oral|intravenous|rectal",
-      "formulation": "exact formulation",
+      "formulation": "exact_formulation",
       "strength": {
         "value": 0,
-        "unit": "mg/mL or mg/unit"
+        "unit": "mg_per_unit|mg_per_mL|mg_per_5mL"
       },
-      "dose": {
-        "value": 0,
-        "unit": "mg/kg or mg"
+      "dosePerAdministration": {
+        "min": 0,
+        "max": 0,
+        "unit": "mg|mg_per_kg",
+        "basis": "fixed|weight_based"
       },
-      "intervalHours": 0,
+      "maxSingleDose": {
+        "value": null,
+        "unit": "mg|mg_per_kg",
+        "status": "defined|not_defined"
+      },
+      "loadingDose": {
+        "value": null,
+        "unit": "mg",
+        "status": "not_applicable|defined|not_defined"
+      },
+      "maintenanceDose": {
+        "value": null,
+        "unit": "mg|mg_per_kg",
+        "status": "not_applicable|defined|not_defined"
+      },
+      "intervalHours": {
+        "min": null,
+        "max": null,
+        "status": "defined|not_defined"
+      },
       "maxPer24h": {
-        "value": 0,
-        "unit": "mg or mg/kg"
+        "value": null,
+        "unit": "mg|mg_per_kg",
+        "status": "defined|not_defined"
       },
-      "infusionMinutes": null,
-      "minAgeMonths": null,
-      "minWeightKg": null,
-      "maxWeightKg": null,
-      "renalThreshold": {
-        "measure": "CrCl",
-        "operator": "<=",
-        "value": 0,
-        "unit": "mL/min",
-        "intervalHours": null
+      "duration": {
+        "value": null,
+        "unit": "hours|days|weeks|months",
+        "status": "defined|individualize|not_applicable|not_defined"
       },
-      "conditions": [],
-      "validationStatus": "draft"
+      "administration": {
+        "infusionMinutes": null,
+        "notes": []
+      },
+      "adjustments": {
+        "renal": [],
+        "hepatic": [],
+        "other": []
+      },
+      "rounding": {
+        "dosePrecision": null,
+        "volumePrecision": null,
+        "unitRounding": "never_exceed_calculated_dose"
+      },
+      "accumulation": {
+        "scope": "same_drug_all_products_all_routes",
+        "periodHours": 24,
+        "enabled": false
+      },
+      "source": {
+        "reference": "URL_or_document_id",
+        "version": "date_or_version"
+      },
+      "validationStatus": "draft",
+      "blockingConditions": []
     }
   },
   "medications": [
@@ -158,19 +218,25 @@
               "name": "tablet",
               "strengthMg": 500,
               "ispRegistration": "F-4001/25",
-              "registrationStatus": "vigente"
+              "registrationStatus": "vigente",
+              "presentationId": "paracetamol_tablet_500mg",
+              "strengthUnit": "mg_per_unit"
             },
             {
               "name": "tablet",
               "strengthMg": 1000,
               "ispRegistration": "F-25228/25",
-              "registrationStatus": "vigente"
+              "registrationStatus": "vigente",
+              "presentationId": "paracetamol_tablet_1000mg",
+              "strengthUnit": "mg_per_unit"
             },
             {
               "name": "syrup",
               "strengthMgPer5mL": 120,
               "ispRegistration": "F-5871/10",
-              "registrationStatus": "vigente"
+              "registrationStatus": "vigente",
+              "presentationId": "paracetamol_syrup_120mg_5ml",
+              "strengthUnit": "mg_per_5mL"
             }
           ],
           "strengthRequired": true
@@ -186,7 +252,8 @@
                 100
               ],
               "productSpecific": true,
-              "source": "ISP leaflet F-19185/11"
+              "source": "ISP leaflet F-19185/11",
+              "presentationId": "paracetamol_iv_10mg_ml"
             }
           ],
           "strengthRequired": true
@@ -198,7 +265,8 @@
               "name": "suppository",
               "strengthMg": 125,
               "ispRegistration": "F-4002/25",
-              "registrationStatus": "vigente"
+              "registrationStatus": "vigente",
+              "presentationId": "paracetamol_suppository_125mg"
             }
           ],
           "strengthRequired": true,
@@ -208,61 +276,161 @@
       "doseRules": [
         {
           "id": "para_oral_adult_reference",
+          "scenario": "pain_fever_adult",
           "route": "oral",
-          "population": "adult",
-          "dose": {
+          "formulation": "immediate_release_tablet_or_syrup",
+          "population": {
+            "minAgeMonths": 216
+          },
+          "dosePerAdministration": {
             "min": 500,
             "max": 1000,
-            "unit": "mg"
+            "unit": "mg",
+            "basis": "fixed"
+          },
+          "maxSingleDose": {
+            "value": 1000,
+            "unit": "mg",
+            "status": "defined"
           },
           "intervalHours": {
             "min": 4,
-            "max": 6
+            "max": 6,
+            "status": "defined"
           },
           "maxPer24h": {
             "value": 3000,
-            "unit": "mg"
+            "unit": "mg",
+            "status": "defined"
           },
-          "conditions": [
-            "immediate_release_only"
-          ],
-          "validationStatus": "draft"
+          "duration": {
+            "value": null,
+            "unit": "days",
+            "status": "not_defined"
+          },
+          "presentationRequired": true,
+          "source": {
+            "reference": "farmacos/paracetamol.md#modulo-2; SmPC oral del módulo 7",
+            "version": "pendiente_cotejo_producto_ISP"
+          },
+          "validationStatus": "draft",
+          "blockingConditions": [
+            "exact_strength_and_product_leaflet_required",
+            "all_routes_all_products_24h_total_required"
+          ]
         },
         {
           "id": "para_oral_pediatric_reference",
+          "scenario": "pain_fever_pediatric_non_neonate",
           "route": "oral",
-          "population": "pediatric_not_neonate",
-          "dose": {
+          "formulation": "immediate_release_product",
+          "population": {
+            "minAgeMonths": 1,
+            "maxAgeMonths": 215
+          },
+          "weightRequired": true,
+          "dosePerAdministration": {
             "min": 10,
             "max": 15,
-            "unit": "mg/kg"
+            "unit": "mg_per_kg",
+            "basis": "weight_based"
+          },
+          "maxSingleDose": {
+            "value": 15,
+            "unit": "mg_per_kg",
+            "status": "defined"
           },
           "intervalHours": {
             "min": 4,
-            "max": 6
+            "max": 6,
+            "status": "defined"
           },
           "maxPer24h": {
             "value": 60,
-            "unit": "mg/kg"
+            "unit": "mg_per_kg",
+            "status": "defined"
           },
-          "conditions": [
-            "must_check_age_and_product_strength"
-          ],
-          "validationStatus": "draft"
+          "duration": {
+            "value": null,
+            "unit": "days",
+            "status": "not_defined"
+          },
+          "presentationRequired": true,
+          "source": {
+            "reference": "farmacos/paracetamol.md#modulo-2; SmPC oral del módulo 7",
+            "version": "pendiente_cotejo_producto_ISP"
+          },
+          "validationStatus": "draft",
+          "blockingConditions": [
+            "exact_age_in_months_and_weight_required",
+            "neonates_excluded",
+            "exact_strength_required",
+            "all_routes_all_products_24h_total_required"
+          ]
         },
         {
-          "id": "para_iv_10mgml_product_specific",
+          "id": "para_iv_product_specific_incomplete",
+          "scenario": "pain_fever_iv",
           "route": "intravenous",
           "formulation": "infusion_solution",
-          "strengthMgPerMl": 10,
-          "productSpecific": true,
-          "conditions": [
-            "weight_band",
-            "hepatic_risk",
-            "CrCl_interval",
-            "all_routes_daily_total"
-          ],
-          "validationStatus": "draft"
+          "strength": {
+            "value": 10,
+            "unit": "mg_per_mL"
+          },
+          "dosePerAdministration": {
+            "min": null,
+            "max": null,
+            "unit": "mg_or_mg_per_kg",
+            "basis": "weight_based"
+          },
+          "maxSingleDose": {
+            "value": null,
+            "unit": "mg",
+            "status": "not_defined"
+          },
+          "intervalHours": {
+            "min": 4,
+            "max": null,
+            "status": "defined"
+          },
+          "maxPer24h": {
+            "value": null,
+            "unit": "mg_or_mg_per_kg",
+            "status": "not_defined"
+          },
+          "administration": {
+            "infusionMinutes": 15
+          },
+          "adjustments": {
+            "renal": [
+              {
+                "measure": "CrCl",
+                "operator": "<=",
+                "value": 30,
+                "intervalHours": 6
+              }
+            ],
+            "hepatic": [],
+            "other": [
+              "weight_band",
+              "hepatic_risk"
+            ]
+          },
+          "accumulation": {
+            "scope": "same_drug_all_products_all_routes",
+            "periodHours": 24,
+            "enabled": false
+          },
+          "source": {
+            "reference": "farmacos/paracetamol.md#modulo-2; SmPC IV del módulo 7",
+            "version": "pendiente_cotejo_producto_ISP"
+          },
+          "validationStatus": "draft",
+          "blockingConditions": [
+            "numeric_weight_band_doses_not_normalized",
+            "exact_product_leaflet_required",
+            "all_routes_all_products_24h_total_required"
+          ]
         }
       ],
       "safetyRules": [
@@ -309,13 +477,244 @@
               "name": "film_coated_tablet",
               "strengthMg": 75,
               "ispRegistration": "F-25050/24",
-              "registrationStatus": "vigente"
+              "registrationStatus": "vigente",
+              "presentationId": "clopidogrel_75mg_tablet"
             }
           ],
           "strengthRequired": true
         }
       ],
-      "doseRules": [],
+      "doseRules": [
+        {
+          "id": "clopidogrel_secondary_prevention",
+          "scenario": "secondary_prevention",
+          "route": "oral",
+          "presentationId": "clopidogrel_75mg_tablet",
+          "dosePerAdministration": {
+            "min": 75,
+            "max": 75,
+            "unit": "mg",
+            "basis": "fixed"
+          },
+          "loadingDose": {
+            "value": null,
+            "unit": "mg",
+            "status": "not_applicable"
+          },
+          "maintenanceDose": {
+            "value": 75,
+            "unit": "mg",
+            "status": "defined"
+          },
+          "intervalHours": {
+            "min": 24,
+            "max": 24,
+            "status": "defined"
+          },
+          "maxPer24h": {
+            "value": null,
+            "unit": "mg",
+            "status": "not_defined"
+          },
+          "duration": {
+            "value": null,
+            "unit": "months",
+            "status": "individualize"
+          },
+          "source": {
+            "reference": "farmacos/clopidogrel.md#modulo-2; DailyMed del módulo 7",
+            "version": "pendiente_cotejo_producto_ISP"
+          },
+          "validationStatus": "draft",
+          "blockingConditions": [
+            "indication_and_antithrombotic_strategy_review_required"
+          ]
+        },
+        {
+          "id": "clopidogrel_acs_load_300_option",
+          "scenario": "acute_coronary_syndrome_without_fibrinolysis",
+          "route": "oral",
+          "presentationId": "clopidogrel_75mg_tablet",
+          "loadingDose": {
+            "value": 300,
+            "unit": "mg",
+            "status": "defined"
+          },
+          "maintenanceDose": {
+            "value": 75,
+            "unit": "mg",
+            "status": "defined"
+          },
+          "dosePerAdministration": {
+            "min": 75,
+            "max": 75,
+            "unit": "mg",
+            "basis": "fixed"
+          },
+          "intervalHours": {
+            "min": 24,
+            "max": 24,
+            "status": "defined"
+          },
+          "maxPer24h": {
+            "value": null,
+            "unit": "mg",
+            "status": "not_defined"
+          },
+          "duration": {
+            "value": null,
+            "unit": "months",
+            "status": "individualize"
+          },
+          "alternativeGroup": "acs_loading_strategy_300_or_600",
+          "source": {
+            "reference": "ACC/AHA 2025 ACS guideline; DailyMed del módulo 7",
+            "version": "2025; etiqueta a cotejar"
+          },
+          "validationStatus": "draft",
+          "blockingConditions": [
+            "loading_strategy_requires_clinician_selection",
+            "do_not_infer_300mg_from_medical_management_alone"
+          ]
+        },
+        {
+          "id": "clopidogrel_acs_load_600_option",
+          "scenario": "acute_coronary_syndrome_without_fibrinolysis",
+          "route": "oral",
+          "presentationId": "clopidogrel_75mg_tablet",
+          "loadingDose": {
+            "value": 600,
+            "unit": "mg",
+            "status": "defined"
+          },
+          "maintenanceDose": {
+            "value": 75,
+            "unit": "mg",
+            "status": "defined"
+          },
+          "dosePerAdministration": {
+            "min": 75,
+            "max": 75,
+            "unit": "mg",
+            "basis": "fixed"
+          },
+          "intervalHours": {
+            "min": 24,
+            "max": 24,
+            "status": "defined"
+          },
+          "maxPer24h": {
+            "value": null,
+            "unit": "mg",
+            "status": "not_defined"
+          },
+          "duration": {
+            "value": null,
+            "unit": "months",
+            "status": "individualize"
+          },
+          "alternativeGroup": "acs_loading_strategy_300_or_600",
+          "source": {
+            "reference": "ACC/AHA 2025 ACS guideline",
+            "version": "2025"
+          },
+          "validationStatus": "draft",
+          "blockingConditions": [
+            "loading_strategy_requires_clinician_selection",
+            "do_not_auto_select_loading_dose"
+          ]
+        },
+        {
+          "id": "clopidogrel_stemi_fibrinolysis_age_le_75",
+          "scenario": "stemi_with_fibrinolysis_age_le_75",
+          "route": "oral",
+          "presentationId": "clopidogrel_75mg_tablet",
+          "loadingDose": {
+            "value": 300,
+            "unit": "mg",
+            "status": "defined"
+          },
+          "maintenanceDose": {
+            "value": 75,
+            "unit": "mg",
+            "status": "defined"
+          },
+          "dosePerAdministration": {
+            "min": 75,
+            "max": 75,
+            "unit": "mg",
+            "basis": "fixed"
+          },
+          "intervalHours": {
+            "min": 24,
+            "max": 24,
+            "status": "defined"
+          },
+          "maxPer24h": {
+            "value": null,
+            "unit": "mg",
+            "status": "not_defined"
+          },
+          "duration": {
+            "value": null,
+            "unit": "months",
+            "status": "individualize"
+          },
+          "source": {
+            "reference": "farmacos/clopidogrel.md#modulo-2; ACC/AHA 2025",
+            "version": "2025"
+          },
+          "validationStatus": "draft",
+          "blockingConditions": [
+            "exact_strategy_and_guideline_review_required"
+          ]
+        },
+        {
+          "id": "clopidogrel_stemi_fibrinolysis_age_gt_75",
+          "scenario": "stemi_with_fibrinolysis_age_gt_75",
+          "route": "oral",
+          "presentationId": "clopidogrel_75mg_tablet",
+          "loadingDose": {
+            "value": null,
+            "unit": "mg",
+            "status": "not_applicable"
+          },
+          "maintenanceDose": {
+            "value": 75,
+            "unit": "mg",
+            "status": "defined"
+          },
+          "dosePerAdministration": {
+            "min": 75,
+            "max": 75,
+            "unit": "mg",
+            "basis": "fixed"
+          },
+          "intervalHours": {
+            "min": 24,
+            "max": 24,
+            "status": "defined"
+          },
+          "maxPer24h": {
+            "value": null,
+            "unit": "mg",
+            "status": "not_defined"
+          },
+          "duration": {
+            "value": null,
+            "unit": "months",
+            "status": "individualize"
+          },
+          "source": {
+            "reference": "farmacos/clopidogrel.md#modulo-2; ACC/AHA 2025",
+            "version": "2025"
+          },
+          "validationStatus": "draft",
+          "blockingConditions": [
+            "exact_strategy_and_guideline_review_required"
+          ]
+        }
+      ],
       "safetyRules": [
         {
           "id": "clop_active_bleeding",
@@ -360,7 +759,12 @@
     "Independent clinical review of every rule and dose.",
     "Unit-tested boundary conditions, missing-data handling, cumulative daily dose and route/formulation mismatches.",
     "Never calculate when indication, age, weight, renal measure, formulation or strength required by the rule is missing.",
-    "Show the applied rule, source, calculation and maximum dose; require clinician confirmation."
+    "Show the applied rule, source, calculation and maximum dose; require clinician confirmation.",
+    "Registrar edad pediátrica en meses completos; menores de 1 mes requieren una vía neonatal independiente y validada.",
+    "Cada regla debe definir explícitamente máximo por toma, máximo en 24 h, intervalo y redondeo; desconocido no equivale a ilimitado.",
+    "Usar identificador de presentación y unidad de concentración exactos (mg/unidad, mg/mL o mg/5 mL).",
+    "Para paracetamol, conocer exposición de las últimas 24 h de todos los productos y vías antes de calcular.",
+    "Las alternativas de carga de clopidogrel en SCA deben seleccionarse clínicamente; nunca inferir 300 frente a 600 mg solo por manejo médico o ICP."
   ],
   "doseSourceFormat": {
     "purpose": "Contrato de lectura para el módulo 2. Cada pauta se presenta por población, vía y formulación; separar dosis por toma, intervalo, máximo acumulado en 24 h, ajustes y condiciones. No inferir datos ausentes.",
@@ -431,5 +835,32 @@
       "Máximo por periodo",
       "Duración"
     ]
+  },
+  "calculationContract": {
+    "version": "1.1",
+    "outputFields": [
+      "doseMg",
+      "volumeMl_or_units",
+      "intervalHours",
+      "maxSingleDoseMg",
+      "maxPer24hMg",
+      "cumulativeDose24hMg",
+      "remainingDailyAllowanceMg",
+      "formula",
+      "appliedRuleId",
+      "source",
+      "validationStatus",
+      "blockingReasons"
+    ],
+    "hardStops": [
+      "No calcular si automation está desactivado o validationStatus no es enabled.",
+      "No calcular si falta indicación, edad, peso requerido, vía, presentación exacta, concentración o registro ISP.",
+      "No calcular si coinciden varias reglas sin prioridad determinista validada.",
+      "No calcular si máximo, intervalo, ajuste o redondeo requerido está indefinido.",
+      "No calcular ante incompatibilidad de vía/presentación o edad/peso fuera de rango.",
+      "No calcular paracetamol sin conocer la exposición acumulada de todos los productos y vías durante las últimas 24 h."
+    ],
+    "roundingPolicy": "Nunca redondear hacia arriba por sobre la dosis calculada o máximo validado; usar solo volúmenes medibles y unidades permitidas por la presentación.",
+    "clinicianConfirmationRequired": true
   }
 }
