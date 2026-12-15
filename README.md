@@ -540,3 +540,7 @@ Criterios:
 - Validación estática: comprobado que la tabla ya no repite mantenimiento/intervalo y que no quedan asteriscos en las tablas ni la nota marcada.
 - Render: Static Site con auto deploy; sin cambios de variables de entorno, dependencias ni comandos build/start.
 - Estado: [PENDIENTE: cotejo clínico independiente de dosis, carga, mantenimiento, duración y criterios de individualización; prueba humana responsive; validar cada regla y presentación antes de habilitar cálculos].
+
+
+- Checkpoint fijado desde `main` después de retirar los datos repetidos de mantenimiento/intervalo de la tabla de clopidogrel y eliminar el asterisco de duración: `checkpoint/clopidogrel-common-dose-no-asterisk-2026-12-15`.
+- El checkpoint conserva el resto de los archivos y el estado pendiente de revisión clínica independiente y prueba humana; no implica validación clínica.
