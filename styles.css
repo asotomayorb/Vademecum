@@ -218,3 +218,8 @@ footer{display:flex;justify-content:space-between;gap:14px;padding:30px 0;margin
 .drug-card-title .category-tags{margin-top:0}
 .drug-card .function-tags{margin-top:7px}
 .drug-card-main{align-items:center}
+
+
+/* Separación equilibrada del buscador respecto de la barra superior y resultados */
+.search-panel{margin-top:17px;margin-bottom:17px}
+.section-head{margin-top:0}
