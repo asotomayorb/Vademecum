@@ -14,13 +14,13 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 
 **Indicaciones:** prevención de eventos aterotrombóticos en infarto de miocardio o ACV isquémico recientes y enfermedad arterial periférica establecida; también en síndrome coronario agudo, según estrategia de manejo y en combinación con AAS cuando corresponda.
 
-**Presentación registrada en Chile:**
+**Presentación:**
 
 | Vía | Presentación | Concentración |
 |---|---|---:|
 | Oral | Comprimidos recubiertos | **75 mg** |
 
-Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg. [Registro ISP 75 mg](https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-25050%2F24).
+Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg.
 
 **Advertencia:** riesgo hemorrágico. No suspender sin indicación médica, especialmente tras SCA o implante de stent.
 
