@@ -223,3 +223,23 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
 /* Separación equilibrada del buscador respecto de la barra superior y resultados */
 .search-panel{margin-top:17px;margin-bottom:17px}
 .section-head{margin-top:0}
+
+
+/* El selector cerrado conserva la paleta de la categoría elegida. */
+.select-trigger.category-option{font-weight:750;border-width:1px}
+.select-trigger.category-option.cat-cardiovascular{background:#fce8e7;color:#a83f39;border-color:#f2cfcc}
+.select-trigger.category-option.cat-neuro{background:#eee9ff;color:#6550a4;border-color:#ddd3fa}
+.select-trigger.category-option.cat-infectious{background:#e3f4e8;color:#267448;border-color:#cce8d4}
+.select-trigger.category-option.cat-gi{background:#fff0dc;color:#96611d;border-color:#f4dfbd}
+.select-trigger.category-option.cat-respiratory{background:#e1f2fa;color:#28718f;border-color:#cbe7f3}
+.select-trigger.category-option.cat-endocrine{background:#fff4ce;color:#876a13;border-color:#f0e3a9}
+.select-trigger.category-option.cat-heme{background:#f8e5ef;color:#963e69;border-color:#efcddd}
+.select-trigger.category-option.cat-musculo{background:#e8f0df;color:#58763c;border-color:#d7e5c6}
+.select-trigger.category-option.cat-onco{background:#f2e5f3;color:#824b89;border-color:#e6d1e8}
+.select-trigger.category-option.cat-uro{background:#e2ebfa;color:#41699f;border-color:#d0def3}
+.select-trigger.category-option.cat-ent-eye{background:#e4f3f0;color:#34796e;border-color:#cce8e2}
+.select-trigger.category-option.cat-derm{background:#fbe9df;color:#a65c35;border-color:#f3d5c3}
+.select-trigger.category-option.cat-parasite{background:#e5f0e9;color:#39704d;border-color:#d0e3d6}
+.select-trigger.category-option.cat-pain{background:#e9eefc;color:#405c9c;border-color:#d4def7}
+.select-trigger.category-option.cat-other{background:#edf0f4;color:#596575;border-color:#dfe4ea}
+[data-theme=dark] .select-trigger.category-option{filter:saturate(.8) brightness(.82);border-color:#ffffff24}
