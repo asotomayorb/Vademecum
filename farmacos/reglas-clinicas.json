@@ -1,0 +1,338 @@
+{
+  "version": "1.0",
+  "status": "prototipo_no_activado",
+  "purpose": "Modelo de datos para filtros de elegibilidad, alertas y cálculo rápido por medicamento y presentación. No genera recomendaciones hasta completar validación clínica y regulatoria.",
+  "patientInput": {
+    "age": {
+      "type": "number",
+      "unit": "years",
+      "required": true,
+      "allowMonths": true
+    },
+    "weight": {
+      "type": "number",
+      "unit": "kg",
+      "required": true
+    },
+    "renalFunction": {
+      "valueType": "number",
+      "unit": "mL/min",
+      "measure": "CrCl",
+      "optional": true,
+      "notInterchangeableWith": "eGFR"
+    },
+    "hepaticStatus": {
+      "type": "enum",
+      "values": [
+        "normal",
+        "mild",
+        "moderate",
+        "severe",
+        "unknown"
+      ],
+      "default": "unknown"
+    },
+    "pregnancy": {
+      "type": "enum",
+      "values": [
+        "no",
+        "yes",
+        "unknown"
+      ],
+      "default": "unknown"
+    },
+    "breastfeeding": {
+      "type": "enum",
+      "values": [
+        "no",
+        "yes",
+        "unknown"
+      ],
+      "default": "unknown"
+    },
+    "comorbidities": {
+      "type": "array",
+      "values": [
+        "chronic_liver_disease",
+        "alcohol_use_disorder",
+        "malnutrition",
+        "dehydration",
+        "active_bleeding",
+        "peptic_ulcer",
+        "prior_intracranial_hemorrhage",
+        "frailty"
+      ]
+    },
+    "indication": {
+      "type": "enum",
+      "values": [
+        "pain_fever",
+        "secondary_prevention",
+        "acute_coronary_syndrome",
+        "pci",
+        "other",
+        "unknown"
+      ],
+      "default": "unknown"
+    },
+    "route": {
+      "type": "enum",
+      "values": [
+        "oral",
+        "intravenous",
+        "rectal",
+        "unknown"
+      ],
+      "default": "unknown"
+    },
+    "formulation": {
+      "type": "string",
+      "optional": true
+    },
+    "strength": {
+      "type": "number",
+      "unit": "mg_per_unit_or_mL",
+      "optional": true
+    }
+  },
+  "ruleModel": {
+    "id": "unique_rule_id",
+    "drugSlug": "drug_slug",
+    "appliesWhen": "machine-readable predicates over patientInput",
+    "severity": [
+      "contraindicated",
+      "caution",
+      "insufficient_data",
+      "informational"
+    ],
+    "message": "concise clinical explanation",
+    "action": "what to verify or do next",
+    "source": "URL or document identifier",
+    "sourceVersion": "date/version",
+    "validationStatus": [
+      "draft",
+      "clinically_reviewed",
+      "isp_verified",
+      "enabled"
+    ],
+    "doseRule": {
+      "route": "oral|intravenous|rectal",
+      "formulation": "exact formulation",
+      "strength": {
+        "value": 0,
+        "unit": "mg/mL or mg/unit"
+      },
+      "dose": {
+        "value": 0,
+        "unit": "mg/kg or mg"
+      },
+      "intervalHours": 0,
+      "maxPer24h": {
+        "value": 0,
+        "unit": "mg or mg/kg"
+      },
+      "infusionMinutes": null,
+      "minAgeMonths": null,
+      "minWeightKg": null,
+      "maxWeightKg": null,
+      "renalThreshold": {
+        "measure": "CrCl",
+        "operator": "<=",
+        "value": 0,
+        "unit": "mL/min",
+        "intervalHours": null
+      },
+      "conditions": [],
+      "validationStatus": "draft"
+    }
+  },
+  "medications": [
+    {
+      "drugSlug": "paracetamol",
+      "automation": "disabled_pending_validation",
+      "presentations": [
+        {
+          "route": "oral",
+          "formulations": [
+            "immediate_release_tablet",
+            "capsule",
+            "oral_solution",
+            "oral_suspension",
+            "drops",
+            "sachet"
+          ],
+          "strengthRequired": true
+        },
+        {
+          "route": "intravenous",
+          "formulations": [
+            "infusion_solution"
+          ],
+          "strengthMgPerMl": 10,
+          "productSpecific": true
+        },
+        {
+          "route": "rectal",
+          "formulations": [
+            "suppository"
+          ],
+          "strengthRequired": true,
+          "universalDose": false
+        }
+      ],
+      "doseRules": [
+        {
+          "id": "para_oral_adult_reference",
+          "route": "oral",
+          "population": "adult",
+          "dose": {
+            "min": 500,
+            "max": 1000,
+            "unit": "mg"
+          },
+          "intervalHours": {
+            "min": 4,
+            "max": 6
+          },
+          "maxPer24h": {
+            "value": 3000,
+            "unit": "mg"
+          },
+          "conditions": [
+            "immediate_release_only"
+          ],
+          "validationStatus": "draft"
+        },
+        {
+          "id": "para_oral_pediatric_reference",
+          "route": "oral",
+          "population": "pediatric_not_neonate",
+          "dose": {
+            "min": 10,
+            "max": 15,
+            "unit": "mg/kg"
+          },
+          "intervalHours": {
+            "min": 4,
+            "max": 6
+          },
+          "maxPer24h": {
+            "value": 60,
+            "unit": "mg/kg"
+          },
+          "conditions": [
+            "must_check_age_and_product_strength"
+          ],
+          "validationStatus": "draft"
+        },
+        {
+          "id": "para_iv_10mgml_product_specific",
+          "route": "intravenous",
+          "formulation": "infusion_solution",
+          "strengthMgPerMl": 10,
+          "productSpecific": true,
+          "conditions": [
+            "weight_band",
+            "hepatic_risk",
+            "CrCl_interval",
+            "all_routes_daily_total"
+          ],
+          "validationStatus": "draft"
+        }
+      ],
+      "safetyRules": [
+        {
+          "id": "para_hypersensitivity",
+          "severity": "contraindicated",
+          "when": [
+            "hypersensitivity_to_paracetamol_or_excipient"
+          ],
+          "validationStatus": "draft"
+        },
+        {
+          "id": "para_severe_hepatic_renal",
+          "severity": "insufficient_data",
+          "when": [
+            "severe_hepatic_or_renal_disease"
+          ],
+          "action": "Do not infer a universal contraindication; check the exact route and current product label.",
+          "validationStatus": "draft"
+        },
+        {
+          "id": "para_low_weight_risk",
+          "severity": "caution",
+          "when": [
+            "weight_below_50kg",
+            "chronic_liver_disease",
+            "alcohol_use_disorder",
+            "malnutrition",
+            "dehydration"
+          ],
+          "action": "Require product-specific lower maximum/interval before calculating.",
+          "validationStatus": "draft"
+        }
+      ]
+    },
+    {
+      "drugSlug": "clopidogrel",
+      "automation": "disabled_indication_dependent",
+      "presentations": [
+        {
+          "route": "oral",
+          "formulations": [
+            "film_coated_tablet"
+          ],
+          "strengthMg": [
+            75
+          ],
+          "strengthRequired": true
+        }
+      ],
+      "doseRules": [],
+      "safetyRules": [
+        {
+          "id": "clop_active_bleeding",
+          "severity": "contraindicated",
+          "when": [
+            "active_pathological_bleeding"
+          ],
+          "validationStatus": "draft"
+        },
+        {
+          "id": "clop_hypersensitivity",
+          "severity": "contraindicated",
+          "when": [
+            "hypersensitivity_to_clopidogrel"
+          ],
+          "validationStatus": "draft"
+        },
+        {
+          "id": "clop_hepatic_severe",
+          "severity": "insufficient_data",
+          "when": [
+            "severe_hepatic_impairment"
+          ],
+          "action": "Check the current product-specific label; do not generalize historical local leaflet wording.",
+          "validationStatus": "draft"
+        },
+        {
+          "id": "clop_cyp2c19",
+          "severity": "caution",
+          "when": [
+            "known_intermediate_or_poor_cyp2c19_metabolizer",
+            "acute_coronary_syndrome_or_pci"
+          ],
+          "action": "Display the genotype-specific alternative/clinical review warning; do not auto-adjust clopidogrel dose.",
+          "validationStatus": "draft"
+        }
+      ]
+    }
+  ],
+  "activationRequirements": [
+    "Complete exact commercial presentation and current ISP professional leaflet verification.",
+    "Independent clinical review of every rule and dose.",
+    "Unit-tested boundary conditions, missing-data handling, cumulative daily dose and route/formulation mismatches.",
+    "Never calculate when indication, age, weight, renal measure, formulation or strength required by the rule is missing.",
+    "Show the applied rule, source, calculation and maximum dose; require clinician confirmation."
+  ]
+}
