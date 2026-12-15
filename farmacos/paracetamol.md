@@ -44,15 +44,13 @@ alertas: []
 
 **B. Adultos**
 
-| Presentación | Dosis por toma | Intervalo | Máximo en 24 h |
+| Población | Dosis por toma | Intervalo | Máximo en 24 h |
 |---|---:|---:|---:|
-| Comprimidos/cápsulas de liberación inmediata | 500–1.000 mg | Cada 4–6 h según necesidad | 3.000 mg |
+| Adultos | 500–1.000 mg | Cada 4–6 h según necesidad | 3.000 mg |
 
 
 
 ### II. Vía intravenosa
-
-**Solución para infusión 10 mg/mL.** Pauta de ficha técnica específica; confirmar que el producto utilizado corresponde a esta concentración.
 
 | Peso / condición | Dosis por administración | Máximo en 24 h |
 |---|---:|---:|
@@ -66,15 +64,10 @@ alertas: []
 - Intervalo mínimo: 4 h; máximo 4 dosis en 24 h.
 - ClCr ≤30 mL/min: intervalo mínimo 6 h.
 - Infundir en 15 min.
-- Con solución 10 mg/mL: volumen (mL) = dosis (mg) ÷ 10. Comprobar el contenido total del vial y no administrar el excedente como dosis adicional.
 
 ### III. Vía rectal
 
-| Presentación identificada | Concentración | Pauta |
-|---|---:|---|
-| Supositorio infantil | 125 mg | No se incorpora una pauta universal; requiere edad/peso y ficha técnica vigente del producto |
-
-No convertir directamente la dosis oral a rectal ni fraccionar supositorios salvo autorización expresa de la ficha del producto.
+No se establece una pauta rectal universal en esta ficha. La dosis debe definirse según edad, peso y pauta validada para el paciente; no extrapolar directamente la dosis oral.
 
 ### IV. Ajustes y condiciones transversales
 
