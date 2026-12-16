@@ -245,18 +245,32 @@
           "route": "intravenous",
           "formulations": [
             {
-              "name": "infusion_solution",
+              "name": "infusion_solution_50mL",
               "strengthMgPerMl": 10,
-              "containerMl": [
-                50,
-                100
-              ],
-              "productSpecific": true,
-              "source": "ISP leaflet F-19185/11",
-              "presentationId": "paracetamol_iv_10mg_ml"
+              "containerMl": 50,
+              "totalContentMg": 500,
+              "ispRegistration": "F-19185/11",
+              "presentationId": "paracetamol_iv_10mg_ml_50ml",
+              "weightRestriction": "children_over_2_years_and_under_33kg",
+              "sourceStatus": "product_leaflet_historical_amended"
+            },
+            {
+              "name": "infusion_solution_100mL",
+              "strengthMgPerMl": 10,
+              "containerMl": 100,
+              "totalContentMg": 1000,
+              "ispRegistration": "F-19185/11",
+              "presentationId": "paracetamol_iv_10mg_ml_100ml",
+              "weightRestriction": "adults_adolescents_children_over_33kg",
+              "sourceStatus": "product_leaflet_historical_amended"
             }
           ],
-          "strengthRequired": true
+          "strengthRequired": true,
+          "productSpecific": true,
+          "ageRestriction": {
+            "minAgeMonthsExclusive": 24,
+            "source": "ISP F-19185/11, sections 4.1 and 4.2"
+          }
         },
         {
           "route": "rectal",
@@ -380,69 +394,178 @@
           ]
         },
         {
-          "id": "para_iv_product_specific_incomplete",
-          "scenario": "pain_fever_iv",
+          "id": "para_iv_isp_child_over2_to12",
+          "scenario": "pain_fever_iv_child_over2_to12",
           "route": "intravenous",
-          "formulation": "infusion_solution",
-          "strength": {
-            "value": 10,
-            "unit": "mg_per_mL"
+          "formulation": "infusion_solution_10mg_ml",
+          "presentationIds": [
+            "paracetamol_iv_10mg_ml_50ml",
+            "paracetamol_iv_10mg_ml_100ml"
+          ],
+          "population": {
+            "minAgeMonthsExclusive": 24,
+            "maxAgeMonths": 155
           },
-          "dosePerAdministration": {
-            "min": null,
-            "max": null,
-            "unit": "mg_or_mg_per_kg",
-            "basis": "weight_based"
+          "weight": {
+            "required": true,
+            "unit": "kg",
+            "presentationSelection": "50mL_if_weight_lt_33kg;100mL_if_weight_gt_33kg"
           },
+          "doseAlternatives": [
+            {
+              "dose": 15,
+              "unit": "mg_per_kg",
+              "intervalHours": 6
+            },
+            {
+              "dose": 12.5,
+              "unit": "mg_per_kg",
+              "intervalHours": 4
+            }
+          ],
           "maxSingleDose": {
-            "value": null,
-            "unit": "mg",
-            "status": "not_defined"
-          },
-          "intervalHours": {
-            "min": 4,
-            "max": null,
-            "status": "defined"
+            "value": 15,
+            "unit": "mg_per_kg",
+            "status": "source_candidate"
           },
           "maxPer24h": {
-            "value": null,
-            "unit": "mg_or_mg_per_kg",
-            "status": "not_defined"
+            "value": 75,
+            "unit": "mg_per_kg",
+            "status": "source_candidate"
           },
           "administration": {
             "infusionMinutes": 15
           },
-          "adjustments": {
-            "renal": [
-              {
-                "measure": "CrCl",
-                "operator": "<=",
-                "value": 30,
-                "intervalHours": 6
-              }
-            ],
-            "hepatic": [],
-            "other": [
-              "weight_band",
-              "hepatic_risk"
-            ]
-          },
-          "accumulation": {
-            "scope": "same_drug_all_products_all_routes",
-            "periodHours": 24,
-            "enabled": false
-          },
           "source": {
-            "reference": "farmacos/paracetamol.md#modulo-2; SmPC IV del módulo 7",
-            "version": "pendiente_cotejo_producto_ISP"
+            "reference": "ISP Chile, Folleto profesional F-19185/11, pp. 1–5; tabla modificada con texto tachado",
+            "version": "RF256207/11; confirmar versión vigente"
           },
           "validationStatus": "draft",
           "blockingConditions": [
-            "numeric_weight_band_doses_not_normalized",
-            "exact_product_leaflet_required",
-            "all_routes_all_products_24h_total_required"
+            "age_13_boundary_not_defined",
+            "vial_weight_boundary_33kg_requires_exact_label_check",
+            "confirm_current_leaflet_and_registration",
+            "renal_adjustment_unresolved",
+            "all_routes_all_products_24h_total_required",
+            "never_enable_from_this_draft"
+          ]
+        },
+        {
+          "id": "para_iv_isp_adolescent_adult_under_or_equal50kg",
+          "scenario": "pain_fever_iv_over13_under_or_equal50kg",
+          "route": "intravenous",
+          "formulation": "infusion_solution_10mg_ml",
+          "presentationIds": [
+            "paracetamol_iv_10mg_ml_50ml",
+            "paracetamol_iv_10mg_ml_100ml"
           ],
-          "presentationId": "paracetamol_iv_10mg_ml"
+          "population": {
+            "minAgeMonthsExclusive": 156
+          },
+          "weight": {
+            "required": true,
+            "maxKg": 50,
+            "unit": "kg",
+            "presentationSelection": "50mL_if_weight_lt_33kg;100mL_if_weight_gt_33kg"
+          },
+          "doseAlternatives": [
+            {
+              "dose": 12.5,
+              "unit": "mg_per_kg",
+              "intervalHours": 4
+            },
+            {
+              "dose": 15,
+              "unit": "mg_per_kg",
+              "intervalHours": 6
+            }
+          ],
+          "maxSingleDose": {
+            "value": 15,
+            "unit": "mg_per_kg",
+            "capMg": 750,
+            "status": "source_candidate"
+          },
+          "maxPer24h": {
+            "value": 75,
+            "unit": "mg_per_kg",
+            "capMg": 3750,
+            "status": "source_candidate"
+          },
+          "administration": {
+            "infusionMinutes": 15
+          },
+          "source": {
+            "reference": "ISP Chile, Folleto profesional F-19185/11, pp. 1–5; tabla modificada con texto tachado",
+            "version": "RF256207/11; confirmar versión vigente"
+          },
+          "validationStatus": "draft",
+          "blockingConditions": [
+            "exact_50kg_boundary_overlaps_source_rows",
+            "age_13_boundary_not_defined",
+            "confirm_current_leaflet_and_registration",
+            "renal_adjustment_unresolved",
+            "all_routes_all_products_24h_total_required",
+            "never_enable_from_this_draft"
+          ]
+        },
+        {
+          "id": "para_iv_isp_adolescent_adult_at_least50kg",
+          "scenario": "pain_fever_iv_over13_at_least50kg",
+          "route": "intravenous",
+          "formulation": "infusion_solution_10mg_ml",
+          "presentationIds": [
+            "paracetamol_iv_10mg_ml_50ml",
+            "paracetamol_iv_10mg_ml_100ml"
+          ],
+          "population": {
+            "minAgeMonthsExclusive": 156
+          },
+          "weight": {
+            "required": true,
+            "minKg": 50,
+            "unit": "kg",
+            "presentationSelection": "100mL_only"
+          },
+          "doseAlternatives": [
+            {
+              "dose": 650,
+              "unit": "mg",
+              "intervalHours": 4
+            },
+            {
+              "dose": 1000,
+              "unit": "mg",
+              "intervalHours": 6
+            }
+          ],
+          "maxSingleDose": {
+            "value": 1000,
+            "unit": "mg",
+            "status": "source_candidate"
+          },
+          "maxPer24h": {
+            "value": 4000,
+            "unit": "mg",
+            "status": "source_candidate"
+          },
+          "administration": {
+            "infusionMinutes": 15
+          },
+          "source": {
+            "reference": "ISP Chile, Folleto profesional F-19185/11, pp. 1–5; tabla modificada con texto tachado",
+            "version": "RF256207/11; confirmar versión vigente"
+          },
+          "validationStatus": "draft",
+          "blockingConditions": [
+            "exact_50kg_boundary_overlaps_source_rows",
+            "age_13_boundary_not_defined",
+            "hepatic_risk_may_reduce_daily_maximum_to_3g",
+            "confirm_current_leaflet_and_registration",
+            "renal_adjustment_unresolved",
+            "all_routes_all_products_24h_total_required",
+            "never_enable_from_this_draft"
+          ]
         }
       ],
       "safetyRules": [
@@ -461,7 +584,13 @@
             "severe_hepatic_or_renal_disease"
           ],
           "action": "Do not infer a universal contraindication; check the exact route and current product label.",
-          "validationStatus": "draft"
+          "validationStatus": "draft",
+          "productSpecificNotes": {
+            "intravenous": {
+              "contraindication": "Severe hepatocellular insufficiency Child-Pugh >9 per ISP F-19185/11; confirm current leaflet.",
+              "renal": "The leaflet includes amended wording for severe renal impairment that conflicts with older interval language elsewhere in the same document; no renal rule may be automated until reconciled."
+            }
+          }
         },
         {
           "id": "para_low_weight_risk",
@@ -776,7 +905,10 @@
     "Cada regla debe definir explícitamente máximo por toma, máximo en 24 h, intervalo y redondeo; desconocido no equivale a ilimitado.",
     "Usar identificador de presentación y unidad de concentración exactos (mg/unidad, mg/mL o mg/5 mL).",
     "Para paracetamol, conocer exposición de las últimas 24 h de todos los productos y vías antes de calcular.",
-    "Las alternativas de carga de clopidogrel en SCA deben seleccionarse clínicamente; nunca inferir 300 frente a 600 mg solo por manejo médico o ICP."
+    "Las alternativas de carga de clopidogrel en SCA deben seleccionarse clínicamente; nunca inferir 300 frente a 600 mg solo por manejo médico o ICP.",
+    "F-19185/11: distinguish 50 mL (500 mg) and 100 mL (1,000 mg) vials and enforce product-specific age/weight restrictions.",
+    "F-19185/11: the old neonatal/infant dosing row is visibly superseded; never reuse the <=10 kg row for this product.",
+    "Resolve the exact 50 kg overlap, 13-year age boundary, and renal impairment amendment in the ISP F-19185/11 leaflet before enabling IV rules."
   ],
   "doseSourceFormat": {
     "purpose": "Contrato de lectura para el módulo 2. Cada pauta se presenta por población, vía y formulación; separar dosis por toma, intervalo, máximo acumulado en 24 h, ajustes y condiciones. No inferir datos ausentes.",
@@ -870,9 +1002,27 @@
       "No calcular si coinciden varias reglas sin prioridad determinista validada.",
       "No calcular si máximo, intervalo, ajuste o redondeo requerido está indefinido.",
       "No calcular ante incompatibilidad de vía/presentación o edad/peso fuera de rango.",
-      "No calcular paracetamol sin conocer la exposición acumulada de todos los productos y vías durante las últimas 24 h."
+      "No calcular paracetamol sin conocer la exposición acumulada de todos los productos y vías durante las últimas 24 h.",
+      "Paracetamol IV F-19185/11 is product-specific: 50 mL and 100 mL vials have different weight restrictions.",
+      "Do not use the superseded neonatal/infant IV row for F-19185/11; the amended leaflet restricts this product to patients older than 2 years.",
+      "Do not calculate at exactly 50 kg until the overlapping >=50 kg and <=50 kg source bands are resolved.",
+      "Do not calculate for age 13 years until the source's >13 years versus 2–12 years boundary is resolved.",
+      "Do not calculate IV with renal impairment until the amended ISP wording is clinically reconciled."
     ],
     "roundingPolicy": "Nunca redondear hacia arriba por sobre la dosis calculada o máximo validado; usar solo volúmenes medibles y unidades permitidas por la presentación.",
     "clinicianConfirmationRequired": true
-  }
+  },
+  "sourceConflicts": [
+    {
+      "drugSlug": "paracetamol",
+      "route": "intravenous",
+      "presentationIds": [
+        "paracetamol_iv_10mg_ml_50ml",
+        "paracetamol_iv_10mg_ml_100ml"
+      ],
+      "issue": "The current Markdown module contains a generic IV table with a <=10 kg row and a 4–6 hour renal interval. The exact ISP F-19185/11 leaflet limits use to >2 years, separates 50/100 mL vial restrictions, marks the old neonatal/infant table as superseded, contains revised dose alternatives, and has ambiguous boundaries at age 13 and 50 kg plus amended renal wording.",
+      "resolution": "Keep F-19185/11 candidate rules in draft and calculator disabled. Reconcile the displayed ficha and current product leaflet with independent clinical review before implementation.",
+      "source": "https://www.ispch.cl/sites/default/files/u7/F-19185-11.pdf"
+    }
+  ]
 }
