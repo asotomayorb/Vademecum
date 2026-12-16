@@ -585,3 +585,14 @@ Criterios:
 - Validación técnica: JSON parseado correctamente; comprobados IDs de presentación, reglas por fármaco, estado draft y bloqueos de acumulación/selección clínica. Pendiente validación semántica de cada campo, cotejo ISP por producto y pruebas unitarias de límites/conversiones.
 - Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
 - Estado: [PENDIENTE: revisar semántica de reglas y fuentes por presentación; normalizar todas las pautas IV y ajustes; validar clínicamente y probar límites antes de implementar cualquier cálculo].
+
+
+- Instrucción actual: continuar normalización posológica IV por producto exacto, sin activar cálculos.
+- Archivos modificados: `farmacos/reglas-clinicas.json` y `README.md`. No se modificó la ficha Markdown porque el folleto ISP disponible contiene enmiendas históricas y límites que requieren confirmar vigencia antes de cambiar la pauta visible.
+- Paracetamol IV, registro ISP F-19185/11: se separaron las presentaciones de 50 mL (500 mg) y 100 mL (1.000 mg), ambas a 10 mg/mL, con restricciones de peso/edad asociadas. Se retiró la regla IV genérica anterior del modelo estructurado y se incorporaron tres escenarios candidatos basados en la tabla modificada del folleto, todos en estado `draft`.
+- Hallazgo regulatorio crítico: el folleto ISP limita el producto a mayores de 2 años; el vial de 50 mL se restringe a niños mayores de 2 años y <33 kg, y el de 100 mL a pacientes >33 kg. La pauta neonatal/infantil ≤10 kg del texto histórico aparece tachada/supersedida en el mismo documento y no debe reutilizarse para este registro. La ficha Markdown actual conserva una tabla IV genérica que aún no ha sido conciliada con el folleto exacto.
+- Límites pendientes: el documento presenta un solapamiento a los 50 kg entre las bandas `≥50 kg` y `≤50 kg`, una frontera no resuelta a los 13 años, y texto renal enmendado que no permite fijar con seguridad un ajuste automático. Estas condiciones se incorporaron como bloqueos explícitos.
+- Fuentes revisadas: ISP Chile, folleto profesional F-19185/11, secciones 4.1–4.4 y páginas 1–5 (documento con texto tachado y modificaciones); no se considera confirmada su vigencia actual para automatización.
+- Validación técnica: JSON parseable; comprobados IDs de viales, asociación de reglas IV al registro F-19185/11, estado `draft` y automatización desactivada. Sin cambios de interfaz ni cálculo clínico.
+- Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
+- Estado: [PENDIENTE: confirmar versión vigente del folleto ISP F-19185/11 y registro comercial; resolver límites 13 años/33 kg/50 kg y ajuste renal; conciliar módulo 2 visible con la ficha exacta y realizar revisión clínica independiente antes de habilitar cálculo].
