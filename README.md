@@ -606,3 +606,11 @@ Criterios:
 - Validación técnica: JSON parseable; confirmados seis escenarios de clopidogrel, regla FA en borrador, enlace al registro y automatización desactivada. No se realizaron pruebas clínicas.
 - Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
 - Estado: [PENDIENTE: cotejar el folleto profesional vigente de F-25050/24 y validar posologías/estrategias para FA; completar revisión clínica independiente y pruebas unitarias antes de habilitar cálculos].
+
+
+- Instrucción actual: continuar la auditoría regulatoria de clopidogrel F-25050/24 antes de validar reglas de cálculo.
+- Archivos modificados: solo `README.md`; no se modificaron fichas ni reglas clínicas porque no se obtuvo el folleto profesional vigente exacto del producto.
+- Hallazgo ISP: la ficha pública vigente F-25050/24 contiene texto internamente inconsistente en fibrilación auricular: primero incluye una frase sobre pacientes que pueden recibir VKA y luego describe el escenario de pacientes que no pueden recibir VKA; además señala mayor beneficio clínico de VKA. La regla estructurada se mantiene limitada a pacientes no elegibles para VKA y en estado `draft`, con coadministración de AAS y revisión especializada como bloqueos.
+- Fuentes no equivalentes: el folleto de Clotrombix disponible públicamente corresponde a otro producto/titular; los folletos ISP F-16637/07 y otros registros de clopidogrel son referencias de otros productos o versiones y no validan F-25050/24. No se transfieren posologías ni criterios de un producto a otro sin cotejo.
+- Modelo verificado: `farmacos/reglas-clinicas.json` parsea correctamente (v1.1); la regla `clopidogrel_atrial_fibrillation_vka_ineligible` permanece en `draft`, sin dosis de carga ni máximo de 24 h definidos. Automatización global y del medicamento continúan desactivadas.
+- Estado: [PENDIENTE: obtener y cotejar el folleto profesional vigente exacto de F-25050/24 y aclarar el texto regulatorio contradictorio; no habilitar cálculo de FA hasta revisión clínica independiente y pruebas unitarias].
