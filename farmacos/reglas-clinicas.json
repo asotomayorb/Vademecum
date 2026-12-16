@@ -74,7 +74,8 @@
         "acute_coronary_syndrome",
         "pci",
         "other",
-        "unknown"
+        "unknown",
+        "atrial_fibrillation"
       ],
       "default": "unknown"
     },
@@ -619,7 +620,9 @@
               "strengthMg": 75,
               "ispRegistration": "F-25050/24",
               "registrationStatus": "vigente",
-              "presentationId": "clopidogrel_75mg_tablet"
+              "presentationId": "clopidogrel_75mg_tablet",
+              "ispRegistryUrl": "https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-25050%2F24",
+              "registryCheckedDate": "2026-12-16"
             }
           ],
           "strengthRequired": true
@@ -854,6 +857,65 @@
           "blockingConditions": [
             "exact_strategy_and_guideline_review_required"
           ]
+        },
+        {
+          "id": "clopidogrel_atrial_fibrillation_vka_ineligible",
+          "scenario": "atrial_fibrillation_increased_vascular_risk_not_eligible_for_vka",
+          "route": "oral",
+          "presentationId": "clopidogrel_75mg_tablet",
+          "dosePerAdministration": {
+            "min": 75,
+            "max": 75,
+            "unit": "mg",
+            "basis": "fixed"
+          },
+          "maxSingleDose": {
+            "value": 75,
+            "unit": "mg",
+            "status": "draft_reference"
+          },
+          "loadingDose": {
+            "value": null,
+            "unit": "mg",
+            "status": "not_defined"
+          },
+          "maintenanceDose": {
+            "value": 75,
+            "unit": "mg",
+            "status": "draft_reference"
+          },
+          "intervalHours": {
+            "min": 24,
+            "max": 24,
+            "status": "draft_reference"
+          },
+          "maxPer24h": {
+            "value": null,
+            "unit": "mg",
+            "status": "not_defined"
+          },
+          "duration": {
+            "value": null,
+            "unit": "months",
+            "status": "individualize"
+          },
+          "coTherapy": {
+            "required": "aspirin",
+            "vkaEligibility": "not_eligible_for_vka"
+          },
+          "clinicalCaution": "The ISP product record states that VKA has greater clinical benefit than aspirin alone or aspirin plus clopidogrel; this scenario is limited to patients unable to receive VKA and is not an equivalent substitute for anticoagulation when anticoagulation is feasible.",
+          "source": {
+            "reference": "ISP product record F-25050/24; standard clopidogrel 75 mg/day labeling requires product leaflet confirmation",
+            "version": "ISP record current registry status checked 2026-12-16"
+          },
+          "validationStatus": "draft",
+          "blockingConditions": [
+            "verify_exact_current_professional_leaflet_and_dose",
+            "confirm_vka_ineligibility_and_antithrombotic_strategy",
+            "aspirin_co_therapy_required",
+            "loading_dose_not_defined_by_registry_record",
+            "specialist_review_required"
+          ]
         }
       ],
       "safetyRules": [
@@ -891,6 +953,16 @@
           ],
           "action": "Display the genotype-specific alternative/clinical review warning; do not auto-adjust clopidogrel dose.",
           "validationStatus": "draft"
+        },
+        {
+          "id": "clop_af_vka_preference",
+          "severity": "caution",
+          "when": [
+            "atrial_fibrillation",
+            "eligible_for_vka"
+          ],
+          "action": "Do not use clopidogrel plus aspirin as an equivalent substitute; the ISP product record states VKA provides greater clinical benefit. Review current anticoagulation guideline and patient-specific eligibility.",
+          "validationStatus": "draft"
         }
       ]
     }
@@ -908,7 +980,8 @@
     "Las alternativas de carga de clopidogrel en SCA deben seleccionarse clínicamente; nunca inferir 300 frente a 600 mg solo por manejo médico o ICP.",
     "F-19185/11: distinguish 50 mL (500 mg) and 100 mL (1,000 mg) vials and enforce product-specific age/weight restrictions.",
     "F-19185/11: the old neonatal/infant dosing row is visibly superseded; never reuse the <=10 kg row for this product.",
-    "Resolve the exact 50 kg overlap, 13-year age boundary, and renal impairment amendment in the ISP F-19185/11 leaflet before enabling IV rules."
+    "Resolve the exact 50 kg overlap, 13-year age boundary, and renal impairment amendment in the ISP F-19185/11 leaflet before enabling IV rules.",
+    "For clopidogrel F-25050/24, include the ISP-registered atrial fibrillation indication only when vascular risk is increased and the patient cannot receive VKA; do not present clopidogrel plus aspirin as equivalent to anticoagulation."
   ],
   "doseSourceFormat": {
     "purpose": "Contrato de lectura para el módulo 2. Cada pauta se presenta por población, vía y formulación; separar dosis por toma, intervalo, máximo acumulado en 24 h, ajustes y condiciones. No inferir datos ausentes.",
