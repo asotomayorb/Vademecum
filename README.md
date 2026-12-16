@@ -596,3 +596,13 @@ Criterios:
 - Validación técnica: JSON parseable; comprobados IDs de viales, asociación de reglas IV al registro F-19185/11, estado `draft` y automatización desactivada. Sin cambios de interfaz ni cálculo clínico.
 - Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
 - Estado: [PENDIENTE: confirmar versión vigente del folleto ISP F-19185/11 y registro comercial; resolver límites 13 años/33 kg/50 kg y ajuste renal; conciliar módulo 2 visible con la ficha exacta y realizar revisión clínica independiente antes de habilitar cálculo].
+
+
+- Instrucción actual: continuar auditoría de indicaciones registradas y preparar reglas de cálculo sin activar la automatización.
+- Archivos modificados: `farmacos/clopidogrel.md`, `farmacos/reglas-clinicas.json` y `README.md`.
+- Clopidogrel, indicaciones: se añadió fibrilación auricular con riesgo vascular aumentado cuando el paciente no puede recibir antagonistas de vitamina K (VKA), en combinación con AAS, conforme a la ficha vigente del registro ISP F-25050/24. Se explicitó que el propio registro reconoce mayor beneficio clínico de VKA frente a AAS solo o AAS más clopidogrel; no presentar esta combinación como sustituto equivalente de anticoagulación cuando esta es posible.
+- Modelo estructurado: se incorporó `atrial_fibrillation` al vocabulario de indicaciones, se vinculó el registro ISP vigente F-25050/24 a la presentación de 75 mg y se creó una regla de mantenimiento candidata de 75 mg/24 h, con carga no definida y bloqueos para confirmar folleto profesional, elegibilidad para VKA y coadministración de AAS. La regla permanece en `draft`.
+- Fuentes: ficha oficial ISP F-25050/24, estado vigente, indicaciones registradas y fecha de renovación; el detalle de posología del folleto profesional exacto aún debe cotejarse antes de validar la regla.
+- Validación técnica: JSON parseable; confirmados seis escenarios de clopidogrel, regla FA en borrador, enlace al registro y automatización desactivada. No se realizaron pruebas clínicas.
+- Render: Static Site con auto deploy; sin cambios de dependencias, variables de entorno ni comandos build/start.
+- Estado: [PENDIENTE: cotejar el folleto profesional vigente de F-25050/24 y validar posologías/estrategias para FA; completar revisión clínica independiente y pruebas unitarias antes de habilitar cálculos].
