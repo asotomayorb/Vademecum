@@ -23,8 +23,11 @@
     if (rule.validationStatus !== "enabled") reasons.push("La regla clínica no está validada y habilitada.");
     if (!patient || !patient.presentationId) reasons.push("Falta seleccionar la presentación exacta.");
     else if (!(medication.presentations || []).some(group =>
-      (group.formulations || []).some(formulation => formulation.presentationId === patient.presentationId)
-    )) reasons.push("La presentación no pertenece al medicamento seleccionado.");
+      group.route === patient.route && (group.formulations || []).some(formulation => formulation.presentationId === patient.presentationId)
+    )) reasons.push("La presentación no corresponde a la vía seleccionada.");
+    if (drugSlug === "paracetamol" && !(Number.isFinite(patient?.cumulativeParacetamolMg) && patient.cumulativeParacetamolMg >= 0)) {
+      reasons.push("Falta registrar la exposición total de paracetamol de las últimas 24 horas, sumando todas las vías y productos.");
+    }
 
     if (rule.maxPer24h?.status !== "defined" || !Number.isFinite(rule.maxPer24h?.value)) {
       reasons.push("El máximo acumulado en 24 horas no está definido.");
@@ -34,6 +37,10 @@
     }
     if (rule.weightRequired && !(Number.isFinite(patient?.weightKg) && patient.weightKg > 0)) {
       reasons.push("Falta un peso válido para esta regla.");
+    }
+    if (rule.weight && Number.isFinite(patient?.weightKg)) {
+      if (Number.isFinite(rule.weight.minKg) && patient.weightKg < rule.weight.minKg) reasons.push("Peso inferior al rango de la regla.");
+      if (Number.isFinite(rule.weight.maxKg) && patient.weightKg > rule.weight.maxKg) reasons.push("Peso superior al rango de la regla.");
     }
     if (rule.population) {
       if (!Number.isFinite(patient?.ageMonths)) reasons.push("Falta edad exacta en meses para comprobar el rango.");
