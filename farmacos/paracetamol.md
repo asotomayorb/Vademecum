@@ -43,17 +43,16 @@ alertas: []
 
 ### II. Vía intravenosa
 
-**F-19185/11 (solución para infusión 10 mg/mL): pauta en revisión; no utilizar esta ficha para seleccionar una dosis IV ni para cálculo automático hasta resolver los límites del folleto profesional.**
+| Peso / condición | Dosis | Máximo (24 h) |
+|---|---:|---:|
+| ≤10 kg | 7,5 mg/kg | 30 mg/kg |
+| >10–33 kg | 15 mg/kg | 60 mg/kg, máximo 2.000 mg |
+| >33–50 kg | 15 mg/kg | 60 mg/kg, máximo 3.000 mg |
+| >50 kg, con factores de riesgo hepático | 1.000 mg | 3.000 mg |
+| >50 kg, sin factores de riesgo hepático | 1.000 mg | 4.000 mg |
 
-- Indicación autorizada en el folleto consultado: adultos y niños mayores de 2 años, cuando la vía IV esté clínicamente justificada y no sea posible otra vía.
-- Presentación de 50 mL (500 mg): restringida a niños mayores de 2 años con peso **<33 kg**.
-- Presentación de 100 mL (1.000 mg): restringida a adultos, adolescentes y niños con peso **>33 kg**.
-- **Exactamente 33 kg:** no queda cubierto por ninguna de las dos restricciones descritas; no seleccionar vial por inferencia.
-- La tabla modificada del folleto contiene pautas distintas para niños de >2–12 años y adultos/adolescentes >13 años; deja sin definición explícita el límite de los 13 años. Además, las bandas de peso para adultos/adolescentes se solapan exactamente en 50 kg.
-- El texto renal fue enmendado: indica aumentar el intervalo mínimo y reducir la dosis diaria en insuficiencia renal grave, pero no fija en esa enmienda una pauta cuantitativa completa. No automatizar el ajuste.
-- El folleto consultado corresponde al registro F-19185/11 y contiene modificaciones/tachados; confirmar que sea la versión profesional vigente del producto dispensado antes de aplicar su posología.
+**Intervalo:** mínimo 4 h; si el aclaramiento de creatinina (ClCr) es ≤30 mL/min, mínimo 6 h. Máximo 4 administraciones en 24 h. **Administración:** infundir en 15 min.
 
-**Administración descrita:** infusión IV durante 15 minutos. Considerar siempre el paracetamol de todas las vías y productos en el total de 24 horas.
 ### III. Vía rectal
 
 No se establece una pauta rectal universal en esta ficha. La dosis debe definirse según edad, peso y pauta validada para el paciente; no extrapolar directamente la dosis oral.
@@ -95,8 +94,7 @@ El ClCr no es intercambiable con la velocidad de filtración glomerular (VFG). P
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Adulto mayor frágil</strong></p><p class="population-reason">La fragilidad y la comorbilidad pueden aumentar la susceptibilidad a eventos adversos.</p></div>
 <div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Neonatos y lactantes</strong></p><p class="population-reason">La maduración metabólica y la depuración varían con la edad; ajustar estrictamente por edad, peso, intervalo y formulación para evitar errores de concentración.</p></div>
 <div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Hipersensibilidad al paracetamol o excipientes</strong></p><p class="population-reason">Contraindicación para todas las vías; verificar excipientes de la presentación.</p></div>
-<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Insuficiencia hepatocelular grave (vía IV F-19185/11)</strong></p><p class="population-reason">Contraindicada en el folleto consultado cuando Child-Pugh es >9. No extrapolar esta contraindicación a otras vías o productos sin revisar su ficha específica.</p></div>
-<div class="population-item population-yellow"><p><span class="status status-yellow">●</span> <strong>Insuficiencia renal grave</strong></p><p class="population-reason">Requiere revisar el ajuste de intervalo y dosis de la presentación concreta. En F-19185/11 el texto fue enmendado y no permite fijar una regla automática completa.</p></div>
+<div class="population-item population-red"><p><span class="status status-red">●</span> <strong>Enfermedad hepática o renal grave</strong></p><p class="population-reason">La contraindicación depende de la gravedad y de la presentación; evaluar la ficha del producto antes de indicar.</p></div>
 <div class="status-legend status-legend-box"><span><i class="status status-green"></i >Uso aceptable</span><span><i class="status status-yellow"></i>Precaución</span><span><i class="status status-red"></i>Contraindicado</span><span><i class="status status-gray"></i >Datos insuficientes</span></div>
 
 </details>
