@@ -243,3 +243,23 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
 .select-trigger.category-option.cat-pain{background:#e9eefc;color:#405c9c;border-color:#d4def7}
 .select-trigger.category-option.cat-other{background:#edf0f4;color:#596575;border-color:#dfe4ea}
 [data-theme=dark] .select-trigger.category-option{filter:saturate(.8) brightness(.82);border-color:#ffffff24}
+
+/* Prototipo de calculadora: formulario compacto y estados de bloqueo visibles. */
+.dose-calculator{margin:0 0 18px;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:visible}
+.dose-calculator details>summary{padding:15px 17px;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;color:var(--ink);font-size:14px;font-weight:750;list-style-position:inside}
+.calculator-state{padding:4px 8px;border-radius:20px;background:var(--soft);color:var(--muted);font-size:10px;font-weight:700}
+.calculator-intro{margin:0;padding:0 17px 12px;color:var(--muted);font-size:11px;line-height:1.5}
+.calculator-form{padding:0 17px 15px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.calculator-form label{display:grid;gap:5px;color:var(--muted);font-size:10px;font-weight:700}
+.calculator-form input,.calculator-form select{width:100%;min-width:0;height:38px;padding:0 9px;border:1px solid var(--line);border-radius:7px;background:var(--soft);color:var(--ink);font:12px "DM Sans",sans-serif}
+.calculator-actions{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding-top:2px}
+.calculator-actions button{min-height:37px;padding:0 15px;border:0;border-radius:7px;background:var(--accent);color:white;font:700 11px "DM Sans",sans-serif;cursor:pointer}
+.calculator-actions span{color:var(--muted);font-size:10px}
+.calculator-result{margin:0 17px 16px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--soft);font-size:11px;line-height:1.5}
+.calculator-result strong{display:block;margin-bottom:4px;color:var(--ink);font-size:12px}
+.calculator-result p{margin:0;color:var(--muted)}
+.calculator-result ul{margin:5px 0 0;padding-left:18px;color:var(--muted)}
+.calculator-result li+li{margin-top:3px}
+.calculator-result.blocked{border-color:#e4c7a4;background:color-mix(in srgb,#e9a94d 8%,var(--surface))}
+@media(max-width:760px){.calculator-form{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:430px){.calculator-form{grid-template-columns:1fr}.dose-calculator details>summary{align-items:flex-start;flex-direction:column}.calculator-actions{align-items:flex-start;flex-direction:column}}
