@@ -64,7 +64,8 @@
     const med = selectedMedication();
     const patient = {
       presentationId: $("calcPresentation").value,
-      ageMonths: $("calcAge").value === "" ? null : Number($("calcAge").value) * 12,
+      route: $("calcRoute").value,
+      ageMonths: $("calcAge").value === "" ? null : Number($("calcAge").value),
       weightKg: $("calcWeight").value === "" ? null : Number($("calcWeight").value),
       renalFunction: $("calcRenal").value === "" ? null : Number($("calcRenal").value),
       cumulativeParacetamolMg: $("calcCumulative").value === "" ? null : Number($("calcCumulative").value)
