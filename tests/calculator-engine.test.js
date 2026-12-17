@@ -23,7 +23,7 @@ test("blocks paracetamol because its automation and rules are not enabled", () =
     rules,
     "paracetamol",
     "para_oral_adult_reference",
-    { presentationId: "paracetamol_tablet_500mg", ageMonths: 360, weightKg: 70 }
+    { presentationId: "paracetamol_tablet_500mg", route: "oral", ageMonths: 360, weightKg: 70, cumulativeParacetamolMg: 0 }
   );
   assert.equal(result.status, "blocked");
   assert.ok(result.reasons.some(reason => reason.includes("automatización")));
@@ -35,7 +35,7 @@ test("blocks clopidogrel because its automation and rules are not enabled", () =
     rules,
     "clopidogrel",
     "clopidogrel_secondary_prevention",
-    { presentationId: "clopidogrel_75mg_tablet", ageMonths: 720 }
+    { presentationId: "clopidogrel_75mg_tablet", route: "oral", ageMonths: 720 }
   );
   assert.equal(result.status, "blocked");
   assert.ok(result.reasons.some(reason => reason.includes("automatización")));
@@ -47,8 +47,30 @@ test("blocks a weight-based rule when patient weight is missing", () => {
     rules,
     "paracetamol",
     "para_oral_pediatric_reference",
-    { presentationId: "paracetamol_syrup_120mg_5ml", ageMonths: 120 }
+    { presentationId: "paracetamol_syrup_120mg_5ml", route: "oral", ageMonths: 120, cumulativeParacetamolMg: 0 }
   );
   assert.equal(result.status, "blocked");
   assert.ok(result.reasons.some(reason => reason.includes("peso válido")));
+});
+
+test("blocks paracetamol when cumulative 24-hour exposure is absent", () => {
+  const result = engine.evaluateRule(
+    rules,
+    "paracetamol",
+    "para_oral_adult_reference",
+    { presentationId: "paracetamol_tablet_500mg", route: "oral", ageMonths: 360, weightKg: 70 }
+  );
+  assert.equal(result.status, "blocked");
+  assert.ok(result.reasons.some(reason => reason.includes("exposición total")));
+});
+
+test("blocks a presentation selected with a mismatched route", () => {
+  const result = engine.evaluateRule(
+    rules,
+    "paracetamol",
+    "para_oral_adult_reference",
+    { presentationId: "paracetamol_tablet_500mg", route: "intravenous", ageMonths: 360, weightKg: 70, cumulativeParacetamolMg: 0 }
+  );
+  assert.equal(result.status, "blocked");
+  assert.ok(result.reasons.some(reason => reason.includes("vía seleccionada")));
 });
