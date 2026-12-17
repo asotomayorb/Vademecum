@@ -12,7 +12,7 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 
 **Clase:** antiagregante plaquetario; profármaco inhibidor irreversible del receptor P2Y₁₂. Su activación depende principalmente de la isoenzima 2C19 del citocromo P450 (CYP2C19). En síndrome coronario agudo (SCA) con intervención coronaria percutánea (ICP), ticagrelor o prasugrel se prefieren sobre clopidogrel cuando no están contraindicados; clopidogrel se utiliza cuando aquellos no son adecuados, no están disponibles o según estrategia clínica (incluida fibrinólisis).
 
-**Indicaciones:** prevención de eventos aterotrombóticos tras infarto de miocardio (IM) o accidente cerebrovascular (ACV) isquémico y en enfermedad arterial periférica (EAP); también en síndrome coronario agudo (SCA), según estrategia de manejo y en combinación con ácido acetilsalicílico (AAS) cuando corresponda. El registro ISP del producto F-25050/24 incluye además fibrilación auricular (FA) con riesgo vascular aumentado cuando el paciente no puede recibir antagonistas de la vitamina K (VKA), en combinación con AAS. El propio registro señala que VKA ofrece mayor beneficio clínico que AAS solo o AAS más clopidogrel; esta indicación no debe interpretarse como alternativa equivalente a la anticoagulación cuando esta sea posible.
+**Indicaciones:** prevención de eventos aterotrombóticos tras infarto de miocardio (IM) o accidente cerebrovascular (ACV) isquémico y en enfermedad arterial periférica (EAP); también en síndrome coronario agudo (SCA), según estrategia de manejo y en combinación con ácido acetilsalicílico (AAS) cuando corresponda. Además, fibrilación auricular (FA) con riesgo vascular aumentado cuando el paciente no puede recibir antagonistas de la vitamina K (VKA), en combinación con AAS. En pacientes elegibles para anticoagulación, los VKA ofrecen mayor beneficio clínico que AAS solo o AAS más clopidogrel; esta combinación no debe interpretarse como alternativa equivalente a la anticoagulación cuando esta sea posible.
 
 **Presentación:**
 
@@ -132,7 +132,6 @@ Puede prolongar el tiempo de sangría y causar complicaciones hemorrágicas. No 
 
 <ul>
 <li><a href="https://registrosanitario.ispch.gob.cl/Ficha.aspx?RegistroISP=F-25050%2F24" target="_blank" rel="noreferrer">ISP Chile, ficha vigente del producto F-25050/24 (indicaciones registradas y estado sanitario).</a></li>
-<li>ISP Chile, folleto profesional clopidogrel 75 mg.</li>
 <li><a href="https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes%5Ctop-things-to-know" target="_blank" rel="noreferrer">AHA/ACC 2025, guía de síndrome coronario agudo</a>.</li>
 <li><a href="https://www.jacc.org/doi/10.1016/j.jacc.2023.04.003" target="_blank" rel="noreferrer">AHA/ACC 2023, enfermedad coronaria crónica y DAPT tras PCI</a>.</li>
 <li><a href="https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001285" target="_blank" rel="noreferrer">AHA/ACC 2024, manejo perioperatorio</a>.</li>
