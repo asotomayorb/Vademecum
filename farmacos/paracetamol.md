@@ -43,22 +43,22 @@ alertas: []
 
 ### II. Vía intravenosa
 
-**Referencia de producto:** solución para infusión 10 mg/mL, registro ISP F-19185/11. La dosis y el vial deben seleccionarse según la pauta modificada del folleto profesional.
+Solución 10 mg/mL. Seleccionar el vial según peso y edad.
 
-| Población / peso | Presentación | Dosis por administración | Intervalo | Máximo (24 h) |
-|---|---|---:|---:|---:|
-| Niños >2–12 años, >10 kg y <33 kg | Vial 50 mL | 15 mg/kg o 12,5 mg/kg | Cada 6 h o cada 4 h, respectivamente | 75 mg/kg |
-| Niños >2–12 años, >33 kg | Vial 100 mL | 15 mg/kg o 12,5 mg/kg | Cada 6 h o cada 4 h, respectivamente | 75 mg/kg |
-| Adolescentes y adultos >13 años, >33 kg y ≤50 kg | Vial 100 mL | 15 mg/kg o 12,5 mg/kg | Cada 6 h o cada 4 h, respectivamente | 75 mg/kg, máximo 3.750 mg |
-| Adolescentes y adultos >13 años, ≥50 kg | Vial 100 mL | 1.000 mg o 650 mg | Cada 6 h o cada 4 h, respectivamente | 4.000 mg |
+| Grupo (edad; peso) | Dosis e intervalo | Máx./24 h | Vial |
+|---|---|---:|---:|
+| Niños >2–12 a; >10–<33 kg | 15 mg/kg c/6 h o 12,5 mg/kg c/4 h | 75 mg/kg | 50 mL |
+| Niños >2–12 a; >33 kg | 15 mg/kg c/6 h o 12,5 mg/kg c/4 h | 75 mg/kg | 100 mL |
+| >13 a; >33–≤50 kg | 15 mg/kg c/6 h o 12,5 mg/kg c/4 h | 75 mg/kg (máx. 3.750 mg) | 100 mL |
+| >13 a; ≥50 kg | 1.000 mg c/6 h o 650 mg c/4 h | 4.000 mg | 100 mL |
 
-**Factores de riesgo hepático:** en adultos con insuficiencia hepatocelular, alcoholismo crónico, malnutrición crónica o deshidratación, el folleto limita la dosis máxima diaria a 3.000 mg. Considerar el aporte de todos los productos y vías.
+**Riesgo hepático:** en adultos con insuficiencia hepatocelular, alcoholismo crónico, malnutrición o deshidratación, máximo 3.000 mg/24 h.
 
-**Límites del folleto que requieren aclaración y bloquean el cálculo:** no se debe extrapolar la antigua fila ≤10 kg, que aparece tachada en el folleto modificado; el vial de 50 mL se restringe a niños mayores de 2 años con peso <33 kg y el de 100 mL a pacientes >33 kg. El texto deja sin resolver el peso exacto de 33 kg, el solapamiento de las filas ≤50 kg y ≥50 kg (50 kg exactos), y la edad exacta de 13 años. Tampoco queda definida una presentación para adolescentes >13 años con peso ≤33 kg. No seleccionar automáticamente una fila para esos casos.
+**Límites:** no usar esta tabla para ≤10 kg. No están resueltos los límites exactos de 13 años, 33 kg y 50 kg, ni la selección de vial en adolescentes >13 años con ≤33 kg. No extrapolar dosis en esos casos.
 
-**Función renal:** con ClCr ≤30 mL/min, el folleto modificado indica aumentar el intervalo mínimo y reducir la dosis total diaria, pero el intervalo de 6 h que aparecía en el texto anterior está tachado y no se especifica un nuevo valor numérico. Individualizar; no automatizar este ajuste.
+**Insuficiencia renal:** con ClCr ≤30 mL/min, prolongar el intervalo y reducir la dosis diaria; el intervalo exacto no está definido. Individualizar.
 
-**Administración:** infundir en 15 min. Incluir siempre la dosis en mg y el volumen en mL; contabilizar el paracetamol de todos los productos y vías en 24 h.
+**Administración:** infundir en 15 min. Registrar dosis (mg) y volumen (mL); sumar el paracetamol de todas las vías y productos en 24 h.
 
 ### III. Vía rectal
 
