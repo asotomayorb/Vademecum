@@ -477,8 +477,8 @@
           "weight": {
             "required": true,
             "minKgExclusive": 33,
-            "maxKg": 50,
-            "unit": "kg"
+            "unit": "kg",
+            "maxKgExclusive": 50
           },
           "doseAlternatives": [
             {
@@ -519,14 +519,15 @@
             "vial_100ml_restricted_to_weight_over_33kg",
             "renal_adjustment_numeric_value_unresolved",
             "all_routes_all_products_24h_total_required",
-            "never_enable_from_this_draft"
+            "never_enable_from_this_draft",
+            "adult_hepatic_risk_requires_maximum_dose_review"
           ],
           "displayName": "Adolescentes/adultos >13 años, >33 a ≤50 kg",
           "presentationWeightConstraints": [
             {
               "presentationId": "paracetamol_iv_10mg_ml_100ml",
               "minKgExclusive": 33,
-              "maxKg": 50
+              "maxKgExclusive": 50
             }
           ]
         },
