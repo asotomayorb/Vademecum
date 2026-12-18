@@ -113,3 +113,26 @@ test("calculator display options distinguish the 300 mg and 600 mg ACS loads", (
   assert.equal(rules.medications.find(item => item.drugSlug === "clopidogrel").doseRules.find(item => item.id === "clopidogrel_acs_load_300_option").displayName, "SCA sin fibrinólisis — carga 300 mg");
   assert.equal(rules.medications.find(item => item.drugSlug === "clopidogrel").doseRules.find(item => item.id === "clopidogrel_acs_load_600_option").displayName, "SCA sin fibrinólisis — carga 600 mg");
 });
+
+
+test("blocks the exact 50 kg overlap in the <=50 kg calculator option", () => {
+  const result = engine.evaluateRule(
+    rules,
+    "paracetamol",
+    "para_iv_isp_adolescent_adult_under_or_equal50kg",
+    { presentationId: "paracetamol_iv_10mg_ml_100ml", route: "intravenous", ageMonths: 240, weightKg: 50, cumulativeParacetamolMg: 0 }
+  );
+  assert.equal(result.status, "blocked");
+  assert.ok(result.reasons.some(reason => reason.includes("límite superior exclusivo")));
+});
+
+test("blocks IV paracetamol at or below 10 kg because the active leaflet does not provide that row", () => {
+  const result = engine.evaluateRule(
+    rules,
+    "paracetamol",
+    "para_iv_isp_child_over2_to12",
+    { presentationId: "paracetamol_iv_10mg_ml_50ml", route: "intravenous", ageMonths: 120, weightKg: 10, cumulativeParacetamolMg: 0 }
+  );
+  assert.equal(result.status, "blocked");
+  assert.ok(result.reasons.some(reason => reason.includes("límite inferior exclusivo")));
+});
