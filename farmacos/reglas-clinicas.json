@@ -409,8 +409,7 @@
           },
           "weight": {
             "required": true,
-            "unit": "kg",
-            "presentationSelection": "50mL_if_weight_lt_33kg;100mL_if_weight_gt_33kg"
+            "unit": "kg"
           },
           "doseAlternatives": [
             {
@@ -438,17 +437,30 @@
             "infusionMinutes": 15
           },
           "source": {
-            "reference": "ISP Chile, Folleto profesional F-19185/11, pp. 1–5; tabla modificada con texto tachado",
-            "version": "RF256207/11; confirmar versión vigente"
+            "reference": "ISP Chile, folleto profesional F-19185/11 (RF256207/11), pp. 1–5; texto modificado con supresiones visibles",
+            "version": "pauta modificada identificada; confirmar versión/alcance regulatorio del producto"
           },
           "validationStatus": "draft",
           "blockingConditions": [
-            "age_13_boundary_not_defined",
-            "vial_weight_boundary_33kg_requires_exact_label_check",
+            "exact_age_13_boundary_not_defined",
+            "weight_10kg_and_33kg_boundaries_not_defined",
+            "vial_selection_must_match_weight_band",
             "confirm_current_leaflet_and_registration",
-            "renal_adjustment_unresolved",
+            "renal_adjustment_numeric_value_unresolved",
             "all_routes_all_products_24h_total_required",
             "never_enable_from_this_draft"
+          ],
+          "displayName": "Niños >2–12 años (selección de vial según peso)",
+          "presentationWeightConstraints": [
+            {
+              "presentationId": "paracetamol_iv_10mg_ml_50ml",
+              "minKgExclusive": 10,
+              "maxKgExclusive": 33
+            },
+            {
+              "presentationId": "paracetamol_iv_10mg_ml_100ml",
+              "minKgExclusive": 33
+            }
           ]
         },
         {
@@ -457,7 +469,6 @@
           "route": "intravenous",
           "formulation": "infusion_solution_10mg_ml",
           "presentationIds": [
-            "paracetamol_iv_10mg_ml_50ml",
             "paracetamol_iv_10mg_ml_100ml"
           ],
           "population": {
@@ -465,9 +476,9 @@
           },
           "weight": {
             "required": true,
+            "minKgExclusive": 33,
             "maxKg": 50,
-            "unit": "kg",
-            "presentationSelection": "50mL_if_weight_lt_33kg;100mL_if_weight_gt_33kg"
+            "unit": "kg"
           },
           "doseAlternatives": [
             {
@@ -497,17 +508,26 @@
             "infusionMinutes": 15
           },
           "source": {
-            "reference": "ISP Chile, Folleto profesional F-19185/11, pp. 1–5; tabla modificada con texto tachado",
-            "version": "RF256207/11; confirmar versión vigente"
+            "reference": "ISP Chile, folleto profesional F-19185/11 (RF256207/11), p. 4; tabla modificada con rangos ≤50 kg",
+            "version": "pauta modificada identificada; confirmar versión/alcance regulatorio del producto"
           },
           "validationStatus": "draft",
           "blockingConditions": [
-            "exact_50kg_boundary_overlaps_source_rows",
             "age_13_boundary_not_defined",
-            "confirm_current_leaflet_and_registration",
-            "renal_adjustment_unresolved",
+            "exact_50kg_boundary_overlaps_source_rows",
+            "weight_33kg_boundary_not_defined",
+            "vial_100ml_restricted_to_weight_over_33kg",
+            "renal_adjustment_numeric_value_unresolved",
             "all_routes_all_products_24h_total_required",
             "never_enable_from_this_draft"
+          ],
+          "displayName": "Adolescentes/adultos >13 años, >33 a ≤50 kg",
+          "presentationWeightConstraints": [
+            {
+              "presentationId": "paracetamol_iv_10mg_ml_100ml",
+              "minKgExclusive": 33,
+              "maxKg": 50
+            }
           ]
         },
         {
@@ -516,7 +536,6 @@
           "route": "intravenous",
           "formulation": "infusion_solution_10mg_ml",
           "presentationIds": [
-            "paracetamol_iv_10mg_ml_50ml",
             "paracetamol_iv_10mg_ml_100ml"
           ],
           "population": {
@@ -524,9 +543,8 @@
           },
           "weight": {
             "required": true,
-            "minKg": 50,
-            "unit": "kg",
-            "presentationSelection": "100mL_only"
+            "minKgExclusive": 50,
+            "unit": "kg"
           },
           "doseAlternatives": [
             {
@@ -554,18 +572,24 @@
             "infusionMinutes": 15
           },
           "source": {
-            "reference": "ISP Chile, Folleto profesional F-19185/11, pp. 1–5; tabla modificada con texto tachado",
-            "version": "RF256207/11; confirmar versión vigente"
+            "reference": "ISP Chile, folleto profesional F-19185/11 (RF256207/11), p. 4; tabla modificada ≥50 kg, con solapamiento en 50 kg",
+            "version": "pauta modificada identificada; confirmar versión/alcance regulatorio del producto"
           },
           "validationStatus": "draft",
           "blockingConditions": [
-            "exact_50kg_boundary_overlaps_source_rows",
             "age_13_boundary_not_defined",
-            "hepatic_risk_may_reduce_daily_maximum_to_3g",
-            "confirm_current_leaflet_and_registration",
-            "renal_adjustment_unresolved",
+            "exact_50kg_boundary_overlaps_source_rows",
+            "hepatic_risk_reduces_adult_daily_maximum_to_3g",
+            "renal_adjustment_numeric_value_unresolved",
             "all_routes_all_products_24h_total_required",
             "never_enable_from_this_draft"
+          ],
+          "displayName": "Adolescentes/adultos >13 años, >50 kg",
+          "presentationWeightConstraints": [
+            {
+              "presentationId": "paracetamol_iv_10mg_ml_100ml",
+              "minKgExclusive": 50
+            }
           ]
         }
       ],
@@ -712,14 +736,15 @@
           },
           "alternativeGroup": "acs_loading_strategy_300_or_600",
           "source": {
-            "reference": "ACC/AHA 2025 ACS guideline; DailyMed del módulo 7",
-            "version": "2025; etiqueta a cotejar"
+            "reference": "ACC/AHA/ACEP/NAEMSP/SCAI 2025 Guideline for Acute Coronary Syndromes, Table 7",
+            "version": "2025"
           },
           "validationStatus": "draft",
           "blockingConditions": [
             "loading_strategy_requires_clinician_selection",
             "do_not_infer_300mg_from_medical_management_alone"
-          ]
+          ],
+          "displayName": "SCA sin fibrinólisis — carga 300 mg"
         },
         {
           "id": "clopidogrel_acs_load_600_option",
@@ -759,14 +784,15 @@
           },
           "alternativeGroup": "acs_loading_strategy_300_or_600",
           "source": {
-            "reference": "ACC/AHA 2025 ACS guideline",
+            "reference": "ACC/AHA/ACEP/NAEMSP/SCAI 2025 Guideline for Acute Coronary Syndromes, Table 7",
             "version": "2025"
           },
           "validationStatus": "draft",
           "blockingConditions": [
             "loading_strategy_requires_clinician_selection",
             "do_not_auto_select_loading_dose"
-          ]
+          ],
+          "displayName": "SCA sin fibrinólisis — carga 600 mg"
         },
         {
           "id": "clopidogrel_stemi_fibrinolysis_age_le_75",
@@ -1093,9 +1119,19 @@
         "paracetamol_iv_10mg_ml_50ml",
         "paracetamol_iv_10mg_ml_100ml"
       ],
-      "issue": "The current Markdown module contains a generic IV table with a <=10 kg row and a 4–6 hour renal interval. The exact ISP F-19185/11 leaflet limits use to >2 years, separates 50/100 mL vial restrictions, marks the old neonatal/infant table as superseded, contains revised dose alternatives, and has ambiguous boundaries at age 13 and 50 kg plus amended renal wording.",
-      "resolution": "Keep F-19185/11 candidate rules in draft and calculator disabled. Reconcile the displayed ficha and current product leaflet with independent clinical review before implementation.",
+      "issue": "The restored generic IV table included a <=10 kg row and a fixed 6-hour interval at CrCl <=30 mL/min. In the amended ISP F-19185/11 leaflet, the <=10 kg table row and the 6-hour renal interval are struck through. The modified dosing text has unresolved boundaries at age 13 years, 33 kg and 50 kg; vial restrictions also exclude some ranges.",
+      "resolution": "The ficha now reflects the identifiable modified dosing alternatives and vial restrictions. Exact age 13, exact 33 kg, exact 50 kg, <=10 kg, adolescents >13 years weighing <=33 kg, and numerical renal adjustment remain blocked. Automation remains disabled pending confirmation of the currently authorized leaflet and independent clinical validation.",
       "source": "https://www.ispch.cl/sites/default/files/u7/F-19185-11.pdf"
+    },
+    {
+      "drugSlug": "clopidogrel",
+      "route": "oral",
+      "presentationIds": [
+        "clopidogrel_75mg_tablet"
+      ],
+      "issue": "The previous ficha assigned 300 mg to medically managed ACS and 600 mg to PCI, while the structured model represented 300 mg and 600 mg as explicit alternatives in the same no-fibrinolysis ACS scenario.",
+      "resolution": "The ficha now presents 300–600 mg for ACS without fibrinolysis, aligned with ACC/AHA 2025 Table 7 and the two explicit calculator options. The choice remains clinician-selected; no automatic inference from medical management versus PCI. Automation remains disabled.",
+      "source": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
     }
   ]
 }
