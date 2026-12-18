@@ -136,3 +136,26 @@ test("blocks IV paracetamol at or below 10 kg because the active leaflet does no
   assert.equal(result.status, "blocked");
   assert.ok(result.reasons.some(reason => reason.includes("límite inferior exclusivo")));
 });
+
+
+test("requires weight for IV paracetamol rules that declare weight.required", () => {
+  const result = engine.evaluateRule(
+    rules,
+    "paracetamol",
+    "para_iv_isp_child_over2_to12",
+    { presentationId: "paracetamol_iv_10mg_ml_50ml", route: "intravenous", ageMonths: 120, cumulativeParacetamolMg: 0 }
+  );
+  assert.equal(result.status, "blocked");
+  assert.ok(result.reasons.some(reason => reason.includes("peso válido")));
+});
+
+test("rejects a presentation not assigned to the selected rule", () => {
+  const result = engine.evaluateRule(
+    rules,
+    "paracetamol",
+    "para_iv_isp_adolescent_adult_at_least50kg",
+    { presentationId: "paracetamol_iv_10mg_ml_50ml", route: "intravenous", ageMonths: 240, weightKg: 60, cumulativeParacetamolMg: 0 }
+  );
+  assert.equal(result.status, "blocked");
+  assert.ok(result.reasons.some(reason => reason.includes("no está autorizada para este escenario")));
+});
