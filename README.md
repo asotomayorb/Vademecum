@@ -85,6 +85,8 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 
 ## Checkpoints fijados
 
+- `checkpoint/before-clinical-reconciliation-2026-12-18`: estado de `main` antes de conciliar las tablas de paracetamol IV y clopidogrel con el folleto ISP modificado y la guía ACC/AHA 2025; commit base `236bcdb11458a92ea6e0e5f75835371ad0ad9d50`.
+
 - `checkpoint/before-clinical-record-structure-review-2026-12-14`: estado de `main` antes de renombrar módulos y retirar contraindicaciones duplicadas en las fichas.
 
 - `checkpoint/before-search-reset-function-parent-2026-12-14`: estado de `main` antes de añadir el botón de limpieza de búsqueda y la selección automática de categoría al pulsar una función.
@@ -636,3 +638,15 @@ Criterios:
 - Validación técnica: JSON de reglas parseado; scripts de motor e interfaz revisados sintácticamente; 7 pruebas automatizadas de seguridad/conversión ejecutadas sobre un fixture local que replica el esquema vigente: 7/7 aprobadas. Se verificó estáticamente la carga de scripts y el contenido restaurado. No se ejecutó prueba visual en navegador ni prueba humana; tampoco revisión clínica independiente.
 - Render: Static Site con auto deploy; sin cambios de variables de entorno, dependencias ni comandos build/start.
 - Estado: [PENDIENTE: resolver discrepancias entre fichas y reglas estructuradas; validar clínicamente las reglas y presentaciones; completar motor de cálculo por escenario, pruebas con el JSON real y pruebas visuales/humanas antes de habilitar resultados de dosis].
+
+
+- Instrucción actual: fijar checkpoint y conciliar las discrepancias de las fichas de paracetamol y clopidogrel con las mejores fuentes disponibles; sincronizar las reglas de la calculadora sin habilitar dosis.
+- Checkpoint creado antes de los cambios: `checkpoint/before-clinical-reconciliation-2026-12-18`, commit base `236bcdb11458a92ea6e0e5f75835371ad0ad9d50`.
+- Archivos modificados: `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`, `farmacos/reglas-clinicas.json`, `calculator-engine.js`, `calculator-ui.js`, `tests/calculator-engine.test.js` y `README.md`.
+- Paracetamol IV: reemplazada la tabla genérica restaurada por una tabla basada en las secciones modificadas del folleto ISP F-19185/11. Se retiró la fila ≤10 kg tachada; se reflejan las alternativas de dosis e intervalos para niños >2–12 años y adolescentes/adultos >13 años; se indican restricciones de viales de 50/100 mL, máximos diarios y límite de 3 g en adultos con factores de riesgo hepático. Se eliminó como pauta fija el intervalo renal de 6 h porque aparece tachado en el texto modificado; el folleto indica aumentar el intervalo y reducir la dosis diaria sin fijar un nuevo valor numérico.
+- Límites no conciliables de paracetamol: permanecen expresamente bloqueados el peso exacto de 33 kg, el solapamiento en 50 kg, la edad exacta de 13 años, el peso ≤10 kg y adolescentes >13 años con peso ≤33 kg por restricciones de presentación. La vigencia exacta/alcance actual del folleto modificado y la interpretación de esos límites requieren confirmación regulatoria y revisión clínica independiente.
+- Clopidogrel: tabla de carga unificada en SCA sin fibrinólisis como 300–600 mg, de acuerdo con ACC/AHA 2025 (Tabla 7); se conserva separada la pauta de fibrinólisis según edad. Las dos opciones de 300/600 mg ya están representadas en el JSON y ahora tienen etiquetas explícitas en la calculadora. No se infiere automáticamente la carga según manejo médico o ICP.
+- Calculadora: reglas de paracetamol IV actualizadas con restricciones por presentación y límites exclusivos; motor ahora comprueba límites exclusivos de edad y peso y compatibilidad entre presentación y banda de peso. Todas las reglas siguen en `draft` y la automatización de ambos medicamentos permanece desactivada; no se generan dosis.
+- Validación técnica: JSON descargado desde GitHub parseado; verificadas por aserciones la desactivación de automatización, estado `draft` de todas las reglas, bandas de presentación, alternativas 300/600 mg, conflictos documentados y conexión de etiquetas de escenario. Se añadieron pruebas unitarias para límites 10, 33 y 50 kg y edad de 13 años. **No se ejecutó `node --test` ni `node --check` en este entorno**, porque el contenedor no pudo acceder a GitHub para obtener una copia ejecutable del repositorio y no hay workflow CI configurado. No hubo prueba visual ni humana ni revisión clínica independiente.
+- Render: Static Site con auto deploy; último commit de código `1ac5c953e63966ee9efb80f36904728dba67d834` verificado como `live` (deploy `dep-dciat7vr4fts73985kgg`). Sin cambios en variables de entorno, dependencias ni comandos build/start.
+- Estado: [PENDIENTE: confirmar folleto ISP vigente y resolver límites de edad/peso; revisión clínica independiente; ejecutar pruebas automatizadas y visuales en un entorno con acceso al repositorio; completar matching clínico por escenario antes de habilitar resultados de dosis].
