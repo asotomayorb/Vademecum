@@ -25,6 +25,10 @@
     else if (!(medication.presentations || []).some(group =>
       group.route === patient.route && (group.formulations || []).some(formulation => formulation.presentationId === patient.presentationId)
     )) reasons.push("La presentación no corresponde a la vía seleccionada.");
+    const allowedPresentations = rule.presentationIds || (rule.presentationId ? [rule.presentationId] : null);
+    if (patient?.presentationId && allowedPresentations && !allowedPresentations.includes(patient.presentationId)) {
+      reasons.push("La presentación seleccionada no está autorizada para este escenario.");
+    }
     if (drugSlug === "paracetamol" && !(Number.isFinite(patient?.cumulativeParacetamolMg) && patient.cumulativeParacetamolMg >= 0)) {
       reasons.push("Falta registrar la exposición total de paracetamol de las últimas 24 horas, sumando todas las vías y productos.");
     }
@@ -35,7 +39,7 @@
     if (rule.intervalHours?.status !== "defined" || !Number.isFinite(rule.intervalHours?.min)) {
       reasons.push("El intervalo de administración no está definido.");
     }
-    if (rule.weightRequired && !(Number.isFinite(patient?.weightKg) && patient.weightKg > 0)) {
+    if ((rule.weightRequired || rule.weight?.required) && !(Number.isFinite(patient?.weightKg) && patient.weightKg > 0)) {
       reasons.push("Falta un peso válido para esta regla.");
     }
     if (rule.weight && Number.isFinite(patient?.weightKg)) {
