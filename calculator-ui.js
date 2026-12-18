@@ -25,7 +25,7 @@
   function refreshMedicationFields() {
     const med = selectedMedication();
     const rules = med?.doseRules || [];
-    fill($("calcScenario"), rules.map(rule => ({ value: rule.id, label: labelize(rule.scenario) })), "Selecciona escenario");
+    fill($("calcScenario"), rules.map(rule => ({ value: rule.id, label: rule.displayName || labelize(rule.scenario) })), "Selecciona escenario");
     const routes = [...new Set((med?.presentations || []).map(group => group.route))];
     fill($("calcRoute"), routes.map(route => ({ value: route, label: labelize(route) })), "Selecciona vía");
     refreshPresentations();
