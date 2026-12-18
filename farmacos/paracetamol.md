@@ -43,15 +43,22 @@ alertas: []
 
 ### II. Vía intravenosa
 
-| Peso / condición | Dosis | Máximo (24 h) |
-|---|---:|---:|
-| ≤10 kg | 7,5 mg/kg | 30 mg/kg |
-| >10–33 kg | 15 mg/kg | 60 mg/kg, máximo 2.000 mg |
-| >33–50 kg | 15 mg/kg | 60 mg/kg, máximo 3.000 mg |
-| >50 kg, con factores de riesgo hepático | 1.000 mg | 3.000 mg |
-| >50 kg, sin factores de riesgo hepático | 1.000 mg | 4.000 mg |
+**Referencia de producto:** solución para infusión 10 mg/mL, registro ISP F-19185/11. La dosis y el vial deben seleccionarse según la pauta modificada del folleto profesional.
 
-**Intervalo:** mínimo 4 h; si el aclaramiento de creatinina (ClCr) es ≤30 mL/min, mínimo 6 h. Máximo 4 administraciones en 24 h. **Administración:** infundir en 15 min.
+| Población / peso | Presentación | Dosis por administración | Intervalo | Máximo (24 h) |
+|---|---|---:|---:|---:|
+| Niños >2–12 años, >10 kg y <33 kg | Vial 50 mL | 15 mg/kg o 12,5 mg/kg | Cada 6 h o cada 4 h, respectivamente | 75 mg/kg |
+| Niños >2–12 años, >33 kg | Vial 100 mL | 15 mg/kg o 12,5 mg/kg | Cada 6 h o cada 4 h, respectivamente | 75 mg/kg |
+| Adolescentes y adultos >13 años, >33 kg y ≤50 kg | Vial 100 mL | 15 mg/kg o 12,5 mg/kg | Cada 6 h o cada 4 h, respectivamente | 75 mg/kg, máximo 3.750 mg |
+| Adolescentes y adultos >13 años, ≥50 kg | Vial 100 mL | 1.000 mg o 650 mg | Cada 6 h o cada 4 h, respectivamente | 4.000 mg |
+
+**Factores de riesgo hepático:** en adultos con insuficiencia hepatocelular, alcoholismo crónico, malnutrición crónica o deshidratación, el folleto limita la dosis máxima diaria a 3.000 mg. Considerar el aporte de todos los productos y vías.
+
+**Límites del folleto que requieren aclaración y bloquean el cálculo:** no se debe extrapolar la antigua fila ≤10 kg, que aparece tachada en el folleto modificado; el vial de 50 mL se restringe a niños mayores de 2 años con peso <33 kg y el de 100 mL a pacientes >33 kg. El texto deja sin resolver el peso exacto de 33 kg, el solapamiento de las filas ≤50 kg y ≥50 kg (50 kg exactos), y la edad exacta de 13 años. Tampoco queda definida una presentación para adolescentes >13 años con peso ≤33 kg. No seleccionar automáticamente una fila para esos casos.
+
+**Función renal:** con ClCr ≤30 mL/min, el folleto modificado indica aumentar el intervalo mínimo y reducir la dosis total diaria, pero el intervalo de 6 h que aparecía en el texto anterior está tachado y no se especifica un nuevo valor numérico. Individualizar; no automatizar este ajuste.
+
+**Administración:** infundir en 15 min. Incluir siempre la dosis en mg y el volumen en mL; contabilizar el paracetamol de todos los productos y vías en 24 h.
 
 ### III. Vía rectal
 
@@ -135,7 +142,8 @@ La sobredosis puede causar lesión hepática grave, inicialmente con pocos sínt
 
 <ul>
 <li>ISP Chile, folleto profesional Panadol Adultos 500 mg (referencia histórica).</li>
-<li><a href="https://www.medicines.org.uk/emc/product/100803/smpc" target="_blank" rel="noreferrer">SmPC, paracetamol IV 10 mg/ml (actualización 2025; dosis por peso, intervalos y advertencias)</a>.</li>
+<li><a href="https://www.ispch.cl/sites/default/files/u7/F-19185-11.pdf" target="_blank" rel="noreferrer">ISP Chile, folleto profesional F-19185/11 (texto modificado; restricciones de viales y posología IV)</a>.</li>
+<li><a href="https://www.medicines.org.uk/emc/product/15148/smpc" target="_blank" rel="noreferrer">SmPC, paracetamol IV 10 mg/mL (referencia comparativa internacional; no sustituye el folleto del producto registrado en Chile)</a>.</li>
 <li><a href="https://www.medicines.org.uk/emc/product/2853/smpc" target="_blank" rel="noreferrer">SmPC, paracetamol oral (ajustes renales/hepáticos y peso bajo)</a>.</li>
 <li><a href="https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen" target="_blank" rel="noreferrer">FDA, seguridad del paracetamol</a>.</li>
 <li><a href="https://iris.who.int/bitstream/handle/10665/381804/9789240111110-eng.pdf?isAllowed=y&sequence=2" target="_blank" rel="noreferrer">OMS, guía clínica sobre paracetamol en embarazo, lactancia e insuficiencia renal</a>.</li>
