@@ -650,3 +650,10 @@ Criterios:
 - Validación técnica: JSON descargado desde GitHub parseado; verificadas por aserciones la desactivación de automatización, estado `draft` de todas las reglas, bandas de presentación, alternativas 300/600 mg, conflictos documentados y conexión de etiquetas de escenario. Se añadieron pruebas unitarias para límites 10, 33 y 50 kg y edad de 13 años. **No se ejecutó `node --test` ni `node --check` en este entorno**, porque el contenedor no pudo acceder a GitHub para obtener una copia ejecutable del repositorio y no hay workflow CI configurado. No hubo prueba visual ni humana ni revisión clínica independiente.
 - Render: Static Site con auto deploy; último commit de código `536eeb2d59c805adb57d9dd908ea7898d1179b00` verificado como `live` (deploy `dep-dciatpbmnj6c73flcvog`). Sin cambios en variables de entorno, dependencias ni comandos build/start.
 - Estado: [PENDIENTE: confirmar folleto ISP vigente y resolver límites de edad/peso; revisión clínica independiente; ejecutar pruebas automatizadas y visuales en un entorno con acceso al repositorio; completar matching clínico por escenario antes de habilitar resultados de dosis].
+
+
+- Instrucción actual: hacer más conciso el apartado de paracetamol intravenoso, eliminar menciones explícitas a la fuente en sus párrafos y reducir el ancho de la tabla.
+- Archivos modificados: `farmacos/paracetamol.md` y `README.md`.
+- Cambios: tabla reorganizada en cuatro columnas con unidades en encabezados, intervalos abreviados como `c/6 h` y `c/4 h`, grupos de edad/peso compactados y presentación resumida en mL. Se acortaron las notas de riesgo hepático, límites no resueltos, función renal y administración. No se modificaron dosis ni límites clínicos previamente registrados.
+- Validación: comprobación estática de estructura de tabla, ausencia de menciones explícitas a la fuente en el apartado IV, conservación de intervalos, unidades, límites y administración. No se realizó prueba visual en distintos anchos de pantalla.
+- Estado: [PENDIENTE: confirmar visualmente que la tabla no desborde en móvil; los límites clínicos no resueltos y la validación clínica independiente siguen pendientes].
