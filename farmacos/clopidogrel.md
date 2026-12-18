@@ -34,12 +34,13 @@ Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg.
 | Escenario clínico | Carga (mg) |
 |---|---:|
 | Prevención secundaria estable (IM/ACV isquémico previo o EAP) | - |
-| SCA: manejo médico, sin fibrinólisis ni intervención coronaria percutánea (ICP) | 300 |
-| SCA: ICP | 600 |
+| SCA sin fibrinólisis (manejo médico o ICP) | 300–600 |
 | Infarto agudo de miocardio con elevación del segmento ST (IAMCEST) tratado con fibrinólisis, edad ≤75 años | 300 |
 | IAMCEST tratado con fibrinólisis, edad >75 años | - |
 
 **Mantenimiento común:** 75 mg por vía oral cada 24 h.
+
+En SCA sin fibrinólisis, la guía ACC/AHA 2025 contempla 300 o 600 mg de carga. La elección depende de la estrategia clínica; no debe deducirse automáticamente solo por manejo médico o ICP. En fibrinólisis se mantiene la pauta específica por edad de la tabla.
 
 ### II. Duración de doble antiagregación plaquetaria (AAS + inhibidor P2Y₁₂)
 
