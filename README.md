@@ -754,3 +754,15 @@ Criterios:
 - Render: auto deploy activado por el commit; pendiente confirmar estado `live`.
 - Estado: [COMPLETADO] implementación y validación estática. [PENDIENTE: prueba visual del usuario en Android y escritorio].
 - README: leído y actualizado al cierre.
+
+## Intervención — 2026-12-21: alineación y continuidad del contenido clínico
+
+- Instrucción: fijar checkpoint y unificar la sangría lateral de acápites con el encabezado; retirar la línea bajo fuentes; eliminar espacios entre elementos de poblaciones especiales conservando separación respecto de la leyenda.
+- Checkpoint previo: rama `checkpoint/before-drug-content-spacing-2026-12-21`, basada en `bff3ecb3d5542760586061a294628f03476152cf`.
+- Archivos modificados: `styles.css` y `README.md`. Sin cambios en JavaScript ni en las fichas/contenido clínico.
+- Cambios: el contenido directo de acápites y las tablas quedan alineados con el borde interno del encabezado; se conserva una sangría breve para listas y la jerarquía de subtítulos. Se elimina el borde superior de fuentes. Las tarjetas de poblaciones especiales quedan contiguas, sin espacio vertical, y la leyenda mantiene separación inferior.
+- Validación estática: alineación de texto y tablas, sangría de listas, continuidad de poblaciones, separación de leyenda y eliminación de línea de fuentes: 7/7 comprobaciones aprobadas. No se ejecutó prueba de navegador ni visual en Android.
+- Integración: commit de estilos `7ed5921a023e6bb45d96697dc925b50a1e99acf0` en `main`.
+- Render: auto deploy desde `main`; pendiente confirmar que el commit final quede `live`.
+- Estado: [COMPLETADO] cambios CSS y validación estática. [PENDIENTE: confirmación visual en navegador/Android por el usuario].
+- README: leído y actualizado al cierre.
