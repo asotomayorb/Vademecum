@@ -30,10 +30,8 @@ alertas: []
 <details>
 <summary>2. Dosis y administración</summary>
 
-<h3>Posología base</h3>
-
-<table class="dose-table dose-base">
-<caption>● Posología base · límites por vía</caption>
+<table class="dose-table dose-unified">
+<caption>Posología y ajustes clínicos · límites por vía</caption>
 <thead>
 <tr><th>Parámetro</th><th>Oral (VO)</th><th>Intravenosa (EV)</th><th>Rectal</th></tr>
 </thead>
@@ -56,32 +54,22 @@ alertas: []
 <td>4 h</td>
 <td>4 h; hasta 4 dosis/día</td>
 </tr>
-</tbody>
-</table>
-
-<h3>Ajustes clínicos</h3>
-
-<table class="dose-table dose-adjustments">
-<caption>◇ Ajustes según paciente y condición clínica</caption>
-<thead>
-<tr><th>Parámetro</th><th>Oral (VO)</th><th>Intravenosa (EV)</th><th>Rectal</th></tr>
-</thead>
-<tbody>
+<tr class="dose-section-row"><th colspan="4">Ajustes</th></tr>
 <tr>
 <th scope="row">Riesgo hepático</th>
 <td>Reducir según riesgo; si requiere límite estricto, considerar ≤2.000 mg/día total.</td>
 <td>Valorar reducción adicional; en pacientes de riesgo puede corresponder un máximo de 2.000 mg/día total. Evitar en insuficiencia hepática grave.</td>
-<td>Individualizar; no hay un ajuste rectal universal establecido.</td>
+<td>Individualizar según riesgo.</td>
 </tr>
 <tr>
 <th scope="row">Insuficiencia renal</th>
 <td>ClCr 10–50 mL/min: 500 mg c/6 h. ClCr <10 mL/min: 500 mg c/8 h.</td>
 <td>ClCr ≤30 mL/min: reducir dosis diaria y prolongar intervalo; no hay intervalo fijo establecido.</td>
-<td>Sin pauta de ajuste rectal establecida.</td>
+<td>—</td>
 </tr>
 <tr>
 <th scope="row">Bajo peso / restricciones</th>
-<td>&lt;50 kg: ajustar por peso; no aplicar el máximo adulto.</td>
+<td><50 kg: ajustar por peso; no aplicar el máximo adulto.</td>
 <td>No utilizar esta pauta en ≤10 kg. En ≤50 kg, no aplicar el tope adulto; ajustar por peso y presentación. Confirmar elegibilidad exacta a los 13 años.</td>
 <td>Ajustar por peso; la presentación considerada es infantil (125 mg).</td>
 </tr>
