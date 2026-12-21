@@ -657,3 +657,11 @@ Criterios:
 - Cambios: tabla reorganizada en cuatro columnas con unidades en encabezados, intervalos abreviados como `c/6 h` y `c/4 h`, grupos de edad/peso compactados y presentación resumida en mL. Se acortaron las notas de riesgo hepático, límites no resueltos, función renal y administración. No se modificaron dosis ni límites clínicos previamente registrados.
 - Validación: comprobación estática de estructura de tabla, ausencia de menciones explícitas a la fuente en el apartado IV, conservación de intervalos, unidades, límites y administración. No se realizó prueba visual en distintos anchos de pantalla.
 - Estado: [PENDIENTE: confirmar visualmente que la tabla no desborde en móvil; los límites clínicos no resueltos y la validación clínica independiente siguen pendientes].
+
+
+- Instrucción actual: simplificar la posología intravenosa de paracetamol y sustituir la tabla por límites jerárquicos en tres viñetas.
+- Archivos modificados: `farmacos/paracetamol.md` y `README.md`.
+- Cambios: la tabla IV se sustituyó por máximo diario (75 mg/kg/24 h, con topes absolutos de 4.000 mg si >50 kg y 3.000 mg en adultos con factores de riesgo hepático), máximo por dosis (15 mg/kg, tope 1.000 mg) e intervalo mínimo de 4 h. Se aclaró que los tres límites se aplican simultáneamente, se conservaron las advertencias renal y de elegibilidad no resuelta, y se actualizó la nota transversal para no remitir a una fila eliminada.
+- Validación: comprobación estática del bloque IV y de la referencia transversal; no se modificaron las reglas de la calculadora. No se ejecutaron pruebas de navegador ni revisión clínica independiente.
+- Despliegue: no autorizado ni realizado; cambios guardados en la rama de trabajo, sin modificar `main` ni Render.
+- Estado: [PENDIENTE: confirmar la aplicabilidad de los límites resumidos frente a la ficha ISP vigente, resolver la elegibilidad exacta a los 13 años y completar revisión clínica independiente y prueba visual].
