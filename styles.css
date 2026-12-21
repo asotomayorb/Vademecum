@@ -263,3 +263,22 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
 .calculator-result.blocked{border-color:#e4c7a4;background:color-mix(in srgb,#e9a94d 8%,var(--surface))}
 @media(max-width:760px){.calculator-form{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:430px){.calculator-form{grid-template-columns:1fr}.dose-calculator details>summary{align-items:flex-start;flex-direction:column}.calculator-actions{align-items:flex-start;flex-direction:column}}
+
+
+/* Paracetamol: jerarquía visual entre posología base y ajustes clínicos. */
+.drug-content .dose-table{table-layout:fixed;margin-top:7px;margin-bottom:18px;font-size:10.5px}
+.drug-content .dose-table caption{caption-side:top;padding:9px 10px;text-align:left;font:700 11px "DM Sans",sans-serif;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-bottom:0;border-radius:7px 7px 0 0}
+.drug-content .dose-table.dose-base caption{background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 24%,var(--line))}
+.drug-content .dose-table th,.drug-content .dose-table td{padding:7px 6px;vertical-align:top;overflow-wrap:anywhere}
+.drug-content .dose-table th:first-child{width:21%}
+.drug-content .dose-table.dose-base tbody th{background:var(--accent-soft);color:var(--ink);font-weight:700}
+.drug-content .dose-table.dose-adjustments tbody th{background:color-mix(in srgb,#d2a126 13%,var(--surface));color:var(--ink);font-weight:700}
+.drug-content .dose-table.dose-adjustments caption{background:color-mix(in srgb,#d2a126 10%,var(--surface))}
+[data-theme=dark] .drug-content .dose-table.dose-base tbody th{background:#1e3e42}
+[data-theme=dark] .drug-content .dose-table.dose-adjustments tbody th{background:#3b321c}
+[data-theme=dark] .drug-content .dose-table.dose-adjustments caption{background:#302a1c}
+@media(max-width:600px){
+ .drug-content .dose-table{font-size:9.5px}
+ .drug-content .dose-table th,.drug-content .dose-table td{padding:6px 4px}
+ .drug-content .dose-table th:first-child{width:23%}
+}
