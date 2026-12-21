@@ -30,10 +30,8 @@ alertas: []
 <details>
 <summary>2. Dosis y administración</summary>
 
-<h3>Posología base</h3>
-
-<table class="dose-table dose-base">
-<caption>● Posología base · límites por vía</caption>
+<table class="dose-table dose-unified">
+<caption>Posología por vía de administración</caption>
 <thead>
 <tr><th>Parámetro</th><th>Oral (VO)</th><th>Intravenosa (EV)</th><th>Rectal</th></tr>
 </thead>
@@ -42,13 +40,13 @@ alertas: []
 <th scope="row">Dosis máxima por administración</th>
 <td>Pediatría: 10–15 mg/kg. Adultos: 500–1.000 mg.</td>
 <td>15 mg/kg (máx. 1.000 mg).</td>
-<td>Pediatría: 10–15 mg/kg (supositorio de 125 mg). Adultos: —</td>
+<td>Pediatría: 10–15 mg/kg (supositorio de 125 mg). Adultos: -</td>
 </tr>
 <tr>
 <th scope="row">Máximo diario</th>
 <td>Pediatría: 60 mg/kg. Adultos: 3.000 mg.</td>
 <td>75 mg/kg/24 h; máximo 4.000 mg si >50 kg y 3.000 mg en adultos con factores de riesgo hepático.</td>
-<td>Pediatría: 60 mg/kg. Adultos: —</td>
+<td>Pediatría: 60 mg/kg. Adultos: -</td>
 </tr>
 <tr>
 <th scope="row">Intervalo mínimo</th>
@@ -56,28 +54,20 @@ alertas: []
 <td>4 h</td>
 <td>4 h; hasta 4 dosis/día</td>
 </tr>
-</tbody>
-</table>
-
-<h3>Ajustes clínicos</h3>
-
-<table class="dose-table dose-adjustments">
-<caption>◇ Ajustes según paciente y condición clínica</caption>
-<thead>
-<tr><th>Parámetro</th><th>Oral (VO)</th><th>Intravenosa (EV)</th><th>Rectal</th></tr>
-</thead>
-<tbody>
+<tr class="dose-section-adjustments">
+<th colspan="4" scope="colgroup">Ajustes</th>
+</tr>
 <tr>
 <th scope="row">Riesgo hepático</th>
 <td>Reducir según riesgo; si requiere límite estricto, considerar ≤2.000 mg/día total.</td>
 <td>Valorar reducción adicional; en pacientes de riesgo puede corresponder un máximo de 2.000 mg/día total. Evitar en insuficiencia hepática grave.</td>
-<td>Individualizar; no hay un ajuste rectal universal establecido.</td>
+<td>-</td>
 </tr>
 <tr>
 <th scope="row">Insuficiencia renal</th>
 <td>ClCr 10–50 mL/min: 500 mg c/6 h. ClCr <10 mL/min: 500 mg c/8 h.</td>
-<td>ClCr ≤30 mL/min: reducir dosis diaria y prolongar intervalo; no hay intervalo fijo establecido.</td>
-<td>Sin pauta de ajuste rectal establecida.</td>
+<td>ClCr ≤30 mL/min: reducir dosis diaria y prolongar intervalo. Intervalo específico: -</td>
+<td>-</td>
 </tr>
 <tr>
 <th scope="row">Bajo peso / restricciones</th>
