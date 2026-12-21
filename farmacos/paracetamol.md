@@ -3,7 +3,7 @@ nombre: Paracetamol
 slug: paracetamol
 categorias: [#DolorFiebre]
 funciones: [#Analgésico, #Antipirético]
-vias: [VO, EV, VR]
+vias: [VO, EV, Rectal]
 genetica: false
 alertas: []
 ---
@@ -21,7 +21,7 @@ alertas: []
 | VO | Comprimidos | **500 mg**; también **1 g** |
 | VO | Jarabe | **120 mg/5 mL** |
 | EV | Solución para infusión | **10 mg/mL**; viales de **50 mL (500 mg)** y **100 mL (1.000 mg)** |
-| VR | Supositorios infantiles | **125 mg** |
+| Rectal | Supositorios infantiles | **125 mg** |
 
 **Advertencia:** la sobredosis puede causar hepatotoxicidad grave. Considerar el aporte de todas las formulaciones y vías.
 
@@ -33,7 +33,7 @@ alertas: []
 <table class="dose-table dose-unified">
 
 <thead>
-<tr><th>Parámetro</th><th>VO</th><th>EV</th><th>VR</th></tr>
+<tr><th>Parámetro</th><th>VO</th><th>EV</th><th>Rectal</th></tr>
 </thead>
 <tbody>
 <tr>
@@ -80,7 +80,7 @@ alertas: []
 
 Los límites diarios deben respetarse simultáneamente y contabilizar el paracetamol total de todas las vías y productos. En pediatría, el máximo calculado por peso no reemplaza los límites específicos de edad o presentación cuando estos sean más restrictivos. No aplicar la pauta VO a neonatos. El ClCr no es intercambiable con la velocidad de filtración glomerular (VFG). Para EV, con ClCr ≤30 mL/min se debe prolongar el intervalo y reducir la dosis diaria; el intervalo exacto no está definido.
 
-En VR, la pauta incorporada corresponde a la presentación pediátrica de 125 mg: 10–15 mg/kg por dosis, máximo 60 mg/kg/día, hasta cuatro dosis al día e intervalo mínimo de 4 h. No se añaden máximos absolutos por edad debido a una cifra inconsistente en la información disponible ni se extrapola una pauta adulta.
+En Rectal, la pauta incorporada corresponde a la presentación pediátrica de 125 mg: 10–15 mg/kg por dosis, máximo 60 mg/kg/día, hasta cuatro dosis al día e intervalo mínimo de 4 h. No se añaden máximos absolutos por edad debido a una cifra inconsistente en la información disponible ni se extrapola una pauta adulta.
 
 </details>
 
