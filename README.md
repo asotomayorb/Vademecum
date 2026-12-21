@@ -712,3 +712,13 @@ Criterios:
 - Integración: cambios aplicados en `main`; auto deploy de Render activo. Sin cambios de dependencias, variables de entorno ni comandos de build.
 - Estado: [COMPLETADO] unificación de tabla y validaciones estáticas. [PENDIENTE: prueba visual en móvil/escritorio y revisión clínica independiente].
 - README: leído y actualizado al cierre.
+
+
+- Instrucción actual: fijar checkpoint previo y eliminar únicamente el encabezado «Posología y ajustes clínicos · límites por vía» de la tabla unificada de paracetamol.
+- Checkpoint creado antes del cambio: `checkpoint/after-unified-paracetamol-table-2026-12-21`, basado en el commit desplegado `3929ea8c09e1b9427b8d6f949baed3852bcec1cb`.
+- Archivos modificados: `farmacos/paracetamol.md` y `README.md`.
+- Cambios: eliminado el caption redundante; se mantiene la tabla, su encabezado de columnas, la fila «Ajustes», los colores diferenciados y todos los valores.
+- Validación estática: captionRemoved: OK; tableStillPresent: OK; singleHeader: OK; adjustmentsDivider: OK; unchangedDoseRows: OK. Sin pruebas visuales de navegador.
+- Integración: cambio guardado en `main`; auto deploy de Render activado.
+- Estado: [COMPLETADO] checkpoint previo y eliminación del encabezado con validación estática. [PENDIENTE: confirmar deploy Live y prueba visual].
+- README: leído y actualizado al cierre.
