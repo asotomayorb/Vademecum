@@ -308,3 +308,58 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
   .drug-content .dose-table.dose-unified td{padding:6px 4px}
   .drug-content .dose-table.dose-unified th:first-child{width:30%}
 }
+
+/* Fichas clínicas: encabezado como tarjeta y acápites independientes */
+.drug-detail{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  gap:10px;
+  min-height:420px;
+  padding:0;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+}
+.drug-detail>.empty{
+  padding:26px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:14px;
+  box-shadow:var(--shadow);
+}
+.detail-head{
+  padding:26px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  border-radius:14px;
+  box-shadow:var(--shadow);
+}
+.clinical-alert{
+  margin:0;
+  border:1px solid #e8d4aa;
+  border-left:3px solid #c18b32;
+  border-radius:8px;
+}
+.drug-content{
+  display:flex;
+  flex-direction:column;
+  gap:9px;
+  min-width:0;
+}
+.drug-content details{
+  margin:0;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:9px;
+  box-shadow:0 3px 12px #19324b08;
+}
+.drug-content summary{padding:13px 16px}
+.drug-content details>div{padding:0 10px 14px}
+@media(max-width:760px){
+  .drug-detail{padding:0}
+  .detail-head{padding:18px}
+  .drug-detail>.empty{padding:18px}
+}
