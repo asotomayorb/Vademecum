@@ -5,7 +5,7 @@
   if (!form) return;
   let rulesData = null;
 
-  const labelize = value => ({ oral: "VO", intravenous: "EV", rectal: "VR" }[String(value || "").toLowerCase()] || String(value || "").replace(/_/g, " ").replace(/\b\w/g, letter => letter.toUpperCase()));
+  const labelize = value => ({ oral: "VO", intravenous: "EV", rectal: "Rectal" }[String(value || "").toLowerCase()] || String(value || "").replace(/_/g, " ").replace(/\b\w/g, letter => letter.toUpperCase()));
   function fill(select, items, placeholder) {
     select.replaceChildren();
     const first = document.createElement("option");
