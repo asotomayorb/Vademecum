@@ -732,3 +732,14 @@ Criterios:
 - Integración: cambios aplicados directamente en `main`; commits de ficha `dc1ab8c5c23ce00756dd83d7056dfa98830c2b25` y estilos `9552eb0ba67e2e70ff0156913e8de01f474d5ad1`.
 - Estado: [COMPLETADO] abreviaciones y ajuste CSS con validación estática. [PENDIENTE: prueba visual en Android vertical y escritorio; revisión clínica independiente].
 - README: leído y actualizado al cierre.
+## Intervención — 2026-12-21: superficies independientes en fichas de medicamentos
+
+- Instrucción: implementar el esquema aprobado para Android y escritorio, manteniendo el encabezado de medicamento como tarjeta y separando los acápites desplegables.
+- Checkpoint previo: `checkpoint/before-drug-accordion-surface-layout-2026-12-21`, basado en el commit `3728bcf699d0917bbc03d0d5b07cdb3d807571fc`.
+- Archivos modificados: `styles.css` y `README.md`. No fue necesario modificar `app.js` ni el contenido clínico.
+- Cambios: el contenedor exterior dejó de aportar una segunda tarjeta blanca y padding envolvente. El encabezado conserva su tarjeta, tipografía, etiquetas, sangría y línea divisoria; cada acordeón tiene ahora fondo, borde y radio propios, alineados con el encabezado. En móvil se conserva el padding compacto. Las alertas clínicas permanecen visibles como bloque independiente y se mantiene el tema claro/oscuro y la apertura exclusiva de acordeones.
+- Validación estática: encabezado con superficie propia; contenedor transparente sin borde/sombra/padding; acordeones con superficie independiente; padding móvil; alerta conservada; estructura DOM y lógica de apertura exclusiva sin cambios: 7/7 comprobaciones aprobadas. No se ejecutó prueba de navegador ni prueba visual real en Android.
+- Integración: cambios aplicados directamente en `main`; commit de estilos `b38e6e437ce537875f73499b0979114f76428c4b`.
+- Render: auto deploy desde `main`; pendiente confirmar que el deploy de este commit quede `live`.
+- Estado: [COMPLETADO] implementación y validación estática. [PENDIENTE: confirmación visual en Android y escritorio por el usuario].
+- README: leído y actualizado al cierre.
