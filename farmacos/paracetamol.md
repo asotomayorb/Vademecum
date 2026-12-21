@@ -81,7 +81,7 @@ alertas: []
 </tr>
 <tr>
 <th scope="row">Bajo peso / restricciones</th>
-<td><escape><</escape>50 kg: ajustar por peso; no aplicar el máximo adulto.</td>
+<td>&lt;50 kg: ajustar por peso; no aplicar el máximo adulto.</td>
 <td>No utilizar esta pauta en ≤10 kg. En ≤50 kg, no aplicar el tope adulto; ajustar por peso y presentación. Confirmar elegibilidad exacta a los 13 años.</td>
 <td>Ajustar por peso; la presentación considerada es infantil (125 mg).</td>
 </tr>
