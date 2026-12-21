@@ -766,3 +766,15 @@ Criterios:
 - Render: auto deploy desde `main`; pendiente confirmar que el commit final quede `live`.
 - Estado: [COMPLETADO] cambios CSS y validación estática. [PENDIENTE: confirmación visual en navegador/Android por el usuario].
 - README: leído y actualizado al cierre.
+
+## Intervención — 2026-12-21: abreviación global de vías
+
+- Instrucción: fijar checkpoint y abreviar las vías de administración en todas las etiquetas y menciones visibles, incluidas las que aparecen a la derecha de los nombres de medicamentos; retirar la línea horizontal al final del acápite de fuentes.
+- Checkpoint previo: rama `checkpoint/before-global-route-abbreviations-2026-12-21`, basada en `bb32ac7632e1f72452a0f82db42556ad81c7f987`.
+- Convención visible aplicada: VO (oral), EV (intravenosa) y VR (rectal). Los identificadores internos de rutas `oral`, `intravenous` y `rectal` del motor de cálculo se mantienen intactos para no alterar reglas ni compatibilidad.
+- Archivos modificados: `farmacos/index.json`, `farmacos/paracetamol.md`, `farmacos/clopidogrel.md`, `calculator-ui.js`, `farmacos/reglas-clinicas.json` (solo texto de referencia) y `styles.css`; README actualizado al cierre.
+- Cambios: etiquetas del catálogo y del lateral de medicamentos, metadatos de fichas, tablas, menciones en texto clínico, fuentes y selector de vías de la calculadora usan abreviaturas. Se elimina el borde inferior del último acordeón, correspondiente a fuentes.
+- Validación estática: JSON de catálogo y reglas válidos; sintaxis de `calculator-ui.js` válida; etiquetas de catálogo/fichas/calculadora revisadas; identificadores internos conservados; regla de borde final aplicada. 10/10 comprobaciones aprobadas.
+- No se ejecutó prueba visual en navegador/Android ni prueba funcional interactiva de la calculadora.
+- Estado: [COMPLETADO] cambios y validación estática. [PENDIENTE: verificación visual de presentación en navegador/Android].
+- README: leído y actualizado al cierre.
