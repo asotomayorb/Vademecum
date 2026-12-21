@@ -672,3 +672,13 @@ Criterios:
 - Validación: comprobación estática de la tabla y conservación de los límites y advertencias; no se ejecutaron pruebas clínicas ni visuales.
 - Integración y despliegue: cambio guardado directamente en `main`; Render tiene auto deploy activado y queda pendiente verificar el despliegue correspondiente.
 - Estado: [PENDIENTE: verificación del despliegue y comprobación visual en móvil; revisión clínica independiente de los límites resumidos].
+
+## Checkpoint — 2026-12-20
+
+- Estado: [COMPLETADO] checkpoint técnico y desplegado del formato tabular de paracetamol IV.
+- Commit de referencia: `8454223b57a7e99851601f236bc39c20416078c1`.
+- Render: deploy `dep-dck8i56o40vs7388s5d0`, estado `live`.
+- Archivos de la intervención: `farmacos/paracetamol.md`, `README.md`.
+- Validación: tabla comprobada en el repositorio y despliegue confirmado; pendiente prueba visual y validación por usuario.
+- README: leído y actualizado al cierre.
+
