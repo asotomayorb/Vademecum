@@ -3,7 +3,7 @@ nombre: Paracetamol
 slug: paracetamol
 categorias: [#DolorFiebre]
 funciones: [#Analgésico, #Antipirético]
-vias: [Oral, Intravenosa, Rectal]
+vias: [VO, EV, VR]
 genetica: false
 alertas: []
 ---
@@ -21,7 +21,7 @@ alertas: []
 | VO | Comprimidos | **500 mg**; también **1 g** |
 | VO | Jarabe | **120 mg/5 mL** |
 | EV | Solución para infusión | **10 mg/mL**; viales de **50 mL (500 mg)** y **100 mL (1.000 mg)** |
-| Rectal | Supositorios infantiles | **125 mg** |
+| VR | Supositorios infantiles | **125 mg** |
 
 **Advertencia:** la sobredosis puede causar hepatotoxicidad grave. Considerar el aporte de todas las formulaciones y vías.
 
@@ -33,7 +33,7 @@ alertas: []
 <table class="dose-table dose-unified">
 
 <thead>
-<tr><th>Parámetro</th><th>VO</th><th>EV</th><th>Rectal</th></tr>
+<tr><th>Parámetro</th><th>VO</th><th>EV</th><th>VR</th></tr>
 </thead>
 <tbody>
 <tr>
@@ -78,9 +78,9 @@ alertas: []
 
 **Administración EV:** solución 10 mg/mL; infundir en 15 min; registrar dosis y volumen.
 
-Los límites diarios deben respetarse simultáneamente y contabilizar el paracetamol total de todas las vías y productos. En pediatría, el máximo calculado por peso no reemplaza los límites específicos de edad o presentación cuando estos sean más restrictivos. No aplicar la pauta oral a neonatos. El ClCr no es intercambiable con la velocidad de filtración glomerular (VFG). Para la vía intravenosa, con ClCr ≤30 mL/min se debe prolongar el intervalo y reducir la dosis diaria; el intervalo exacto no está definido.
+Los límites diarios deben respetarse simultáneamente y contabilizar el paracetamol total de todas las vías y productos. En pediatría, el máximo calculado por peso no reemplaza los límites específicos de edad o presentación cuando estos sean más restrictivos. No aplicar la pauta VO a neonatos. El ClCr no es intercambiable con la velocidad de filtración glomerular (VFG). Para EV, con ClCr ≤30 mL/min se debe prolongar el intervalo y reducir la dosis diaria; el intervalo exacto no está definido.
 
-En la vía rectal, la pauta incorporada corresponde a la presentación pediátrica de 125 mg: 10–15 mg/kg por dosis, máximo 60 mg/kg/día, hasta cuatro dosis al día e intervalo mínimo de 4 h. No se añaden máximos absolutos por edad debido a una cifra inconsistente en la información disponible ni se extrapola una pauta adulta.
+En VR, la pauta incorporada corresponde a la presentación pediátrica de 125 mg: 10–15 mg/kg por dosis, máximo 60 mg/kg/día, hasta cuatro dosis al día e intervalo mínimo de 4 h. No se añaden máximos absolutos por edad debido a una cifra inconsistente en la información disponible ni se extrapola una pauta adulta.
 
 </details>
 
@@ -141,9 +141,9 @@ La sobredosis puede causar lesión hepática grave, inicialmente con pocos sínt
 
 <ul>
 <li>ISP Chile, folleto profesional Panadol Adultos 500 mg (referencia histórica).</li>
-<li><a href="https://www.ispch.cl/sites/default/files/u7/F-19185-11.pdf" target="_blank" rel="noreferrer">ISP Chile, folleto profesional F-19185/11 (texto modificado; restricciones de viales y posología IV)</a>.</li>
-<li><a href="https://www.medicines.org.uk/emc/product/15148/smpc" target="_blank" rel="noreferrer">SmPC, paracetamol IV 10 mg/mL (referencia comparativa internacional; no sustituye el folleto del producto registrado en Chile)</a>.</li>
-<li><a href="https://www.medicines.org.uk/emc/product/2853/smpc" target="_blank" rel="noreferrer">SmPC, paracetamol oral (ajustes renales/hepáticos y peso bajo)</a>.</li>
+<li><a href="https://www.ispch.cl/sites/default/files/u7/F-19185-11.pdf" target="_blank" rel="noreferrer">ISP Chile, folleto profesional F-19185/11 (texto modificado; restricciones de viales y posología EV)</a>.</li>
+<li><a href="https://www.medicines.org.uk/emc/product/15148/smpc" target="_blank" rel="noreferrer">SmPC, paracetamol EV 10 mg/mL (referencia comparativa internacional; no sustituye el folleto del producto registrado en Chile)</a>.</li>
+<li><a href="https://www.medicines.org.uk/emc/product/2853/smpc" target="_blank" rel="noreferrer">SmPC, paracetamol VO (ajustes renales/hepáticos y peso bajo)</a>.</li>
 <li><a href="https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen" target="_blank" rel="noreferrer">FDA, seguridad del paracetamol</a>.</li>
 <li><a href="https://iris.who.int/bitstream/handle/10665/381804/9789240111110-eng.pdf?isAllowed=y&sequence=2" target="_blank" rel="noreferrer">OMS, guía clínica sobre paracetamol en embarazo, lactancia e insuficiencia renal</a>.</li>
 <li><a href="https://www2.healthservice.hse.ie/organisation/nqpsd/pst/safety-supplements/paracetamol-dosing-for-adult-patients-under-50-kg-and-those-with-additional-risk-factors-for-hepatotoxicity/" target="_blank" rel="noreferrer">HSE Irlanda, bajo peso y factores de hepatotoxicidad</a>.</li>
