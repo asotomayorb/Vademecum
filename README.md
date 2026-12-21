@@ -722,3 +722,13 @@ Criterios:
 - Integración: cambio guardado en `main`; auto deploy de Render activado.
 - Estado: [COMPLETADO] checkpoint previo y eliminación del encabezado con validación estática. [PENDIENTE: confirmar deploy Live y prueba visual].
 - README: leído y actualizado al cierre.
+
+
+- Instrucción actual: fijar checkpoint previo; abreviar la nomenclatura de vías y encabezados laterales de la tabla de paracetamol, y evitar el corte de palabras en Android vertical.
+- Checkpoint creado antes del cambio: `checkpoint/before-paracetamol-table-mobile-labels-2026-12-21`, basado en el commit desplegado `2645dfc37daf2e0cd5bab0e8c925dca28102e1ea`.
+- Archivos modificados: `farmacos/paracetamol.md`, `styles.css` y `README.md`.
+- Cambios: presentaciones y columnas renombradas a VO y EV (se conserva «Rectal»); encabezados laterales abreviados a «Dosis max», «Máx. diario», «Intervalo mín.», «Insuf. renal» y «Otros». En la tabla unificada se amplió la primera columna en móvil y se desactivó el quiebre dentro de palabras para que el texto ajuste por espacios.
+- Validación estática: nomenclatura de vías, encabezados abreviados, ausencia de encabezados anteriores, reglas CSS ant corte de palabras y conservación de filas/límites clínicos: 6/6 OK. No se ejecutaron pruebas de navegador ni se confirmó visualmente en un dispositivo Android.
+- Integración: cambios aplicados directamente en `main`; commits de ficha `dc1ab8c5c23ce00756dd83d7056dfa98830c2b25` y estilos `9552eb0ba67e2e70ff0156913e8de01f474d5ad1`.
+- Estado: [COMPLETADO] abreviaciones y ajuste CSS con validación estática. [PENDIENTE: prueba visual en Android vertical y escritorio; revisión clínica independiente].
+- README: leído y actualizado al cierre.
