@@ -363,3 +363,50 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
   .detail-head{padding:18px}
   .drug-detail>.empty{padding:18px}
 }
+
+/* Fichas clínicas: encabezado y acápites en una sola superficie continua */
+.drug-detail{
+  display:block;
+  min-height:420px;
+  padding:26px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:14px;
+  box-shadow:var(--shadow);
+}
+.drug-detail>.empty{
+  padding:0;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+}
+.detail-head{
+  padding:0 0 18px;
+  background:transparent;
+  border:0;
+  border-bottom:1px solid var(--line);
+  border-radius:0;
+  box-shadow:none;
+}
+.clinical-alert{margin:16px 0}
+.drug-content{
+  display:block;
+  min-width:0;
+}
+.drug-content details{
+  margin:0;
+  padding:0;
+  background:transparent;
+  border:0;
+  border-bottom:1px solid var(--line);
+  border-radius:0;
+  box-shadow:none;
+}
+.drug-content details:first-child{border-top:0}
+.drug-content summary{padding:13px 0}
+.drug-content details>div{padding:0 0 14px}
+@media(max-width:760px){
+  .drug-detail{padding:18px}
+  .drug-detail>.empty{padding:0}
+}
