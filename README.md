@@ -703,3 +703,12 @@ Criterios:
 - Render: auto deploy desde `main` verificado; commit de código `5f69b4aa7f574383140dff3347b41b0847ddd710`, deploy `dep-dckhftq35qos73cuvde0`, estado `live`. La actualización de este README también generará un despliegue automático con el mismo contenido de aplicación.
 - Estado: [COMPLETADO] checkpoint previo, reorganización, estilos y validación estática. [PENDIENTE: prueba visual/humana en móvil y escritorio; revisión clínica independiente].
 - README: leído y actualizado al cierre.
+
+
+- Instrucción actual: fusionar la posología base y los ajustes clínicos de paracetamol en una sola tabla, conservar la diferenciación cromática de los encabezados laterales y añadir una fila separadora «Ajustes»; usar «—» cuando no haya información suficiente.
+- Archivos modificados: `farmacos/paracetamol.md`, `styles.css` y `README.md`.
+- Cambios: tabla única con un solo encabezado «Parámetro | Oral (VO) | Intravenosa (EV) | Rectal»; tres filas de posología base, separador «Ajustes» y tres filas de ajustes. Se conservan los colores diferenciados para los encabezados laterales de ambos bloques y el tema oscuro. Las celdas rectales sin pauta respaldada se representan con «—». No se modificaron dosis ni reglas de la calculadora.
+- Validación estática: oneUnifiedTable: OK; noLegacyDoseTables: OK; singleHeader: OK; sectionRow: OK; sixClinicalRows: OK; unsupportedRectalCells: OK; thresholdsEscaped: OK; styleRules: OK; preservedEVInstructions: OK. No se ejecutaron pruebas visuales en navegador ni revisión clínica independiente.
+- Integración: cambios aplicados en `main`; auto deploy de Render activo. Sin cambios de dependencias, variables de entorno ni comandos de build.
+- Estado: [COMPLETADO] unificación de tabla y validaciones estáticas. [PENDIENTE: prueba visual en móvil/escritorio y revisión clínica independiente].
+- README: leído y actualizado al cierre.
