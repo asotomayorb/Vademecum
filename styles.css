@@ -292,3 +292,19 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
 [data-theme=dark] .drug-content .dose-table.dose-unified tbody th{background:#1e3e42}
 [data-theme=dark] .drug-content .dose-table.dose-unified tbody tr:nth-child(n+5):not(.dose-section-row) th{background:#3b321c}
 [data-theme=dark] .drug-content .dose-table.dose-unified .dose-section-row th{background:#302a1c;border-top-color:#79602b;border-bottom-color:#79602b}
+
+
+/* Tabla unificada de paracetamol: etiquetas legibles sin cortar palabras en móvil. */
+.drug-content .dose-table.dose-unified th,
+.drug-content .dose-table.dose-unified td{
+  overflow-wrap:normal;
+  word-break:normal;
+  hyphens:none;
+}
+.drug-content .dose-table.dose-unified th:first-child{width:28%}
+@media(max-width:600px){
+  .drug-content .dose-table.dose-unified{font-size:9.25px}
+  .drug-content .dose-table.dose-unified th,
+  .drug-content .dose-table.dose-unified td{padding:6px 4px}
+  .drug-content .dose-table.dose-unified th:first-child{width:30%}
+}
