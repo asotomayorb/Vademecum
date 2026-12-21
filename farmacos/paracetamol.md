@@ -35,13 +35,13 @@ alertas: []
 | **Máximo diario** | Pediatría: 60 mg/kg. Adultos: 3.000 mg. | 75 mg/kg (máx. 4.000 mg si >50 kg). | Pediatría: 60 mg/kg. Adultos: — |
 | **Máximo por dosis** | Pediatría: 10–15 mg/kg. Adultos: 500–1.000 mg. | 15 mg/kg (máx. 1.000 mg). | Pediatría: 10–15 mg/kg (supositorio de 125 mg). Adultos: — |
 | **Intervalo mínimo** | 4–6 h | 4 h | 4 h; hasta 4 dosis/día |
-| **Riesgo hepático** | Reducir según riesgo; si requiere límite estricto, considerar ≤2.000 mg/día total. | En adultos con factores de riesgo: máximo 3.000 mg/día; valorar reducción adicional (≤2.000 mg/día total si corresponde). | Individualizar; no hay un ajuste rectal universal establecido. |
+| **Riesgo hepático** | Reducir según riesgo; si requiere límite estricto, considerar ≤2.000 mg/día total. | En adultos con factores de riesgo: máximo 3.000 mg/día; valorar reducción adicional (≤2.000 mg/día total si corresponde). Evitar en insuficiencia hepática grave. | Individualizar; no hay un ajuste rectal universal establecido. |
 | **Insuficiencia renal** | ClCr 10–50 mL/min: 500 mg c/6 h. ClCr <10 mL/min: 500 mg c/8 h. | ClCr ≤30 mL/min: reducir dosis diaria y prolongar intervalo; no hay intervalo fijo establecido. | Sin pauta de ajuste rectal establecida. |
-| **Bajo peso / restricciones** | <50 kg: ajustar por peso; no aplicar el máximo adulto. | No usar esta pauta en ≤10 kg. En ≤50 kg, no aplicar el tope adulto; ajustar por peso y presentación. | Ajustar por peso; la presentación registrada en esta ficha es infantil (125 mg). |
+| **Bajo peso / restricciones** | <50 kg: ajustar por peso; no aplicar el máximo adulto. | No usar esta pauta en ≤10 kg. En ≤50 kg, no aplicar el tope adulto; ajustar por peso y presentación. Confirmar elegibilidad exacta a los 13 años. | Ajustar por peso; la presentación registrada en esta ficha es infantil (125 mg). |
 
-**Administración EV:** solución 10 mg/mL; infundir en 15 min.
+**Administración EV:** solución 10 mg/mL; infundir en 15 min; registrar dosis y volumen.
 
-Los límites diarios deben respetarse simultáneamente y contabilizar el paracetamol total de todas las vías y productos. En pediatría, el máximo calculado por peso no reemplaza los límites específicos de edad o presentación cuando estos sean más restrictivos. No aplicar la pauta oral a neonatos. En la vía rectal, no se incorporan máximos absolutos por edad porque la información disponible para la presentación de 125 mg contiene una cifra inconsistente; tampoco se extrapola una pauta adulta.</details>
+Los límites diarios deben respetarse simultáneamente y contabilizar el paracetamol total de todas las vías y productos. En pediatría, el máximo calculado por peso no reemplaza los límites específicos de edad o presentación cuando estos sean más restrictivos. No aplicar la pauta oral a neonatos. El ClCr no es intercambiable con la VFG. En la vía rectal, no se incorporan máximos absolutos por edad porque la información disponible para la presentación de 125 mg contiene una cifra inconsistente; tampoco se extrapola una pauta adulta.\n\n</details>
 
 <details>
 <summary>3. Poblaciones especiales y contraindicaciones</summary>
