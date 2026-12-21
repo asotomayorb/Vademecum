@@ -30,57 +30,18 @@ alertas: []
 <details>
 <summary>2. Dosis y administración</summary>
 
-### I. Vía oral
+| Parámetro | Oral (VO) | Intravenosa (EV) | Rectal |
+|---|---|---|---|
+| **Máximo diario** | Pediatría: 60 mg/kg. Adultos: 3.000 mg. | 75 mg/kg (máx. 4.000 mg si >50 kg). | Pediatría: 60 mg/kg. Adultos: — |
+| **Máximo por dosis** | Pediatría: 10–15 mg/kg. Adultos: 500–1.000 mg. | 15 mg/kg (máx. 1.000 mg). | Pediatría: 10–15 mg/kg (supositorio de 125 mg). Adultos: — |
+| **Intervalo mínimo** | 4–6 h | 4 h | 4 h; hasta 4 dosis/día |
+| **Riesgo hepático** | Reducir según riesgo; si requiere límite estricto, considerar ≤2.000 mg/día total. | En adultos con factores de riesgo: máximo 3.000 mg/día; valorar reducción adicional (≤2.000 mg/día total si corresponde). | Individualizar; no hay un ajuste rectal universal establecido. |
+| **Insuficiencia renal** | ClCr 10–50 mL/min: 500 mg c/6 h. ClCr <10 mL/min: 500 mg c/8 h. | ClCr ≤30 mL/min: reducir dosis diaria y prolongar intervalo; no hay intervalo fijo establecido. | Sin pauta de ajuste rectal establecida. |
+| **Bajo peso / restricciones** | <50 kg: ajustar por peso; no aplicar el máximo adulto. | No usar esta pauta en ≤10 kg. En ≤50 kg, no aplicar el tope adulto; ajustar por peso y presentación. | Ajustar por peso; la presentación registrada en esta ficha es infantil (125 mg). |
 
-| Población | Dosis | Máximo (24 h) |
-|---|---:|---:|
-| Pediatría no neonatal | 10–15 mg/kg | 60 mg/kg |
-| Adultos | 500–1.000 mg | 3.000 mg |
+**Administración EV:** solución 10 mg/mL; infundir en 15 min.
 
-**Intervalo:** 4–6 h; respetar el máximo diario de cada población. En adultos, administrar según necesidad. No aplicar esta pauta a neonatos.
-
-
-
-### II. Vía intravenosa
-
-Solución 10 mg/mL.
-
-| Máximo diario | Máximo por dosis | Intervalo mínimo |
-|---|---|---|
-| 75 mg/kg/24 h (máx. 4.000 mg si >50 kg; 3.000 mg en adultos con insuficiencia hepatocelular, alcoholismo crónico, malnutrición o deshidratación) | 15 mg/kg (máx. 1.000 mg) | 4 h entre administraciones |
-
-Los tres límites se aplican simultáneamente: respetar el máximo diario aunque se cumpla el intervalo mínimo. No repetir una dosis antes de 4 h.
-
-**Límites de aplicación:** no utilizar esta pauta en pacientes ≤10 kg ni extrapolarla a grupos no contemplados por la ficha técnica; la elegibilidad exacta a los 13 años sigue pendiente de confirmación.
-
-**Insuficiencia renal:** con ClCr ≤30 mL/min, prolongar el intervalo y reducir la dosis diaria; el intervalo exacto no está definido. Individualizar.
-
-**Administración:** infundir en 15 min. Registrar dosis (mg) y volumen (mL); sumar el paracetamol de todas las vías y productos en 24 h.
-
-### III. Vía rectal
-
-No se establece una pauta rectal universal en esta ficha. La dosis debe definirse según edad, peso y pauta validada para el paciente; no extrapolar directamente la dosis oral.
-
-### IV. Ajustes y condiciones transversales
-
-**A. Función renal (vía oral)**
-
-| ClCr | Dosis | Intervalo (h) |
-|---|---:|---:|
-| 10–50 mL/min | 500 mg | 6 |
-| <10 mL/min | 500 mg | 8 |
-
-El ClCr no es intercambiable con la velocidad de filtración glomerular (VFG). Para la vía intravenosa, aplicar el ajuste de intervalo indicado en su pauta; no trasladar umbrales entre vías.
-
-**B. Bajo peso y riesgo hepático**
-- Peso <50 kg, hepatopatía, alcoholismo crónico, malnutrición o deshidratación: reducir la dosis y/o prolongar el intervalo según el riesgo clínico.
-- En pacientes con factores de riesgo hepatotóxico puede ser necesario limitar la dosis a 60 mg/kg/24 h, con máximo de 2.000 mg/24 h. No aplicar automáticamente el máximo general de 3.000 mg.
-- En la vía intravenosa, aplicar los límites IV anteriores y considerar una reducción adicional en pacientes de bajo peso o con riesgo hepatotóxico; no asumir que el tope de 3.000 mg sea apropiado para pacientes ≤50 kg.
-
-**C. Insuficiencia hepática grave**
-- Evitar la vía intravenosa en insuficiencia hepática grave. La contraindicación y las restricciones de otras presentaciones deben evaluarse según el producto y la situación clínica.
-
-</details>
+Los límites diarios deben respetarse simultáneamente y contabilizar el paracetamol total de todas las vías y productos. En pediatría, el máximo calculado por peso no reemplaza los límites específicos de edad o presentación cuando estos sean más restrictivos. No aplicar la pauta oral a neonatos. En la vía rectal, no se incorporan máximos absolutos por edad porque la información disponible para la presentación de 125 mg contiene una cifra inconsistente; tampoco se extrapola una pauta adulta.</details>
 
 <details>
 <summary>3. Poblaciones especiales y contraindicaciones</summary>
@@ -140,6 +101,9 @@ La sobredosis puede causar lesión hepática grave, inicialmente con pocos sínt
 <ul>
 <li>ISP Chile, folleto profesional Panadol Adultos 500 mg (referencia histórica).</li>
 <li><a href="https://www.ispch.cl/sites/default/files/u7/F-19185-11.pdf" target="_blank" rel="noreferrer">ISP Chile, folleto profesional F-19185/11 (texto modificado; restricciones de viales y posología IV)</a>.</li>
+
+<li><a href="https://www.laboratoriochile.cl/producto/paracetamol-infantil-125-mg/" target="_blank" rel="noreferrer">Laboratorio Chile/Teva, información del producto paracetamol infantil 125 mg (vía rectal)</a>.</li>
+<li><a href="https://www.bcn.cl/leychile/Navegar?idNorma=1028130&idParte=" target="_blank" rel="noreferrer">Chile, Resolución Exenta 1013/2011: límites posológicos pediátricos de paracetamol</a>.</li>
 <li><a href="https://www.medicines.org.uk/emc/product/15148/smpc" target="_blank" rel="noreferrer">SmPC, paracetamol IV 10 mg/mL (referencia comparativa internacional; no sustituye el folleto del producto registrado en Chile)</a>.</li>
 <li><a href="https://www.medicines.org.uk/emc/product/2853/smpc" target="_blank" rel="noreferrer">SmPC, paracetamol oral (ajustes renales/hepáticos y peso bajo)</a>.</li>
 <li><a href="https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen" target="_blank" rel="noreferrer">FDA, seguridad del paracetamol</a>.</li>
