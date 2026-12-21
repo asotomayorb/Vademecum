@@ -10,9 +10,9 @@
       "#Antipirético"
     ],
     "vias": [
-      "Oral",
-      "Intravenosa",
-      "Rectal"
+      "VO",
+      "EV",
+      "VR"
     ],
     "genetica": false,
     "keywords": [
@@ -33,7 +33,7 @@
       "#AntiagregantePlaquetario"
     ],
     "vias": [
-      "Oral"
+      "VO"
     ],
     "genetica": true,
     "keywords": [
