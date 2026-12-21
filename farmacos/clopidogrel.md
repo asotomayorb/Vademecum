@@ -3,7 +3,7 @@ nombre: Clopidogrel
 slug: clopidogrel
 categorias: [#Cardiovascular, #Hematología]
 funciones: [#AntiagregantePlaquetario]
-vias: [Oral]
+vias: [VO]
 genetica: true
 alertas: [CYP2C19: posible menor efecto antiagregante.]
 ---
@@ -18,7 +18,7 @@ alertas: [CYP2C19: posible menor efecto antiagregante.]
 
 | Vía | Presentación | Concentración |
 |---|---|---:|
-| Oral | Comprimidos recubiertos | **75 mg** |
+| VO | Comprimidos recubiertos | **75 mg** |
 
 Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg.
 
@@ -38,7 +38,7 @@ Las cargas de 300 y 600 mg equivalen a 4 y 8 comprimidos de 75 mg.
 | Infarto agudo de miocardio con elevación del segmento ST (IAMCEST) tratado con fibrinólisis, edad ≤75 años | 300 |
 | IAMCEST tratado con fibrinólisis, edad >75 años | - |
 
-**Mantenimiento común:** 75 mg por vía oral cada 24 h.
+**Mantenimiento común:** 75 mg por VO cada 24 h.
 
 En SCA sin fibrinólisis, la guía ACC/AHA 2025 contempla 300 o 600 mg de carga. La elección depende de la estrategia clínica; no debe deducirse automáticamente solo por manejo médico o ICP. En fibrinólisis se mantiene la pauta específica por edad de la tabla.
 
@@ -117,7 +117,7 @@ En monoterapia, mantener clopidogrel mientras persista la indicación vascular y
 - **Omeprazol y esomeprazol:** pueden reducir el efecto antiagregante.
 - **Antiinflamatorios no esteroideos (AINE), anticoagulantes, AAS y otros antiagregantes:** aumentan el riesgo hemorrágico.
 - **Inhibidores selectivos de la recaptación de serotonina (ISRS) e inhibidores de la recaptación de serotonina y noradrenalina (IRSN):** pueden aumentar el sangrado.
-- **Opioides:** pueden reducir o retrasar la absorción oral en fase aguda.
+- **Opioides:** pueden reducir o retrasar la absorción VO en fase aguda.
 
 </details>
 
