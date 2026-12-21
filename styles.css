@@ -282,3 +282,13 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
  .drug-content .dose-table th,.drug-content .dose-table td{padding:6px 4px}
  .drug-content .dose-table th:first-child{width:23%}
 }
+
+
+/* Tabla única de paracetamol: jerarquía cromática por bloques, con encabezado común. */
+.drug-content .dose-table.dose-unified caption{background:var(--soft);border-color:var(--line)}
+.drug-content .dose-table.dose-unified tbody th{background:var(--accent-soft);color:var(--ink);font-weight:700}
+.drug-content .dose-table.dose-unified tbody tr:nth-child(n+5):not(.dose-section-row) th{background:color-mix(in srgb,#d2a126 13%,var(--surface))}
+.drug-content .dose-table.dose-unified .dose-section-row th{padding:7px 9px;background:color-mix(in srgb,#d2a126 16%,var(--surface));color:var(--ink);border-top:2px solid color-mix(in srgb,#d2a126 40%,var(--line));border-bottom:1px solid color-mix(in srgb,#d2a126 35%,var(--line));text-align:left;font-weight:800;letter-spacing:.02em}
+[data-theme=dark] .drug-content .dose-table.dose-unified tbody th{background:#1e3e42}
+[data-theme=dark] .drug-content .dose-table.dose-unified tbody tr:nth-child(n+5):not(.dose-section-row) th{background:#3b321c}
+[data-theme=dark] .drug-content .dose-table.dose-unified .dose-section-row th{background:#302a1c;border-top-color:#79602b;border-bottom-color:#79602b}
