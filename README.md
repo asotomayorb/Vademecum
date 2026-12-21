@@ -688,6 +688,6 @@ Criterios:
 - Integración: la rama de trabajo y `main` habían divergido (6 commits frente a 3), por lo que el PR #2 no era integrable automáticamente. Se resolvió el solapamiento aplicando el contenido unificado sobre la versión actual de `main`, preservando sus cambios recientes; el PR #2 queda cerrado sin merge.
 - Validación estática: tabla única presente; no quedan subtítulos de dosis por vía; se verificaron límites VO/EV/rectal, restricciones IV, ajuste renal, advertencias y cierre de HTML. No se ejecutaron pruebas de navegador ni revisión clínica independiente.
 - Integración en `main`: commit de ficha `f6278a4140d2870ce2499e4aab6edd100d57240a`.
-- Despliegue: Render Static Site configurado con auto deploy desde `main`; despliegue automático pendiente de confirmación.
-- Estado: [PENDIENTE: confirmar deploy live y commit desplegado; prueba visual/humana y revisión clínica independiente].
+- Despliegue: Render Static Site `vademecum-clinico-avanzado` desplegó automáticamente el commit `97e1d74b45b82118e71721fcb1f4ed4f054a6079`; deploy `dep-dcka6tss728c73clmjmg`, estado `live`. Auto deploy continúa activo desde `main`.
+- Estado: [COMPLETADO] integración en `main` y despliegue automático verificado. [PENDIENTE: prueba visual/humana y revisión clínica independiente].
 - README: leído y actualizado al cierre.
