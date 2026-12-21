@@ -31,7 +31,7 @@ alertas: []
 <summary>2. Dosis y administración</summary>
 
 <table class="dose-table dose-unified">
-<caption>Posología y ajustes clínicos · límites por vía</caption>
+
 <thead>
 <tr><th>Parámetro</th><th>Oral (VO)</th><th>Intravenosa (EV)</th><th>Rectal</th></tr>
 </thead>
