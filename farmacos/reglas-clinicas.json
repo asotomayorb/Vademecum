@@ -325,7 +325,7 @@
           },
           "presentationRequired": true,
           "source": {
-            "reference": "farmacos/paracetamol.md#modulo-2; SmPC oral del módulo 7",
+            "reference": "farmacos/paracetamol.md#modulo-2; SmPC VO del módulo 7",
             "version": "pendiente_cotejo_producto_ISP"
           },
           "validationStatus": "draft",
@@ -379,7 +379,7 @@
           },
           "presentationRequired": true,
           "source": {
-            "reference": "farmacos/paracetamol.md#modulo-2; SmPC oral del módulo 7",
+            "reference": "farmacos/paracetamol.md#modulo-2; SmPC VO del módulo 7",
             "version": "pendiente_cotejo_producto_ISP"
           },
           "validationStatus": "draft",
