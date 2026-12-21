@@ -780,12 +780,12 @@ Criterios:
 - README: leído y actualizado al cierre.
 
 
-## Intervención — 2026-12-21: reemplazo de VR por Rectal
+## Intervención — 2026-12-21: reemplazo de la abreviatura previa por Rectal
 
-- Instrucción: fijar checkpoint previo y sustituir la abreviatura «VR» por «Rectal» en todas las etiquetas y menciones visibles.
+- Instrucción: fijar checkpoint previo y sustituir la abreviatura previa por «Rectal» en todas las etiquetas y menciones visibles.
 - Checkpoint previo: rama `checkpoint/before-vr-to-rectal-2026-12-21`, basada en el commit `ce3ae5d04ed0b03d676aa153a9f776f865896613`.
 - Archivos modificados: `farmacos/index.json`, `farmacos/paracetamol.md`, `calculator-ui.js` y `README.md`.
 - Cambios: el catálogo, la ficha de paracetamol (metadatos, presentaciones, tabla y texto) y el selector de vías de la calculadora muestran «Rectal». Los valores internos `rectal` de las reglas se mantienen sin cambios.
-- Validación estática: JSON del catálogo válido; ausencia de «VR» en los archivos revisados; correspondencia entre la etiqueta visible «Rectal» y el valor interno `rectal`. No se ejecutaron pruebas de navegador ni funcionales de la calculadora.
+- Validación estática: JSON del catálogo válido; ausencia de la abreviatura previa en los archivos revisados; correspondencia entre la etiqueta visible «Rectal» y el valor interno `rectal`. No se ejecutaron pruebas de navegador ni funcionales de la calculadora.
 - Estado: [COMPLETADO] sustitución de etiqueta y validación estática. [PENDIENTE: prueba visual en Android/escritorio y prueba funcional interactiva].
 - README: leído y actualizado al cierre.
