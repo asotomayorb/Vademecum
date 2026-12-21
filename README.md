@@ -671,3 +671,11 @@ Criterios:
 - Cambios: se sustituyeron las tres viñetas por una tabla de tres columnas y una fila de valores; se conservaron los límites numéricos y las advertencias clínicas existentes. No se modificaron reglas ni calculadora.
 - Validación: comprobación estática de encabezados, valores, eliminación de viñetas y conservación de las notas sobre aplicación simultánea de límites e insuficiencia renal. No se ejecutó prueba visual en navegador.
 - Estado: [PENDIENTE: cambios guardados en rama de trabajo; falta revisión visual, integración en main y despliegue autorizado].
+
+- Instrucción actual: unificar la posología de paracetamol en una tabla por vía y eliminar la división y duplicidades internas.
+- Archivos modificados: `farmacos/paracetamol.md` y `README.md`.
+- Cambios: una sola tabla con columnas VO, EV y rectal; filas de máximo diario, máximo por dosis, intervalo mínimo y ajustes por riesgo hepático, insuficiencia renal y bajo peso. Se conservaron las dosis y el máximo pediátrico VO, los límites IV y la administración en 15 minutos. Se eliminaron los subtítulos separados por vía y las tablas/notas duplicadas de ajustes.
+- Vía rectal: se incorporó la pauta pediátrica por peso (10–15 mg/kg por dosis, máximo 60 mg/kg/día, hasta cuatro dosis/día e intervalo mínimo de 4 h), sustentada por la información del producto de 125 mg y la normativa chilena. No se añadieron máximos absolutos por edad debido a una cifra inconsistente en la información publicada, ni se extrapoló una pauta adulta.
+- Validación técnica: comprobación estática satisfactoria de estructura de tabla, cuatro columnas, ausencia de subtítulos por vía, conservación de límites VO/EV, inclusión de ajustes y referencias rectales. No se ejecutó prueba de navegador ni revisión clínica independiente.
+- Render: sin despliegue. La rama de trabajo no es la rama `main` configurada en el Static Site; no se modificó producción.
+- Estado: [PENDIENTE: revisión clínica independiente y prueba visual en móvil; integrar en `main` y desplegar solo cuando se autorice].
