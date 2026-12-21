@@ -438,3 +438,4 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
 .drug-content .population-item + .population-item { border-top:0; }
 .drug-content .status-legend-box { margin:14px 0 12px; }
 .source-note { border-top:0; }
+.drug-content details:last-child { border-bottom:0; }
