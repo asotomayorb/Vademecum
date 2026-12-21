@@ -18,9 +18,9 @@ alertas: []
 
 | Vía | Presentación | Concentración / contenido |
 |---|---|---|
-| Oral | Comprimidos | **500 mg**; también **1 g** |
-| Oral | Jarabe | **120 mg/5 mL** |
-| Intravenosa | Solución para infusión | **10 mg/mL**; viales de **50 mL (500 mg)** y **100 mL (1.000 mg)** |
+| VO | Comprimidos | **500 mg**; también **1 g** |
+| VO | Jarabe | **120 mg/5 mL** |
+| EV | Solución para infusión | **10 mg/mL**; viales de **50 mL (500 mg)** y **100 mL (1.000 mg)** |
 | Rectal | Supositorios infantiles | **125 mg** |
 
 **Advertencia:** la sobredosis puede causar hepatotoxicidad grave. Considerar el aporte de todas las formulaciones y vías.
@@ -33,23 +33,23 @@ alertas: []
 <table class="dose-table dose-unified">
 
 <thead>
-<tr><th>Parámetro</th><th>Oral (VO)</th><th>Intravenosa (EV)</th><th>Rectal</th></tr>
+<tr><th>Parámetro</th><th>VO</th><th>EV</th><th>Rectal</th></tr>
 </thead>
 <tbody>
 <tr>
-<th scope="row">Dosis máxima por administración</th>
+<th scope="row">Dosis max</th>
 <td>Pediatría: 10–15 mg/kg. Adultos: 500–1.000 mg.</td>
 <td>15 mg/kg (máx. 1.000 mg).</td>
 <td>Pediatría: 10–15 mg/kg (supositorio de 125 mg). Adultos: —</td>
 </tr>
 <tr>
-<th scope="row">Máximo diario</th>
+<th scope="row">Máx. diario</th>
 <td>Pediatría: 60 mg/kg. Adultos: 3.000 mg.</td>
 <td>75 mg/kg/24 h; máximo 4.000 mg si >50 kg y 3.000 mg en adultos con factores de riesgo hepático.</td>
 <td>Pediatría: 60 mg/kg. Adultos: —</td>
 </tr>
 <tr>
-<th scope="row">Intervalo mínimo</th>
+<th scope="row">Intervalo mín.</th>
 <td>4–6 h</td>
 <td>4 h</td>
 <td>4 h; hasta 4 dosis/día</td>
@@ -62,13 +62,13 @@ alertas: []
 <td>—</td>
 </tr>
 <tr>
-<th scope="row">Insuficiencia renal</th>
+<th scope="row">Insuf. renal</th>
 <td>ClCr 10–50 mL/min: 500 mg c/6 h. ClCr &lt;10 mL/min: 500 mg c/8 h.</td>
 <td>ClCr ≤30 mL/min: reducir dosis diaria y prolongar intervalo; no hay intervalo fijo establecido.</td>
 <td>—</td>
 </tr>
 <tr>
-<th scope="row">Bajo peso / restricciones</th>
+<th scope="row">Otros</th>
 <td>&lt;50 kg: ajustar por peso; no aplicar el máximo adulto.</td>
 <td>No utilizar esta pauta en ≤10 kg. En ≤50 kg, no aplicar el tope adulto; ajustar por peso y presentación. Confirmar elegibilidad exacta a los 13 años.</td>
 <td>Ajustar por peso; la presentación considerada es infantil (125 mg).</td>
