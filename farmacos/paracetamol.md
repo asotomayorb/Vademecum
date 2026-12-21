@@ -59,17 +59,17 @@ alertas: []
 <th scope="row">Riesgo hepático</th>
 <td>Reducir según riesgo; si requiere límite estricto, considerar ≤2.000 mg/día total.</td>
 <td>Valorar reducción adicional; en pacientes de riesgo puede corresponder un máximo de 2.000 mg/día total. Evitar en insuficiencia hepática grave.</td>
-<td>Individualizar según riesgo.</td>
+<td>—</td>
 </tr>
 <tr>
 <th scope="row">Insuficiencia renal</th>
-<td>ClCr 10–50 mL/min: 500 mg c/6 h. ClCr <10 mL/min: 500 mg c/8 h.</td>
+<td>ClCr 10–50 mL/min: 500 mg c/6 h. ClCr &lt;10 mL/min: 500 mg c/8 h.</td>
 <td>ClCr ≤30 mL/min: reducir dosis diaria y prolongar intervalo; no hay intervalo fijo establecido.</td>
 <td>—</td>
 </tr>
 <tr>
 <th scope="row">Bajo peso / restricciones</th>
-<td><50 kg: ajustar por peso; no aplicar el máximo adulto.</td>
+<td>&lt;50 kg: ajustar por peso; no aplicar el máximo adulto.</td>
 <td>No utilizar esta pauta en ≤10 kg. En ≤50 kg, no aplicar el tope adulto; ajustar por peso y presentación. Confirmar elegibilidad exacta a los 13 años.</td>
 <td>Ajustar por peso; la presentación considerada es infantil (125 mg).</td>
 </tr>
