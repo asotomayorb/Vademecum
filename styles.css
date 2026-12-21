@@ -410,3 +410,31 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
   .drug-detail{padding:18px}
   .drug-detail>.empty{padding:0}
 }
+
+/* Ajustes de continuidad y alineación de fichas clínicas — 2026-12-21 */
+.drug-content details > p,
+.drug-content details > h2,
+.drug-content details > h3,
+.drug-content details > ul,
+.drug-content details > ol,
+.drug-content details > table,
+.drug-content details > blockquote {
+  padding-left:0;
+  padding-right:0;
+}
+.drug-content details > h2 { margin-left:0; }
+.drug-content details > h3 { margin-left:10px; }
+.drug-content details > table {
+  width:100%;
+  margin-left:0;
+  margin-right:0;
+}
+.drug-content details > ul,
+.drug-content details > ol { padding-left:18px; }
+.drug-content .population-item {
+  margin:0;
+  border-radius:0;
+}
+.drug-content .population-item + .population-item { border-top:0; }
+.drug-content .status-legend-box { margin:14px 0 12px; }
+.source-note { border-top:0; }
