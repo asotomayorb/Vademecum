@@ -665,3 +665,10 @@ Criterios:
 - Validación: comprobación estática del bloque IV y de la referencia transversal; no se modificaron las reglas de la calculadora. No se ejecutaron pruebas de navegador ni revisión clínica independiente.
 - Integración y despliegue: PR [#1](https://github.com/asotomayorb/Vademecum/pull/1) integrado mediante squash en `main`; commit `13792ccecf558a3713d8bb34438c6c6d1c4abcf2`. Render Static Site `vademecum-clinico-avanzado` desplegó ese commit automáticamente y quedó `live` (deploy `dep-dck8f45bedkc73c053fg`). La verificación HTTP directa del contenido servido no estuvo disponible desde este entorno; queda pendiente la comprobación visual/humana.
 - Estado: [PENDIENTE: confirmar la aplicabilidad de los límites resumidos frente a la ficha ISP vigente, resolver la elegibilidad exacta a los 13 años y completar revisión clínica independiente y prueba visual].
+
+- Instrucción actual: aplicar el formato tabular acordado para los límites de paracetamol IV.
+- Archivos modificados: `farmacos/paracetamol.md` y `README.md`.
+- Cambios: máximo diario, máximo por dosis e intervalo mínimo presentados en una tabla de tres columnas; se mantienen las notas sobre aplicación simultánea de límites, elegibilidad, función renal y administración. No se modificó `farmacos/reglas-clinicas.json` ni la calculadora.
+- Validación: comprobación estática de la tabla y conservación de los límites y advertencias; no se ejecutaron pruebas clínicas ni visuales.
+- Integración y despliegue: cambio guardado directamente en `main`; Render tiene auto deploy activado y queda pendiente verificar el despliegue correspondiente.
+- Estado: [PENDIENTE: verificación del despliegue y comprobación visual en móvil; revisión clínica independiente de los límites resumidos].
