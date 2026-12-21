@@ -85,6 +85,8 @@ El ISP señala que los productos farmacéuticos distribuidos o utilizados en Chi
 
 ## Checkpoints fijados
 
+- `checkpoint/before-paracetamol-posology-hierarchy-2026-12-21`: estado de `main` previo a priorizar la dosis máxima por administración y separar visualmente la posología base de los ajustes; commit base `3d15a5821819d3fbcc3ab8a0035606ac381e2a9a`.
+
 - `checkpoint/before-clinical-reconciliation-2026-12-18`: estado de `main` antes de conciliar las tablas de paracetamol IV y clopidogrel con el folleto ISP modificado y la guía ACC/AHA 2025; commit base `236bcdb11458a92ea6e0e5f75835371ad0ad9d50`.
 
 - `checkpoint/before-clinical-record-structure-review-2026-12-14`: estado de `main` antes de renombrar módulos y retirar contraindicaciones duplicadas en las fichas.
@@ -690,4 +692,14 @@ Criterios:
 - Integración en `main`: commit de ficha `f6278a4140d2870ce2499e4aab6edd100d57240a`.
 - Despliegue: Render Static Site `vademecum-clinico-avanzado` desplegó automáticamente el commit `97e1d74b45b82118e71721fcb1f4ed4f054a6079`; deploy `dep-dcka6tss728c73clmjmg`, estado `live`. Auto deploy continúa activo desde `main`.
 - Estado: [COMPLETADO] integración en `main` y despliegue automático verificado. [PENDIENTE: prueba visual/humana y revisión clínica independiente].
+- README: leído y actualizado al cierre.
+
+- Instrucción actual: fijar checkpoint previo y reorganizar la jerarquía posológica de paracetamol, separando visualmente la posología base de los ajustes clínicos.
+- Checkpoint previo: `checkpoint/before-paracetamol-posology-hierarchy-2026-12-21`, desde el commit `3d15a5821819d3fbcc3ab8a0035606ac381e2a9a`.
+- Archivos modificados: `farmacos/paracetamol.md`, `styles.css` y `README.md`.
+- Cambios: la tabla se dividió en dos bloques consecutivos. «Posología base» ordena dosis máxima por administración, máximo diario e intervalo mínimo; «Ajustes clínicos» agrupa riesgo hepático, insuficiencia renal y bajo peso/restricciones. Se añadieron símbolos y fondos de celda diferenciados, compatibles con tema claro y oscuro y con ajustes para pantallas estrechas. No se cambiaron los valores posológicos.
+- Validación estática: se comprobó el orden de las seis filas, precedencia de la tabla base, unicidad de ambas tablas, cierre de etiquetas HTML, conservación de límites y restricciones y presencia de estilos para ambos temas. No se ejecutaron pruebas de navegador ni validación clínica independiente.
+- Integración: cambios aplicados directamente en `main`.
+- Render: auto deploy desde `main` verificado; commit de código `5f69b4aa7f574383140dff3347b41b0847ddd710`, deploy `dep-dckhftq35qos73cuvde0`, estado `live`. La actualización de este README también generará un despliegue automático con el mismo contenido de aplicación.
+- Estado: [COMPLETADO] checkpoint previo, reorganización, estilos y validación estática. [PENDIENTE: prueba visual/humana en móvil y escritorio; revisión clínica independiente].
 - README: leído y actualizado al cierre.
