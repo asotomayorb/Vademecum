@@ -45,9 +45,9 @@ alertas: []
 
 Solución 10 mg/mL.
 
-- **Máximo diario:** 75 mg/kg/24 h (máx. 4.000 mg si >50 kg; 3.000 mg en adultos con insuficiencia hepatocelular, alcoholismo crónico, malnutrición o deshidratación).
-- **Máximo por dosis:** 15 mg/kg (máx. 1.000 mg).
-- **Intervalo mínimo:** 4 h entre administraciones.
+| **Máximo diario** | **Máximo por dosis** | **Intervalo mínimo** |
+|---|---|---|
+| 75 mg/kg/24 h (máx. 4.000 mg si >50 kg; 3.000 mg en adultos con factores de riesgo hepático) | 15 mg/kg (máx. 1.000 mg) | 4 h entre administraciones |
 
 Los tres límites se aplican simultáneamente: respetar el máximo diario aunque se cumpla el intervalo mínimo. No repetir una dosis antes de 4 h.
 
