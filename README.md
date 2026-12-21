@@ -743,3 +743,14 @@ Criterios:
 - Render: auto deploy desde `main`; pendiente confirmar que el deploy de este commit quede `live`.
 - Estado: [COMPLETADO] implementación y validación estática. [PENDIENTE: confirmación visual en Android y escritorio por el usuario].
 - README: leído y actualizado al cierre.
+## Intervención — 2026-12-21: encabezado y acápites unidos
+
+- Instrucción: fijar checkpoint previo y eliminar el espacio entre encabezado y acápites, dejando los acápites como secciones continuas separadas por líneas horizontales.
+- Checkpoint creado antes de los cambios: `checkpoint/before-joined-drug-sections-2026-12-21`, basado en `03ca3eae8c7fc7dc0e01afd0df45c36faf6fd1d5` (versión anterior desplegada en Render).
+- Archivos modificados: `styles.css` y `README.md`. No se modificaron `app.js` ni los contenidos clínicos.
+- Cambios: encabezado y acápites vuelven a compartir una sola superficie blanca. Se elimina el espacio entre ambos; la línea inferior del encabezado separa el título del primer acápite y líneas horizontales separan los acápites sucesivos. Los acordeones dejan de tener tarjetas individuales. Se conserva la sangría común, padding móvil, alertas clínicas, tema claro/oscuro y apertura exclusiva.
+- Validación estática: superficie continua, padding móvil, divisor del encabezado, ausencia de separación, divisores horizontales, ausencia de tarjetas individuales, alertas y apertura exclusiva: 8/8 comprobaciones aprobadas. No se ejecutó prueba de navegador ni prueba visual en Android.
+- Integración: cambio aplicado en `main`; commit CSS `b283d152922b65f6a226acb474488e2ffd3a0cd3`.
+- Render: auto deploy activado por el commit; pendiente confirmar estado `live`.
+- Estado: [COMPLETADO] implementación y validación estática. [PENDIENTE: prueba visual del usuario en Android y escritorio].
+- README: leído y actualizado al cierre.
