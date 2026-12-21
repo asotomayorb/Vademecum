@@ -41,7 +41,9 @@ alertas: []
 
 **Administración EV:** solución 10 mg/mL; infundir en 15 min; registrar dosis y volumen.
 
-Los límites diarios deben respetarse simultáneamente y contabilizar el paracetamol total de todas las vías y productos. En pediatría, el máximo calculado por peso no reemplaza los límites específicos de edad o presentación cuando estos sean más restrictivos. No aplicar la pauta oral a neonatos. El ClCr no es intercambiable con la VFG. En la vía rectal, no se incorporan máximos absolutos por edad porque la información disponible para la presentación de 125 mg contiene una cifra inconsistente; tampoco se extrapola una pauta adulta.\n\n</details>
+Los límites diarios deben respetarse simultáneamente y contabilizar el paracetamol total de todas las vías y productos. En pediatría, el máximo calculado por peso no reemplaza los límites específicos de edad o presentación cuando estos sean más restrictivos. No aplicar la pauta oral a neonatos. El ClCr no es intercambiable con la VFG. En la vía rectal, no se incorporan máximos absolutos por edad porque la información disponible para la presentación de 125 mg contiene una cifra inconsistente; tampoco se extrapola una pauta adulta.
+
+</details>
 
 <details>
 <summary>3. Poblaciones especiales y contraindicaciones</summary>
