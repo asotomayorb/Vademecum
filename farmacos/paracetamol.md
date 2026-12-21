@@ -43,18 +43,15 @@ alertas: []
 
 ### II. Vía intravenosa
 
-Solución 10 mg/mL. Seleccionar el vial según peso y edad.
+Solución 10 mg/mL.
 
-| Grupo (edad; peso) | Dosis e intervalo | Máx./24 h | Vial |
-|---|---|---:|---:|
-| Niños >2–12 a; >10–<33 kg | 15 mg/kg c/6 h o 12,5 mg/kg c/4 h | 75 mg/kg | 50 mL |
-| Niños >2–12 a; >33 kg | 15 mg/kg c/6 h o 12,5 mg/kg c/4 h | 75 mg/kg | 100 mL |
-| >13 a; >33–≤50 kg | 15 mg/kg c/6 h o 12,5 mg/kg c/4 h | 75 mg/kg (máx. 3.750 mg) | 100 mL |
-| >13 a; ≥50 kg | 1.000 mg c/6 h o 650 mg c/4 h | 4.000 mg | 100 mL |
+- **Máximo diario:** 75 mg/kg/24 h (máx. 4.000 mg si >50 kg; 3.000 mg en adultos con insuficiencia hepatocelular, alcoholismo crónico, malnutrición o deshidratación).
+- **Máximo por dosis:** 15 mg/kg (máx. 1.000 mg).
+- **Intervalo mínimo:** 4 h entre administraciones.
 
-**Riesgo hepático:** en adultos con insuficiencia hepatocelular, alcoholismo crónico, malnutrición o deshidratación, máximo 3.000 mg/24 h.
+Los tres límites se aplican simultáneamente: respetar el máximo diario aunque se cumpla el intervalo mínimo. No repetir una dosis antes de 4 h.
 
-**Límites:** no usar esta tabla para ≤10 kg. No están resueltos los límites exactos de 13 años, 33 kg y 50 kg, ni la selección de vial en adolescentes >13 años con ≤33 kg. No extrapolar dosis en esos casos.
+**Límites de aplicación:** no utilizar esta pauta en pacientes ≤10 kg ni extrapolarla a grupos no contemplados por la ficha técnica; la elegibilidad exacta a los 13 años sigue pendiente de confirmación.
 
 **Insuficiencia renal:** con ClCr ≤30 mL/min, prolongar el intervalo y reducir la dosis diaria; el intervalo exacto no está definido. Individualizar.
 
@@ -78,7 +75,7 @@ El ClCr no es intercambiable con la velocidad de filtración glomerular (VFG). P
 **B. Bajo peso y riesgo hepático**
 - Peso <50 kg, hepatopatía, alcoholismo crónico, malnutrición o deshidratación: reducir la dosis y/o prolongar el intervalo según el riesgo clínico.
 - En pacientes con factores de riesgo hepatotóxico puede ser necesario limitar la dosis a 60 mg/kg/24 h, con máximo de 2.000 mg/24 h. No aplicar automáticamente el máximo general de 3.000 mg.
-- En la vía intravenosa, usar la fila específica para >50 kg con factores de riesgo; para ≤50 kg, respetar el máximo por peso y evaluar riesgo hepático adicional.
+- En la vía intravenosa, aplicar los límites IV anteriores y considerar una reducción adicional en pacientes de bajo peso o con riesgo hepatotóxico; no asumir que el tope de 3.000 mg sea apropiado para pacientes ≤50 kg.
 
 **C. Insuficiencia hepática grave**
 - Evitar la vía intravenosa en insuficiencia hepática grave. La contraindicación y las restricciones de otras presentaciones deben evaluarse según el producto y la situación clínica.
