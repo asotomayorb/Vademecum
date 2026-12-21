@@ -703,3 +703,12 @@ Criterios:
 - Render: auto deploy desde `main` verificado; commit de código `5f69b4aa7f574383140dff3347b41b0847ddd710`, deploy `dep-dckhftq35qos73cuvde0`, estado `live`. La actualización de este README también generará un despliegue automático con el mismo contenido de aplicación.
 - Estado: [COMPLETADO] checkpoint previo, reorganización, estilos y validación estática. [PENDIENTE: prueba visual/humana en móvil y escritorio; revisión clínica independiente].
 - README: leído y actualizado al cierre.
+
+
+- Instrucción actual: unificar las tablas de posología base y ajustes de paracetamol, mantener un único encabezado de columnas y representar con «-» las celdas sin información suficiente.
+- Archivos modificados: `farmacos/paracetamol.md`, `styles.css` y `README.md`.
+- Cambios: se consolidaron las seis filas en una sola tabla con encabezado único (Parámetro, Oral, Intravenosa y Rectal). Se insertó una fila separadora «Ajustes» con el color asignado a ese grupo; los encabezados laterales de posología base y ajustes conservan fondos diferenciados. Las celdas sin pauta suficientemente establecida se muestran como «-»; cuando existe orientación parcial útil, se conserva y se explicita con «-» el dato no establecido. No se modificaron los valores posológicos disponibles.
+- Validación estática: una sola tabla y un solo encabezado; orden de las tres filas base preservado; separador de ajustes con colspan correcto; celdas sin información suficiente normalizadas; estilos diferenciados para tema claro y oscuro. No se ejecutaron pruebas visuales en navegador ni revisión clínica independiente.
+- Integración/despliegue: cambios guardados en la rama `work/paracetamol-unified-dose-table-2026-12-21`; no se integraron en `main` ni se desplegaron en Render. Render conserva el despliegue previo de `main`.
+- Estado: [COMPLETADO] modificación y validación estática en rama de trabajo. [PENDIENTE: revisión visual móvil/escritorio, revisión clínica independiente e integración/despliegue, sujetos a autorización].
+- README: leído y actualizado al cierre.
