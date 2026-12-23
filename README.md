@@ -808,3 +808,14 @@ Criterios:
 - Despliegue: no se inició un despliegue manual. La rama `main` tiene auto deploy configurado, por lo que los commits pueden activar el despliegue automático de Render; queda pendiente verificar el commit desplegado y su estado.
 - Estado: [COMPLETADO] implementación y validación estática. [PENDIENTE: verificación visual en navegador/Android y confirmación del despliegue automático].
 - README: leído y actualizado al cierre.
+
+
+## Intervención — 2026-12-23: iconografía duotono multicolor
+
+- Instrucción: aplicar el formato B aprobado para los siete acápites clínicos.
+- Archivos modificados: `app.js`, `styles.css` y `README.md`.
+- Cambios: se reemplazaron los símbolos por iconos alternativos duotono lineales: ficha clínica con cruz, cápsula y reloj, grupos de población, escudo con trazado fisiológico, cápsulas relacionadas, matraz con alerta y libro con lupa. Cada acápite usa dos tonos cromáticos propios y un fondo suave; se mantienen dimensiones compactas, trazos uniformes y contraste adaptado a tema claro/oscuro. No se modificó contenido clínico ni lógica funcional.
+- Validación estática: siete SVG definidos; asignación por número de acápite; acentos secundarios con relleno duotono; siete paletas claras y siete variantes oscuras; texto de encabezados conservado. No se ejecutó navegador ni prueba visual real en Android/escritorio.
+- Integración: cambios aplicados directamente en `main`.
+- Estado: [COMPLETADO] actualización de iconos y estilos con validación estática. [PENDIENTE: prueba visual en móvil y escritorio; confirmar despliegue automático y validación por usuario].
+- README: leído y actualizado al cierre.
