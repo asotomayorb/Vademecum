@@ -789,3 +789,12 @@ Criterios:
 - Validación estática: JSON del catálogo válido; ausencia de la abreviatura previa en los archivos revisados; correspondencia entre la etiqueta visible «Rectal» y el valor interno `rectal`. No se ejecutaron pruebas de navegador ni funcionales de la calculadora.
 - Estado: [COMPLETADO] sustitución de etiqueta y validación estática. [PENDIENTE: prueba visual en Android/escritorio y prueba funcional interactiva].
 - README: leído y actualizado al cierre.
+
+## Intervención — 2026-12-23: distribución equilibrada de tablas
+
+- Instrucción: ajustar la tabla de dosis de paracetamol y aplicar el mismo criterio a todas las tablas, reduciendo su extensión vertical sin cortar palabras ni desbordar celdas o pantalla.
+- Archivos modificados: `styles.css` y `README.md`.
+- Cambios: se establece distribución automática de columnas según el contenido (`table-layout: auto`) para todas las tablas clínicas; ancho máximo del contenedor, ajuste de texto por espacios y conservación de palabras completas. Se elimina para la tabla unificada de paracetamol la imposición de una primera columna fija y se conserva su jerarquía cromática y tipografía adaptable.
+- Validación: reglas CSS revisadas estáticamente y precedencia de estilos comprobada. No se ejecutó prueba de navegador ni verificación visual real en Android/escritorio.
+- Estado: [COMPLETADO] implementación CSS. [PENDIENTE: comprobar visualmente todas las tablas en móvil y escritorio; confirmar que no haya desbordes en contenidos extensos].
+- README: leído y actualizado al cierre.
