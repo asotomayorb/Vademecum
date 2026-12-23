@@ -202,6 +202,24 @@ async function select(slug){
   const content=document.createElement("div");content.className="drug-content";
   content.innerHTML=window.marked?marked.parse(p.body):"<pre></pre>";
   if(!window.marked)content.querySelector("pre").textContent=p.body;
+  const sectionIcons=[
+   '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 9h20l9 9v37H18z"/><path d="M38 9v10h9M25 29h15M25 37h15M25 45h10"/><path d="M12 15v39h29"/></svg>',
+   '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M21 12h22a4 4 0 0 1 4 4v34a4 4 0 0 1-4 4H21a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4z"/><path d="M25 12V8h14v4M24 24h16M24 32h16M24 40h8"/><path d="M43 39l5 5 9-11"/></svg>',
+   '<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="25" cy="19" r="8"/><path d="M10 51c1-10 6-16 15-16s14 6 15 16z"/><path d="M44 13h11v11H44zM49.5 16v5M47 18.5h5"/><path d="M43 34h13M49.5 29v10"/></svg>',
+   '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8l20 7v15c0 13-8 21-20 27C20 51 12 43 12 30V15z"/><path d="M23 32l6 6 13-14"/><circle cx="48" cy="47" r="8"/><path d="M48 42v5l3 2"/></svg>',
+   '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="17" width="29" height="14" rx="7" transform="rotate(-25 22.5 24)"/><path d="M18 15l7 13"/><rect x="29" y="36" width="29" height="14" rx="7" transform="rotate(-25 43.5 43)"/><path d="M40 34l7 13"/><path d="M28 32l8 0M32 28v8"/></svg>',
+   '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 9l23 42H9z"/><path d="M32 24v13M32 44v1"/><path d="M18 51h28"/></svg>',
+   '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M15 10h25l9 9v35H15z"/><path d="M40 10v10h9M22 29h18M22 36h18M22 43h11"/><path d="M43 46l5 5 9-11"/></svg>'
+  ];
+  content.querySelectorAll("details>summary").forEach((summary,index)=>{
+   const label=summary.textContent.trim();
+   const match=label.match(/^([1-7])\\./);
+   const iconIndex=match?Number(match[1])-1:index;
+   if(iconIndex<0||iconIndex>6)return;
+   const icon=document.createElement("span");icon.className="section-icon";icon.innerHTML=sectionIcons[iconIndex];
+   const text=document.createElement("span");text.className="section-title";text.textContent=label;
+   summary.replaceChildren(icon,text);
+  });
   const accordions=[...content.querySelectorAll("details")];
   accordions.forEach(current=>current.addEventListener("toggle",()=>{if(current.open)accordions.forEach(other=>{if(other!==current)other.open=false;});}));
   const box=$("#drugDetail");box.replaceChildren(head);
