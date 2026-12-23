@@ -466,7 +466,7 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
   .drug-content .dose-table.dose-unified th:first-child{width:auto}
 }
 
-/* Iconografía SVG de los siete acápites clínicos */
+/* Iconografía duotono: trazos primarios y acentos de color por acápite */
 .drug-content details>summary{
   display:flex;
   align-items:center;
@@ -485,24 +485,39 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
   flex:0 0 30px;
   width:30px;
   height:30px;
-  color:var(--accent);
-  background:var(--accent-soft);
+  color:var(--icon-primary,var(--accent));
+  background:var(--icon-bg,var(--accent-soft));
   border-radius:8px;
 }
 .drug-content .section-icon svg{
   display:block;
-  width:21px;
-  height:21px;
+  width:22px;
+  height:22px;
   fill:none;
   stroke:currentColor;
   stroke-width:2;
   stroke-linecap:round;
   stroke-linejoin:round;
 }
-.drug-content .section-title{
-  min-width:0;
-  flex:1 1 auto;
+.drug-content .section-icon .icon-accent{
+  fill:var(--icon-secondary);
+  stroke:none;
 }
+.drug-content .section-icon-1{--icon-primary:#287b68;--icon-secondary:#83c9a7;--icon-bg:#e4f3eb}
+.drug-content .section-icon-2{--icon-primary:#356da8;--icon-secondary:#8fc6ed;--icon-bg:#e6f1fb}
+.drug-content .section-icon-3{--icon-primary:#7655a5;--icon-secondary:#c3a8e8;--icon-bg:#f0eafb}
+.drug-content .section-icon-4{--icon-primary:#167f83;--icon-secondary:#80d2c8;--icon-bg:#e2f3f1}
+.drug-content .section-icon-5{--icon-primary:#a86a24;--icon-secondary:#f0bd64;--icon-bg:#fbf0df}
+.drug-content .section-icon-6{--icon-primary:#b44f4b;--icon-secondary:#ef9b87;--icon-bg:#faeae7}
+.drug-content .section-icon-7{--icon-primary:#526d88;--icon-secondary:#9dbbd5;--icon-bg:#eaf0f5}
+[data-theme=dark] .drug-content .section-icon-1{--icon-primary:#83c9a7;--icon-secondary:#367a5a;--icon-bg:#1d3a32}
+[data-theme=dark] .drug-content .section-icon-2{--icon-primary:#8fc6ed;--icon-secondary:#315f8d;--icon-bg:#20364d}
+[data-theme=dark] .drug-content .section-icon-3{--icon-primary:#c3a8e8;--icon-secondary:#62488d;--icon-bg:#34294a}
+[data-theme=dark] .drug-content .section-icon-4{--icon-primary:#80d2c8;--icon-secondary:#286f70;--icon-bg:#1e3c40}
+[data-theme=dark] .drug-content .section-icon-5{--icon-primary:#f0bd64;--icon-secondary:#88551e;--icon-bg:#40321e}
+[data-theme=dark] .drug-content .section-icon-6{--icon-primary:#ef9b87;--icon-secondary:#8e4542;--icon-bg:#422a2b}
+[data-theme=dark] .drug-content .section-icon-7{--icon-primary:#9dbbd5;--icon-secondary:#4b657f;--icon-bg:#29394b}
+.drug-content .section-title{min-width:0;flex:1 1 auto}
 @media(max-width:430px){
   .drug-content details>summary{gap:9px}
   .drug-content .section-icon{flex-basis:28px;width:28px;height:28px}
