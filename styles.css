@@ -439,3 +439,29 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
 .drug-content .status-legend-box { margin:14px 0 12px; }
 .source-note { border-top:0; }
 .drug-content details:last-child { border-bottom:0; }
+
+/* Tablas clínicas: distribución automática y equilibrada en todas las fichas. */
+.drug-content table{
+  width:100%;
+  max-width:100%;
+  table-layout:auto;
+}
+.drug-content th,
+.drug-content td{
+  min-width:0;
+  white-space:normal;
+  word-break:normal;
+  overflow-wrap:normal;
+  vertical-align:top;
+}
+.drug-content .dose-table.dose-unified{
+  table-layout:auto;
+  font-size:10.5px;
+}
+.drug-content .dose-table.dose-unified th:first-child{
+  width:auto;
+}
+@media(max-width:600px){
+  .drug-content .dose-table.dose-unified{font-size:9.5px}
+  .drug-content .dose-table.dose-unified th:first-child{width:auto}
+}
