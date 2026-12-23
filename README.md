@@ -798,3 +798,13 @@ Criterios:
 - Validación: reglas CSS revisadas estáticamente y precedencia de estilos comprobada. No se ejecutó prueba de navegador ni verificación visual real en Android/escritorio.
 - Estado: [COMPLETADO] implementación CSS. [PENDIENTE: comprobar visualmente todas las tablas en móvil y escritorio; confirmar que no haya desbordes en contenidos extensos].
 - README: leído y actualizado al cierre.
+
+## Intervención — 2026-12-23: iconografía SVG de acápites clínicos
+
+- Instrucción: implementar los siete iconos SVG aprobados para los encabezados de cada acápite de las fichas.
+- Archivos modificados: `app.js`, `styles.css` y `README.md`.
+- Cambios: se incorporaron siete SVG lineales (uso clínico, dosis y administración, poblaciones especiales/contraindicaciones, seguridad/monitorización, interacciones, sobredosis/toxicidad y fuentes). El renderizador identifica el número del encabezado y añade el icono correspondiente de forma común a todas las fichas, sin alterar el texto Markdown ni los datos clínicos. Se aplicó la paleta de acento del proyecto, fondo tenue, trazos redondeados y tamaños adaptables a pantallas estrechas.
+- Validación estática: 7 SVG presentes; asociación de encabezados numerados 1–7; SVG decorativos ocultos a lectores de pantalla; texto original del encabezado conservado; reglas de color y adaptación móvil presentes. No se ejecutó navegador ni prueba visual en Android/escritorio.
+- Despliegue: no se inició un despliegue manual. La rama `main` tiene auto deploy configurado, por lo que los commits pueden activar el despliegue automático de Render; queda pendiente verificar el commit desplegado y su estado.
+- Estado: [COMPLETADO] implementación y validación estática. [PENDIENTE: verificación visual en navegador/Android y confirmación del despliegue automático].
+- README: leído y actualizado al cierre.
