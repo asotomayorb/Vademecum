@@ -465,3 +465,46 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:14px;pa
   .drug-content .dose-table.dose-unified{font-size:9.5px}
   .drug-content .dose-table.dose-unified th:first-child{width:auto}
 }
+
+/* Iconografía SVG de los siete acápites clínicos */
+.drug-content details>summary{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  color:var(--ink);
+}
+.drug-content details>summary:after{
+  float:none;
+  margin-left:auto;
+  flex:0 0 auto;
+}
+.drug-content .section-icon{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 30px;
+  width:30px;
+  height:30px;
+  color:var(--accent);
+  background:var(--accent-soft);
+  border-radius:8px;
+}
+.drug-content .section-icon svg{
+  display:block;
+  width:21px;
+  height:21px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.drug-content .section-title{
+  min-width:0;
+  flex:1 1 auto;
+}
+@media(max-width:430px){
+  .drug-content details>summary{gap:9px}
+  .drug-content .section-icon{flex-basis:28px;width:28px;height:28px}
+  .drug-content .section-icon svg{width:20px;height:20px}
+}
