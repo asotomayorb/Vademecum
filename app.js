@@ -213,7 +213,7 @@ async function select(slug){
   ];
   content.querySelectorAll("details>summary").forEach((summary,index)=>{
    const label=summary.textContent.trim();
-   const match=label.match(/^([1-7])\\./);
+   const match=label.match(/^([1-7])\./);
    const iconIndex=match?Number(match[1])-1:index;
    if(iconIndex<0||iconIndex>6)return;
    const icon=document.createElement("span");icon.className="section-icon";icon.innerHTML=sectionIcons[iconIndex];
